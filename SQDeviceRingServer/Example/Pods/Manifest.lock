@@ -1,0 +1,16 @@
+PODS:
+  - SQDeviceRingServer (0.1.0)
+
+DEPENDENCIES:
+  - SQDeviceRingServer (from `../`)
+
+EXTERNAL SOURCES:
+  SQDeviceRingServer:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  SQDeviceRingServer: 2b9b9c1d6e685ac2e3545e12598b83347409766e
+
+PODFILE CHECKSUM: 5c2e25c7c42417f12929de2fbd9ce21476d8f5a5
+
+COCOAPODS: 1.10.0

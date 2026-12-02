@@ -1,0 +1,16 @@
+PODS:
+  - SQLogServer (0.1.0)
+
+DEPENDENCIES:
+  - SQLogServer (from `../`)
+
+EXTERNAL SOURCES:
+  SQLogServer:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  SQLogServer: d265c1ca053c3d98cfd8eb58d0f7a8992754cb8a
+
+PODFILE CHECKSUM: 53beb1026cb35a8a65366ddebb77800e65929b1a
+
+COCOAPODS: 1.10.0

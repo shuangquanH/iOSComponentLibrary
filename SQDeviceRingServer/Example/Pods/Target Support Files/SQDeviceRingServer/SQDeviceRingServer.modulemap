@@ -1,0 +1,6 @@
+framework module SQDeviceRingServer {
+  umbrella header "SQDeviceRingServer-umbrella.h"
+
+  export *
+  module * { export * }
+}

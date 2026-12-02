@@ -1,0 +1,6 @@
+framework module SQBluetoothTool {
+  umbrella header "SQBluetoothTool-umbrella.h"
+
+  export *
+  module * { export * }
+}

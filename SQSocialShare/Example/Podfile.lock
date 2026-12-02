@@ -1,0 +1,16 @@
+PODS:
+  - SQSocialShare (0.1.2)
+
+DEPENDENCIES:
+  - SQSocialShare (from `../`)
+
+EXTERNAL SOURCES:
+  SQSocialShare:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  SQSocialShare: 7ead28a0339580e92f9f6989533cc209d803efb1
+
+PODFILE CHECKSUM: 076e392bfa8dd3140251edfed0160303567b232c
+
+COCOAPODS: 1.10.0

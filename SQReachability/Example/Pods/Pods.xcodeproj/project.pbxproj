@@ -1,0 +1,782 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		13F308A9DD33C4AF797797717D6F2773 /* Reachability.m in Sources */ = {isa = PBXBuildFile; fileRef = 3A06DE3255E70581310D36EE6C079C04 /* Reachability.m */; };
+		40CC09878287778EE390F057D1127B86 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		7259477AD59B85908F6DA068AFB07D17 /* SQReachability-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 8FF5B9D5BECAB4089962A12D19D53608 /* SQReachability-dummy.m */; };
+		74D16D2C40B2B2662AC0C5CD514F6D13 /* SQNetWorkReachability.h in Headers */ = {isa = PBXBuildFile; fileRef = A19B2372472482B2391EA100BAA3E91E /* SQNetWorkReachability.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7B1286B81D4C4ADBB12C0054D4CB69C7 /* Pods-SQReachability_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 2824D7462B2D06ABC1AC2C9E26C3B46C /* Pods-SQReachability_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		853AFB6FC80F4E6B2C0E0A5F5A838FC4 /* Reachability.h in Headers */ = {isa = PBXBuildFile; fileRef = 87CB07D6FE14CF2694623BEEF4089B32 /* Reachability.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8573989FDE09E71ED824BAE0165BFE9B /* Pods-SQReachability_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 9FE79A49D8109C6718B8037A66DC6AE0 /* Pods-SQReachability_Example-dummy.m */; };
+		99A66FBF0436929347C3AA330402A449 /* Pods-SQReachability_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 6B483FB3DF31AC33FD2AF3BC8FC76151 /* Pods-SQReachability_Tests-dummy.m */; };
+		A2B48C0F25765BAC88EF8EE9FCF9EB4D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		BE1E144EA0A6376E37FF083887617BC4 /* SQNetWorkReachability.m in Sources */ = {isa = PBXBuildFile; fileRef = A4E0F712B25FA75590E81F062A029B26 /* SQNetWorkReachability.m */; };
+		D6B2F980156E4C1CD2FEB8C97E98F2E2 /* Pods-SQReachability_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 9BEC307273CF10839DC1D31C9362C08C /* Pods-SQReachability_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E085CF5AACC28580A3A5D5B2E6FD28DF /* SQReachability-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = E3A092D71C30D6211B69837A64337B0F /* SQReachability-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FBD5794055F042885DD437655E01E4DB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0884F66330A61DACF6366280813D3271 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F24EA3C22C3DA7508662268B687BF898;
+			remoteInfo = SQReachability;
+		};
+		5243675A2C0422A1897F35557D2ED8B2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F869E56B03D2EEAFAF15B157705AFE11;
+			remoteInfo = "Pods-SQReachability_Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		08084AACDC1455E0A3A46EAA179354FA /* Pods_SQReachability_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SQReachability_Example.framework; path = "Pods-SQReachability_Example.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		10773B22E05B69F842A70C92756E835B /* Pods-SQReachability_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SQReachability_Example-frameworks.sh"; sourceTree = "<group>"; };
+		195975E3005F042B1311001C8B601287 /* Pods-SQReachability_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQReachability_Example-Info.plist"; sourceTree = "<group>"; };
+		1B897623B4011994A797134AF5271CD3 /* Pods-SQReachability_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQReachability_Tests-Info.plist"; sourceTree = "<group>"; };
+		2824D7462B2D06ABC1AC2C9E26C3B46C /* Pods-SQReachability_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQReachability_Example-umbrella.h"; sourceTree = "<group>"; };
+		3062A4D379B5288D0B9690163FF16699 /* Pods-SQReachability_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQReachability_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		390EC7592D44BAE26EE054CC2D935432 /* Pods-SQReachability_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQReachability_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		3A06DE3255E70581310D36EE6C079C04 /* Reachability.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = Reachability.m; path = SQReachability/Classes/Reachability.m; sourceTree = "<group>"; };
+		42AC63573B63A8E4BF30372F1DFED743 /* SQReachability.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQReachability.release.xcconfig; sourceTree = "<group>"; };
+		5000318CD1E503CBF19A1B8B771684E0 /* Pods-SQReachability_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQReachability_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		5894F7262B4C72B79CF8CEB5F59E5496 /* Pods-SQReachability_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQReachability_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		6B483FB3DF31AC33FD2AF3BC8FC76151 /* Pods-SQReachability_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQReachability_Tests-dummy.m"; sourceTree = "<group>"; };
+		703C7F7908835208C3AD91B5D4693103 /* Pods-SQReachability_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQReachability_Example.release.xcconfig"; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		7425A182540A758ED15E0843B6E42334 /* SQReachability-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQReachability-prefix.pch"; sourceTree = "<group>"; };
+		756F7B962E5496029C4FC122EA9C19B2 /* Pods-SQReachability_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQReachability_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		79D454DBD23616F3CFB348C6529222FA /* SQReachability.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQReachability.debug.xcconfig; sourceTree = "<group>"; };
+		875F98048AE8F8F9145D13ACCA3B0D4B /* Pods-SQReachability_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQReachability_Tests.modulemap"; sourceTree = "<group>"; };
+		87CB07D6FE14CF2694623BEEF4089B32 /* Reachability.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Reachability.h; path = SQReachability/Classes/Reachability.h; sourceTree = "<group>"; };
+		8FF5B9D5BECAB4089962A12D19D53608 /* SQReachability-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SQReachability-dummy.m"; sourceTree = "<group>"; };
+		9908941E1E9F71F6440013C7D8365C27 /* Pods-SQReachability_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQReachability_Example.modulemap"; sourceTree = "<group>"; };
+		9BEC307273CF10839DC1D31C9362C08C /* Pods-SQReachability_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQReachability_Tests-umbrella.h"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9FE79A49D8109C6718B8037A66DC6AE0 /* Pods-SQReachability_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQReachability_Example-dummy.m"; sourceTree = "<group>"; };
+		A1334359FB7205D7F748E9C86287499A /* Pods_SQReachability_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SQReachability_Tests.framework; path = "Pods-SQReachability_Tests.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A19B2372472482B2391EA100BAA3E91E /* SQNetWorkReachability.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQNetWorkReachability.h; path = SQReachability/Classes/SQNetWorkReachability.h; sourceTree = "<group>"; };
+		A4E0F712B25FA75590E81F062A029B26 /* SQNetWorkReachability.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQNetWorkReachability.m; path = SQReachability/Classes/SQNetWorkReachability.m; sourceTree = "<group>"; };
+		AA326D9D9D162903E7A17077CC60FEED /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		B0987C76F7CAA9504302EA5E221B7B1E /* SQReachability.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SQReachability.framework; path = SQReachability.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0DE6BDC0EAADC02751315F2038260CC /* Pods-SQReachability_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQReachability_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		B846D60AB4BA5676B93DCAB114259C46 /* SQReachability.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SQReachability.modulemap; sourceTree = "<group>"; };
+		CA6516C3F2CA509F1A950A2B0B600AF7 /* Pods-SQReachability_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQReachability_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		D9D41AE3ABB404BBAA5B3C57D1C0AD91 /* SQReachability.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = SQReachability.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		E3A092D71C30D6211B69837A64337B0F /* SQReachability-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQReachability-umbrella.h"; sourceTree = "<group>"; };
+		E8E48B90C48FEF24E3B18D75090BACD0 /* SQReachability-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SQReachability-Info.plist"; sourceTree = "<group>"; };
+		ECEB77C15D85663ABEBAF824A0E4D6BF /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2974B6D942B491D92FEA909624C66702 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FBD5794055F042885DD437655E01E4DB /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A9A08EF3E1D5B6368DF106EA0C91A64 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40CC09878287778EE390F057D1127B86 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		52DCA5AC383D27F2611895943594A89D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2B48C0F25765BAC88EF8EE9FCF9EB4D /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0969BE2C953FE5A6C1F410FBD389C9AB /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				EC60CE667E42BA2524C16FB7EC32B358 /* Pods-SQReachability_Example */,
+				294929B29F5A2922F5C083644EAD48ED /* Pods-SQReachability_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		1EABB35C6B355CE454065B4681DC8EB2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				08084AACDC1455E0A3A46EAA179354FA /* Pods_SQReachability_Example.framework */,
+				A1334359FB7205D7F748E9C86287499A /* Pods_SQReachability_Tests.framework */,
+				B0987C76F7CAA9504302EA5E221B7B1E /* SQReachability.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		294929B29F5A2922F5C083644EAD48ED /* Pods-SQReachability_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				875F98048AE8F8F9145D13ACCA3B0D4B /* Pods-SQReachability_Tests.modulemap */,
+				3062A4D379B5288D0B9690163FF16699 /* Pods-SQReachability_Tests-acknowledgements.markdown */,
+				B0DE6BDC0EAADC02751315F2038260CC /* Pods-SQReachability_Tests-acknowledgements.plist */,
+				6B483FB3DF31AC33FD2AF3BC8FC76151 /* Pods-SQReachability_Tests-dummy.m */,
+				1B897623B4011994A797134AF5271CD3 /* Pods-SQReachability_Tests-Info.plist */,
+				9BEC307273CF10839DC1D31C9362C08C /* Pods-SQReachability_Tests-umbrella.h */,
+				5000318CD1E503CBF19A1B8B771684E0 /* Pods-SQReachability_Tests.debug.xcconfig */,
+				5894F7262B4C72B79CF8CEB5F59E5496 /* Pods-SQReachability_Tests.release.xcconfig */,
+			);
+			name = "Pods-SQReachability_Tests";
+			path = "Target Support Files/Pods-SQReachability_Tests";
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		5AAC4A59EA257B764675AEF21419269E /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				B846D60AB4BA5676B93DCAB114259C46 /* SQReachability.modulemap */,
+				8FF5B9D5BECAB4089962A12D19D53608 /* SQReachability-dummy.m */,
+				E8E48B90C48FEF24E3B18D75090BACD0 /* SQReachability-Info.plist */,
+				7425A182540A758ED15E0843B6E42334 /* SQReachability-prefix.pch */,
+				E3A092D71C30D6211B69837A64337B0F /* SQReachability-umbrella.h */,
+				79D454DBD23616F3CFB348C6529222FA /* SQReachability.debug.xcconfig */,
+				42AC63573B63A8E4BF30372F1DFED743 /* SQReachability.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/SQReachability";
+			sourceTree = "<group>";
+		};
+		74C52B5D67A492A7D98BDA528D2937AA /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				7CA0CFB5F0B1CC7F12F2638CFA132EEB /* SQReachability */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		7CA0CFB5F0B1CC7F12F2638CFA132EEB /* SQReachability */ = {
+			isa = PBXGroup;
+			children = (
+				87CB07D6FE14CF2694623BEEF4089B32 /* Reachability.h */,
+				3A06DE3255E70581310D36EE6C079C04 /* Reachability.m */,
+				A19B2372472482B2391EA100BAA3E91E /* SQNetWorkReachability.h */,
+				A4E0F712B25FA75590E81F062A029B26 /* SQNetWorkReachability.m */,
+				FF6B9C3E0A5E4B9C886AEF4E3E3F826A /* Pod */,
+				5AAC4A59EA257B764675AEF21419269E /* Support Files */,
+			);
+			name = SQReachability;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				74C52B5D67A492A7D98BDA528D2937AA /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				1EABB35C6B355CE454065B4681DC8EB2 /* Products */,
+				0969BE2C953FE5A6C1F410FBD389C9AB /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		EC60CE667E42BA2524C16FB7EC32B358 /* Pods-SQReachability_Example */ = {
+			isa = PBXGroup;
+			children = (
+				9908941E1E9F71F6440013C7D8365C27 /* Pods-SQReachability_Example.modulemap */,
+				756F7B962E5496029C4FC122EA9C19B2 /* Pods-SQReachability_Example-acknowledgements.markdown */,
+				390EC7592D44BAE26EE054CC2D935432 /* Pods-SQReachability_Example-acknowledgements.plist */,
+				9FE79A49D8109C6718B8037A66DC6AE0 /* Pods-SQReachability_Example-dummy.m */,
+				10773B22E05B69F842A70C92756E835B /* Pods-SQReachability_Example-frameworks.sh */,
+				195975E3005F042B1311001C8B601287 /* Pods-SQReachability_Example-Info.plist */,
+				2824D7462B2D06ABC1AC2C9E26C3B46C /* Pods-SQReachability_Example-umbrella.h */,
+				CA6516C3F2CA509F1A950A2B0B600AF7 /* Pods-SQReachability_Example.debug.xcconfig */,
+				703C7F7908835208C3AD91B5D4693103 /* Pods-SQReachability_Example.release.xcconfig */,
+			);
+			name = "Pods-SQReachability_Example";
+			path = "Target Support Files/Pods-SQReachability_Example";
+			sourceTree = "<group>";
+		};
+		FF6B9C3E0A5E4B9C886AEF4E3E3F826A /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				AA326D9D9D162903E7A17077CC60FEED /* LICENSE */,
+				ECEB77C15D85663ABEBAF824A0E4D6BF /* README.md */,
+				D9D41AE3ABB404BBAA5B3C57D1C0AD91 /* SQReachability.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		3E6BA6FAD76EACB2AFC114C19183D346 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B1286B81D4C4ADBB12C0054D4CB69C7 /* Pods-SQReachability_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D40393C873F5D239FF64B105E0C8921A /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6B2F980156E4C1CD2FEB8C97E98F2E2 /* Pods-SQReachability_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FC936B71B5D65B0D5B23E736F1D39FD6 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				853AFB6FC80F4E6B2C0E0A5F5A838FC4 /* Reachability.h in Headers */,
+				74D16D2C40B2B2662AC0C5CD514F6D13 /* SQNetWorkReachability.h in Headers */,
+				E085CF5AACC28580A3A5D5B2E6FD28DF /* SQReachability-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		45CF50CD1EEA0AFC6D5CE28790A3C426 /* Pods-SQReachability_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 123DB295B4FD399B9F4B5CF6CB60902B /* Build configuration list for PBXNativeTarget "Pods-SQReachability_Tests" */;
+			buildPhases = (
+				D40393C873F5D239FF64B105E0C8921A /* Headers */,
+				4E5747A43FFE19ADDE04A4C6C2094342 /* Sources */,
+				2974B6D942B491D92FEA909624C66702 /* Frameworks */,
+				E032AB5E8B0A1B2C00558EF2A7AAF8B7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1A3C5D9F5235603AD56A6C353E835136 /* PBXTargetDependency */,
+			);
+			name = "Pods-SQReachability_Tests";
+			productName = "Pods-SQReachability_Tests";
+			productReference = A1334359FB7205D7F748E9C86287499A /* Pods_SQReachability_Tests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F24EA3C22C3DA7508662268B687BF898 /* SQReachability */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9AA252F1BE5E06F844060768A37D2F88 /* Build configuration list for PBXNativeTarget "SQReachability" */;
+			buildPhases = (
+				FC936B71B5D65B0D5B23E736F1D39FD6 /* Headers */,
+				A6AB904D28F3BA5E30EA49CB63AF156F /* Sources */,
+				52DCA5AC383D27F2611895943594A89D /* Frameworks */,
+				852C36879D87357F8437D654127BA1FA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SQReachability;
+			productName = SQReachability;
+			productReference = B0987C76F7CAA9504302EA5E221B7B1E /* SQReachability.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F869E56B03D2EEAFAF15B157705AFE11 /* Pods-SQReachability_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 74EEA256F69DD1E9931EAFA1066273AA /* Build configuration list for PBXNativeTarget "Pods-SQReachability_Example" */;
+			buildPhases = (
+				3E6BA6FAD76EACB2AFC114C19183D346 /* Headers */,
+				4783C5423078E4DFCF5D09AAEBF2BCE5 /* Sources */,
+				3A9A08EF3E1D5B6368DF106EA0C91A64 /* Frameworks */,
+				108D7DB6F17F3336EED3E473139A83EE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7CE695666F103D1770F1633C1C849F31 /* PBXTargetDependency */,
+			);
+			name = "Pods-SQReachability_Example";
+			productName = "Pods-SQReachability_Example";
+			productReference = 08084AACDC1455E0A3A46EAA179354FA /* Pods_SQReachability_Example.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1100;
+				LastUpgradeCheck = 1100;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 1EABB35C6B355CE454065B4681DC8EB2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F869E56B03D2EEAFAF15B157705AFE11 /* Pods-SQReachability_Example */,
+				45CF50CD1EEA0AFC6D5CE28790A3C426 /* Pods-SQReachability_Tests */,
+				F24EA3C22C3DA7508662268B687BF898 /* SQReachability */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		108D7DB6F17F3336EED3E473139A83EE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		852C36879D87357F8437D654127BA1FA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E032AB5E8B0A1B2C00558EF2A7AAF8B7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4783C5423078E4DFCF5D09AAEBF2BCE5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8573989FDE09E71ED824BAE0165BFE9B /* Pods-SQReachability_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4E5747A43FFE19ADDE04A4C6C2094342 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99A66FBF0436929347C3AA330402A449 /* Pods-SQReachability_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6AB904D28F3BA5E30EA49CB63AF156F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				13F308A9DD33C4AF797797717D6F2773 /* Reachability.m in Sources */,
+				BE1E144EA0A6376E37FF083887617BC4 /* SQNetWorkReachability.m in Sources */,
+				7259477AD59B85908F6DA068AFB07D17 /* SQReachability-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1A3C5D9F5235603AD56A6C353E835136 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-SQReachability_Example";
+			target = F869E56B03D2EEAFAF15B157705AFE11 /* Pods-SQReachability_Example */;
+			targetProxy = 5243675A2C0422A1897F35557D2ED8B2 /* PBXContainerItemProxy */;
+		};
+		7CE695666F103D1770F1633C1C849F31 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SQReachability;
+			target = F24EA3C22C3DA7508662268B687BF898 /* SQReachability */;
+			targetProxy = 0884F66330A61DACF6366280813D3271 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1F6BFBCEFADE0E38304B7DDD9C603354 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5894F7262B4C72B79CF8CEB5F59E5496 /* Pods-SQReachability_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQReachability_Tests/Pods-SQReachability_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQReachability_Tests/Pods-SQReachability_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		246CF14BAB97AC7203AE0B9BC6E48853 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 703C7F7908835208C3AD91B5D4693103 /* Pods-SQReachability_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQReachability_Example/Pods-SQReachability_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQReachability_Example/Pods-SQReachability_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		3DE2DB2EB4050CB1E0FD2F7FDC0388E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 42AC63573B63A8E4BF30372F1DFED743 /* SQReachability.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQReachability/SQReachability-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQReachability/SQReachability-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQReachability/SQReachability.modulemap";
+				PRODUCT_MODULE_NAME = SQReachability;
+				PRODUCT_NAME = SQReachability;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		524BB34BA4F286EFBA19E1D02450F929 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 79D454DBD23616F3CFB348C6529222FA /* SQReachability.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQReachability/SQReachability-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQReachability/SQReachability-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQReachability/SQReachability.modulemap";
+				PRODUCT_MODULE_NAME = SQReachability;
+				PRODUCT_NAME = SQReachability;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		9D9C47B1220FFD990ED4F90A19C906AF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5000318CD1E503CBF19A1B8B771684E0 /* Pods-SQReachability_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQReachability_Tests/Pods-SQReachability_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQReachability_Tests/Pods-SQReachability_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		F7A156CF2FE2AD5BFD78E2B97251AC0A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CA6516C3F2CA509F1A950A2B0B600AF7 /* Pods-SQReachability_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQReachability_Example/Pods-SQReachability_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQReachability_Example/Pods-SQReachability_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		123DB295B4FD399B9F4B5CF6CB60902B /* Build configuration list for PBXNativeTarget "Pods-SQReachability_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D9C47B1220FFD990ED4F90A19C906AF /* Debug */,
+				1F6BFBCEFADE0E38304B7DDD9C603354 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		74EEA256F69DD1E9931EAFA1066273AA /* Build configuration list for PBXNativeTarget "Pods-SQReachability_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A156CF2FE2AD5BFD78E2B97251AC0A /* Debug */,
+				246CF14BAB97AC7203AE0B9BC6E48853 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9AA252F1BE5E06F844060768A37D2F88 /* Build configuration list for PBXNativeTarget "SQReachability" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				524BB34BA4F286EFBA19E1D02450F929 /* Debug */,
+				3DE2DB2EB4050CB1E0FD2F7FDC0388E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

@@ -1,0 +1,16 @@
+PODS:
+  - SQLocationManager (0.1.5)
+
+DEPENDENCIES:
+  - SQLocationManager (from `../`)
+
+EXTERNAL SOURCES:
+  SQLocationManager:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  SQLocationManager: 2fa12a29f953742bec57e2e46335c0d41ef88cb5
+
+PODFILE CHECKSUM: e78e5ebe309f44f4f63d56ed5efcdde491608a72
+
+COCOAPODS: 1.11.2

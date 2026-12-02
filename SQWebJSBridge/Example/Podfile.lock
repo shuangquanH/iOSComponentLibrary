@@ -1,0 +1,16 @@
+PODS:
+  - SQWebJSBridge (0.1.0)
+
+DEPENDENCIES:
+  - SQWebJSBridge (from `../`)
+
+EXTERNAL SOURCES:
+  SQWebJSBridge:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  SQWebJSBridge: 47861e3f188dfe1f322477de5b1b3e8d24fda4af
+
+PODFILE CHECKSUM: c71cf2c484f1f6af8994762d2aa01de52a5e0cf9
+
+COCOAPODS: 1.10.0

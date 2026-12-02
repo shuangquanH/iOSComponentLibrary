@@ -1,0 +1,6 @@
+framework module SQSocialShare {
+  umbrella header "SQSocialShare-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '9.0'
+
+target 'SQWebJSBridge_Example' do
+  pod 'SQWebJSBridge', :path => '../'
+
+  target 'SQWebJSBridge_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end

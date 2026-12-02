@@ -1,0 +1,6 @@
+framework module SQCameraTool {
+  umbrella header "SQCameraTool-umbrella.h"
+
+  export *
+  module * { export * }
+}

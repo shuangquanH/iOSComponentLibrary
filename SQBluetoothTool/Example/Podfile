@@ -1,0 +1,16 @@
+use_frameworks!
+
+platform :ios, '9.0'
+
+target 'SQBluetoothTool_Example' do
+
+  pod 'SQUtils', :git => 'http://git2.superboss.cc/erp-pda-ios-components/squtils.git'
+
+  pod 'SQBluetoothTool', :path => '../'
+
+  target 'SQBluetoothTool_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end

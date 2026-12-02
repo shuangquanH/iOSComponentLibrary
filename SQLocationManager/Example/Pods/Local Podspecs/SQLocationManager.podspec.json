@@ -1,0 +1,22 @@
+{
+  "name": "SQLocationManager",
+  "version": "0.1.5",
+  "summary": "iOS端定位组件",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "http://git2.superboss.cc/erp-pda-ios-components/sqlocationmanager",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "黄双全": "jueer.hsq@raycloud.com"
+  },
+  "source": {
+    "git": "http://git2.superboss.cc/erp-pda-ios-components/sqlocationmanager.git",
+    "tag": "0.1.5"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "source_files": "SQLocationManager/Classes/**/*"
+}

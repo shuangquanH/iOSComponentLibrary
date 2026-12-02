@@ -1,0 +1,6 @@
+framework module SQPhotoAlbum {
+  umbrella header "SQPhotoAlbum-umbrella.h"
+
+  export *
+  module * { export * }
+}

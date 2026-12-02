@@ -1,0 +1,16 @@
+use_frameworks!
+
+platform :ios, '9.0'
+
+target 'SQUtils_Example' do
+  
+  pod 'SQUtils', :path => '../'
+  
+  
+
+  target 'SQUtils_Tests' do
+    inherit! :search_paths
+  end
+  
+  
+end

@@ -1,0 +1,6 @@
+framework module SQAnimations {
+  umbrella header "SQAnimations-umbrella.h"
+
+  export *
+  module * { export * }
+}

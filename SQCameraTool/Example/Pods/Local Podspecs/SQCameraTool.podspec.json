@@ -1,0 +1,37 @@
+{
+  "name": "SQCameraTool",
+  "version": "0.1.2",
+  "summary": "摄像头相关组件",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "http://git2.superboss.cc/erp-pda-ios-components/sqcameratool.git",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "黄双全": "jueer.hsq@raycloud.com"
+  },
+  "source": {
+    "git": "http://git2.superboss.cc/erp-pda-ios-components/sqcameratool.git",
+    "tag": "0.1.2"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "source_files": "SQCameraTool/Classes/SWQRCodeViewController.{h,m}",
+  "resources": "SQCameraTool/Classes/SWQRCode.bundle",
+  "subspecs": [
+    {
+      "name": "Config",
+      "source_files": "SQCameraTool/Classes/Config/**/*"
+    },
+    {
+      "name": "View",
+      "source_files": "SQCameraTool/Classes/View/**/*"
+    },
+    {
+      "name": "LBXZXing",
+      "source_files": "SQCameraTool/Classes/LBXZXing/**/*"
+    }
+  ]
+}

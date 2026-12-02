@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+
+<html>
+
+    
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+        <title>WKWebView使用WebviewJavaScriptBridge</title>
+    </head>
+    
+    
+    
+    <body>
+        <input id="input" type="text" placeholder="this a input"/>
+        
+        <button class="button" onclick="clickFocusBtn()">focus input</button>
+        
+        <button class="button" onclick="firstClick()">第一个按钮</button>
+        <button class="button" onclick="secondClick()">第二个按钮</button>
+        <button class="button" onclick="thirdClick()">选择图片</button>
+        
+        <div id="setText"></div>
+        
+        <img id="setImage"></img>
+    </body>
+    
+    
+    
+    <style type="text/css">
+        body {
+            text-align:center;
+        }
+        #input {
+            margin-top:20px;
+            margin-bottom:25px;
+            width:300px;
+            height:44px;
+        }
+        .button {
+            text-align: center;
+            width: 300px;
+            height: 44px;
+            line-height: 44px;
+            margin-bottom:20px;
+        }
+        #setText {
+            width: 300px;
+            height: 44px;
+            margin:10px auto;
+            text-align: center;
+            padding:0 auto;
+            line-height:44px;
+            
+            border:0.5px solid #000;
+            border-radius: 2px;
+        }
+        #setImage {
+            width: 100%;
+            height: auto;
+            margin: 10 auto;
+            border-radius: 5px;
+        }
+    </style>
+    
+    
+    <script src="https://cdn.bootcss.com/vConsole/3.2.0/vconsole.min.js"></script>
+    <script type="text/javascript">
+        new VConsole();
+    </script>
+        
+    <!--    原始方法-->
+    <script type="text/javascript">
+        //初始化方法:
+        function setupWebViewJavascriptBridge(callback) {
+            if (window.WebViewJavascriptBridge) {return callback(WebViewJavascriptBridge);}
+            if (window.WVJBCallbacks) {return window.WVJBCallbacks.push(callback);}
+            window.WVJBCallbacks = [callback];
+            var WVJBIframe = document.createElement('iframe');
+            WVJBIframe.style.display = 'none';
+            WVJBIframe.src = 'https://__bridge_loaded__';
+            document.documentElement.appendChild(WVJBIframe);
+            setTimeout(function() { document.documentElement.removeChild(WVJBIframe) }, 0)
+        }
+        
+        
+        setupWebViewJavascriptBridge(function(bridge) {//注册方法:
+            
+            bridge.registerHandler("showTextOnDiv", function(data, responseHandler) {
+                var textDiv = document.getElementById("setText");
+                textDiv.innerHTML = data;
+                responseHandler("JS已经显示了文本信息!");//给OC回调一个字符串
+            });
+            
+            bridge.registerHandler("showImageOnDiv", function(data, responseHandler) {
+                var img = document.getElementById("setImage");
+                img.src='data:image/jpeg;base64,'+data;
+                responseHandler("JS已经展示了图片!");//给OC回调一个字符串
+            });
+            
+        });
+
+        
+        function firstClick() {//Actions:
+            WebViewJavascriptBridge.callHandler("firstClick", {"type":"从js传递过来的参数"}, function(response) {
+                var textDiv = document.getElementById("setText");
+                textDiv.innerHTML = response;
+            });
+        }
+        function secondClick() {
+            WebViewJavascriptBridge.callHandler("secondClick", {"type":"secondClick"}, function(response) {
+                var textDiv = document.getElementById("setText");
+                textDiv.innerHTML = response;
+            });
+        }
+        function thirdClick() {
+            WebViewJavascriptBridge.callHandler("selectImage", {"type":"selectImage"}, function(response) {
+                var textDiv = document.getElementById("setText");
+                textDiv.innerHTML = response;
+            });
+        }
+        
+        
+        
+        
+        function clickFocusBtn() {
+            document.getElementById("input").focus();
+        }
+        
+        
+    </script>
+    
+
+</html>

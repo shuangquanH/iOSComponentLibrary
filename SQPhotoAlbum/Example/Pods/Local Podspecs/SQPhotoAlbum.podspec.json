@@ -1,0 +1,48 @@
+{
+  "name": "SQPhotoAlbum",
+  "version": "0.1.4",
+  "summary": "高性能\\低功耗\\面向对象即用即销\\图片选择器",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "http://git2.superboss.cc/erp-pda-ios-components",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "黄双全": "jueer.hsq@raycloud.com"
+  },
+  "source": {
+    "git": "http://git2.superboss.cc/erp-pda-ios-components/sqphotoalbum.git",
+    "tag": "0.1.4"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "source_files": "SQPhotoAlbum/Classes/*",
+  "resources": "SQPhotoAlbum/Assets/SQPhotoAlbum.bundle",
+  "dependencies": {
+    "YYCash": [
+
+    ]
+  },
+  "subspecs": [
+    {
+      "name": "Services",
+      "source_files": "SQPhotoAlbum/Classes/Services/*"
+    },
+    {
+      "name": "Views",
+      "source_files": "SQPhotoAlbum/Classes/Views/*",
+      "subspecs": [
+        {
+          "name": "Controller",
+          "source_files": "SQPhotoAlbum/Classes/Views/Controller/*"
+        },
+        {
+          "name": "View",
+          "source_files": "SQPhotoAlbum/Classes/Views/View/*"
+        }
+      ]
+    }
+  ]
+}

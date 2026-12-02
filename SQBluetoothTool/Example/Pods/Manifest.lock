@@ -1,0 +1,49 @@
+PODS:
+  - SQBluetoothTool (0.2.0):
+    - SQUtils
+  - SQUtils (0.4.0):
+    - SQUtils/Bases (= 0.4.0)
+    - SQUtils/Categories (= 0.4.0)
+    - SQUtils/Tools (= 0.4.0)
+    - SQUtils/Views (= 0.4.0)
+  - SQUtils/Bases (0.4.0):
+    - SQUtils/Bases/BaseController (= 0.4.0)
+    - SQUtils/Bases/BaseModel (= 0.4.0)
+    - SQUtils/Bases/BaseView (= 0.4.0)
+  - SQUtils/Bases/BaseController (0.4.0)
+  - SQUtils/Bases/BaseModel (0.4.0)
+  - SQUtils/Bases/BaseView (0.4.0)
+  - SQUtils/Categories (0.4.0)
+  - SQUtils/Tools (0.4.0)
+  - SQUtils/Views (0.4.0):
+    - SQUtils/Views/SQAlertAndSheet (= 0.4.0)
+    - SQUtils/Views/SQAsyncDraw (= 0.4.0)
+    - SQUtils/Views/SQDatePickerView (= 0.4.0)
+    - SQUtils/Views/YYWebImage (= 0.4.0)
+  - SQUtils/Views/SQAlertAndSheet (0.4.0)
+  - SQUtils/Views/SQAsyncDraw (0.4.0)
+  - SQUtils/Views/SQDatePickerView (0.4.0)
+  - SQUtils/Views/YYWebImage (0.4.0)
+
+DEPENDENCIES:
+  - SQBluetoothTool (from `../`)
+  - SQUtils (from `http://git2.superboss.cc/erp-pda-ios-components/squtils.git`)
+
+EXTERNAL SOURCES:
+  SQBluetoothTool:
+    :path: "../"
+  SQUtils:
+    :git: http://git2.superboss.cc/erp-pda-ios-components/squtils.git
+
+CHECKOUT OPTIONS:
+  SQUtils:
+    :commit: 5e8d3ba824d8630d06659dd4a816f6aefcee64bb
+    :git: http://git2.superboss.cc/erp-pda-ios-components/squtils.git
+
+SPEC CHECKSUMS:
+  SQBluetoothTool: 5b3a4698fb4e8d3104d5db414879ce61a2c4b9c7
+  SQUtils: d054b53825afd31c57f13bba08e57a2f4e000f45
+
+PODFILE CHECKSUM: ee8f1edae0591628c73ecaef4803c2e21388788a
+
+COCOAPODS: 1.11.2

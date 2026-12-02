@@ -1,0 +1,6 @@
+framework module SQLogServer {
+  umbrella header "SQLogServer-umbrella.h"
+
+  export *
+  module * { export * }
+}

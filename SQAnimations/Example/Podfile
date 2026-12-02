@@ -1,0 +1,17 @@
+use_frameworks!
+
+platform :ios, '9.0'
+
+target 'SQAnimations_Example' do
+
+  pod 'lottie-ios'
+  pod 'Masonry'
+
+  pod 'SQAnimations', :path => '../'
+
+  target 'SQAnimations_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end

@@ -1,0 +1,24 @@
+PODS:
+  - SQPhotoAlbum (0.1.4):
+    - SQPhotoAlbum/Services (= 0.1.4)
+    - SQPhotoAlbum/Views (= 0.1.4)
+  - SQPhotoAlbum/Services (0.1.4)
+  - SQPhotoAlbum/Views (0.1.4):
+    - SQPhotoAlbum/Views/Controller (= 0.1.4)
+    - SQPhotoAlbum/Views/View (= 0.1.4)
+  - SQPhotoAlbum/Views/Controller (0.1.4)
+  - SQPhotoAlbum/Views/View (0.1.4)
+
+DEPENDENCIES:
+  - SQPhotoAlbum (from `../`)
+
+EXTERNAL SOURCES:
+  SQPhotoAlbum:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  SQPhotoAlbum: a581929b2e321bd8dc2488b56df7da60a815d367
+
+PODFILE CHECKSUM: b921f9f073d1929356966efe416c2c13318b57f1
+
+COCOAPODS: 1.11.2

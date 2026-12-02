@@ -1,0 +1,22 @@
+{
+  "name": "SQWebJSBridge",
+  "version": "0.1.0",
+  "summary": "A short description of SQWebJSBridge.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/黄双全/SQWebJSBridge",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "黄双全": "jueer.hsq@raycloud.com"
+  },
+  "source": {
+    "git": "https://github.com/黄双全/SQWebJSBridge.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "source_files": "SQWebJSBridge/Classes/**/*"
+}

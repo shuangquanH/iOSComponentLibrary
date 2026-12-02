@@ -1,0 +1,774 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C16B9A8478A2BA1A484A130ECDAC962 /* Pods-SQDeviceRingServer_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 407CEA16089E5044C9A8F973EF290F69 /* Pods-SQDeviceRingServer_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		27EFBA77D2C3BAB5811C0D933DA5C0D2 /* SQDeviceRingServer.m in Sources */ = {isa = PBXBuildFile; fileRef = 96F37D496E9B667AB301A0C1BD4F79A9 /* SQDeviceRingServer.m */; };
+		3132800D47AB6BF3FA549B85F8D2FD55 /* SQDeviceRingServer-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 397EC694A94BA75A71CEDE348A790B99 /* SQDeviceRingServer-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		61302099873AAFD20C6010E105BF9E43 /* SQDeviceRingServer.h in Headers */ = {isa = PBXBuildFile; fileRef = 11E30F0E3AE03325862F8F7135D15A88 /* SQDeviceRingServer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		63D2E92FBD6AC207C920DC10D330A719 /* Pods-SQDeviceRingServer_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3DFD03266E179771EFE221E228ADC2F6 /* Pods-SQDeviceRingServer_Tests-dummy.m */; };
+		6B3493067A93F388BBBDDFB8F22068AA /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		88F9A7FB96AE9BF06109083EEBB80362 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		9A6739AD075A1D1898CFABDE878154E6 /* Pods-SQDeviceRingServer_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 38E3E2CE8DE8115CF58EC15946D57015 /* Pods-SQDeviceRingServer_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A162C730EB904A116F395E8251079D00 /* SQDeviceRingServer-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = DC3B62AA52D56737DAF574D0195C9892 /* SQDeviceRingServer-dummy.m */; };
+		A768D9F5895DDB870CC7EB5DA8A9E947 /* Pods-SQDeviceRingServer_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = D7F4151091B5F4C214DBC6D2073A13A5 /* Pods-SQDeviceRingServer_Example-dummy.m */; };
+		EF695BB5ACF3052B1296C26CC0F0C3F1 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		03478BD0A2070BDB646A969AB77FF4F8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 89017FB761A08C5D3EAF25C15EA5400C;
+			remoteInfo = SQDeviceRingServer;
+		};
+		D124ED23D507704F1E69740CD2B5A78E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5BB4369C40816BADE185947BD9056310;
+			remoteInfo = "Pods-SQDeviceRingServer_Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		06E24BF0F1AF682F7F580707B9B0F46F /* Pods_SQDeviceRingServer_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SQDeviceRingServer_Example.framework; path = "Pods-SQDeviceRingServer_Example.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		088B0CD2590D93728662B19BB369375A /* Pods-SQDeviceRingServer_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQDeviceRingServer_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		11E30F0E3AE03325862F8F7135D15A88 /* SQDeviceRingServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQDeviceRingServer.h; path = SQDeviceRingServer/Classes/SQDeviceRingServer.h; sourceTree = "<group>"; };
+		125619C3891CD47E461A455DD0DE1B54 /* Pods-SQDeviceRingServer_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQDeviceRingServer_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		15ECB2A909A7A3C048358839421D033D /* Pods-SQDeviceRingServer_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQDeviceRingServer_Example.release.xcconfig"; sourceTree = "<group>"; };
+		17078FE29E34537D2579535A734F958B /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		1B2BBF9C7A4B73CAEB045E6E29D95DD6 /* SQDeviceRingServer.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = SQDeviceRingServer.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		27A84EC4C33D236BEDE5313B42503A93 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		2C850538A4D722AF56D104F2AA867DDE /* SQDeviceRingServer-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQDeviceRingServer-prefix.pch"; sourceTree = "<group>"; };
+		2E7CE36E96693CDF2113AB289DDD14ED /* Pods-SQDeviceRingServer_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQDeviceRingServer_Example-Info.plist"; sourceTree = "<group>"; };
+		37FD4A2AB7937B01E95AAD6FD3C0BBBE /* SQDeviceRingServer-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SQDeviceRingServer-Info.plist"; sourceTree = "<group>"; };
+		38E3E2CE8DE8115CF58EC15946D57015 /* Pods-SQDeviceRingServer_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQDeviceRingServer_Tests-umbrella.h"; sourceTree = "<group>"; };
+		39068B9E360B370754E8FEF33536D480 /* Pods-SQDeviceRingServer_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQDeviceRingServer_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		397EC694A94BA75A71CEDE348A790B99 /* SQDeviceRingServer-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQDeviceRingServer-umbrella.h"; sourceTree = "<group>"; };
+		3DFD03266E179771EFE221E228ADC2F6 /* Pods-SQDeviceRingServer_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQDeviceRingServer_Tests-dummy.m"; sourceTree = "<group>"; };
+		407CEA16089E5044C9A8F973EF290F69 /* Pods-SQDeviceRingServer_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQDeviceRingServer_Example-umbrella.h"; sourceTree = "<group>"; };
+		46BC2906E8E7D1B501A2A0BE072AEB7A /* Pods-SQDeviceRingServer_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQDeviceRingServer_Example.modulemap"; sourceTree = "<group>"; };
+		4F80667D7E04784E2A2FFA5493C7DC17 /* Pods-SQDeviceRingServer_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQDeviceRingServer_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		50BD6CABEF5C0FC46DDBF1BB6D1948E8 /* Pods-SQDeviceRingServer_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQDeviceRingServer_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		550E9584246A1394255CAA4068FAE0C8 /* Pods-SQDeviceRingServer_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQDeviceRingServer_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		5B0574577853B7FE52C422D130712908 /* SQDeviceRingServer.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SQDeviceRingServer.modulemap; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		79A584F0D274E4FBEC9849766BE43273 /* Pods-SQDeviceRingServer_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQDeviceRingServer_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		96F37D496E9B667AB301A0C1BD4F79A9 /* SQDeviceRingServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQDeviceRingServer.m; path = SQDeviceRingServer/Classes/SQDeviceRingServer.m; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A3005CE668B3046A1545A8DF0760BD58 /* Pods_SQDeviceRingServer_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SQDeviceRingServer_Tests.framework; path = "Pods-SQDeviceRingServer_Tests.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A4F2D084E5E7461B58A0E25A6CAB0C27 /* SQDeviceRingServer.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQDeviceRingServer.release.xcconfig; sourceTree = "<group>"; };
+		CFA2939F29C47DBD4E464B9CF723E685 /* SQDeviceRingServer.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SQDeviceRingServer.framework; path = SQDeviceRingServer.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D49252C9A0527574078D3039BC53F332 /* Pods-SQDeviceRingServer_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQDeviceRingServer_Tests-Info.plist"; sourceTree = "<group>"; };
+		D7F4151091B5F4C214DBC6D2073A13A5 /* Pods-SQDeviceRingServer_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQDeviceRingServer_Example-dummy.m"; sourceTree = "<group>"; };
+		D89E8057694966C235EF06A136B8FC91 /* Pods-SQDeviceRingServer_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SQDeviceRingServer_Example-frameworks.sh"; sourceTree = "<group>"; };
+		DC3B62AA52D56737DAF574D0195C9892 /* SQDeviceRingServer-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SQDeviceRingServer-dummy.m"; sourceTree = "<group>"; };
+		E0525C26D537A71881B4A61BF86C2660 /* SQDeviceRingServer.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQDeviceRingServer.debug.xcconfig; sourceTree = "<group>"; };
+		ED4BDE90B36B9C57186786371C6589EF /* Pods-SQDeviceRingServer_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQDeviceRingServer_Tests.modulemap"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1EEC25652DE5A83BBD1B7CDFAB603DF4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88F9A7FB96AE9BF06109083EEBB80362 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		77725CBDF5120AC149B4BC9E00EC2757 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B3493067A93F388BBBDDFB8F22068AA /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF3CBEE29F408C0B761B546086DB2F1B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EF695BB5ACF3052B1296C26CC0F0C3F1 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1BF97C7983FB301CE23AC9A559224FAC /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				5B0574577853B7FE52C422D130712908 /* SQDeviceRingServer.modulemap */,
+				DC3B62AA52D56737DAF574D0195C9892 /* SQDeviceRingServer-dummy.m */,
+				37FD4A2AB7937B01E95AAD6FD3C0BBBE /* SQDeviceRingServer-Info.plist */,
+				2C850538A4D722AF56D104F2AA867DDE /* SQDeviceRingServer-prefix.pch */,
+				397EC694A94BA75A71CEDE348A790B99 /* SQDeviceRingServer-umbrella.h */,
+				E0525C26D537A71881B4A61BF86C2660 /* SQDeviceRingServer.debug.xcconfig */,
+				A4F2D084E5E7461B58A0E25A6CAB0C27 /* SQDeviceRingServer.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/SQDeviceRingServer";
+			sourceTree = "<group>";
+		};
+		25CA3E36E51A557ED6A6C2864E3FC099 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				34D46702B9D8228B89736A6AD68F105B /* SQDeviceRingServer */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		2D0149836EC844F7EFFE86512FECD635 /* Pods-SQDeviceRingServer_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				ED4BDE90B36B9C57186786371C6589EF /* Pods-SQDeviceRingServer_Tests.modulemap */,
+				088B0CD2590D93728662B19BB369375A /* Pods-SQDeviceRingServer_Tests-acknowledgements.markdown */,
+				550E9584246A1394255CAA4068FAE0C8 /* Pods-SQDeviceRingServer_Tests-acknowledgements.plist */,
+				3DFD03266E179771EFE221E228ADC2F6 /* Pods-SQDeviceRingServer_Tests-dummy.m */,
+				D49252C9A0527574078D3039BC53F332 /* Pods-SQDeviceRingServer_Tests-Info.plist */,
+				38E3E2CE8DE8115CF58EC15946D57015 /* Pods-SQDeviceRingServer_Tests-umbrella.h */,
+				79A584F0D274E4FBEC9849766BE43273 /* Pods-SQDeviceRingServer_Tests.debug.xcconfig */,
+				39068B9E360B370754E8FEF33536D480 /* Pods-SQDeviceRingServer_Tests.release.xcconfig */,
+			);
+			name = "Pods-SQDeviceRingServer_Tests";
+			path = "Target Support Files/Pods-SQDeviceRingServer_Tests";
+			sourceTree = "<group>";
+		};
+		34D46702B9D8228B89736A6AD68F105B /* SQDeviceRingServer */ = {
+			isa = PBXGroup;
+			children = (
+				11E30F0E3AE03325862F8F7135D15A88 /* SQDeviceRingServer.h */,
+				96F37D496E9B667AB301A0C1BD4F79A9 /* SQDeviceRingServer.m */,
+				F47FD5B05F0FF5842B0662D78FD92D3F /* Pod */,
+				1BF97C7983FB301CE23AC9A559224FAC /* Support Files */,
+			);
+			name = SQDeviceRingServer;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		496BE12DC0A12B57CDEC7050F505E7EB /* Pods-SQDeviceRingServer_Example */ = {
+			isa = PBXGroup;
+			children = (
+				46BC2906E8E7D1B501A2A0BE072AEB7A /* Pods-SQDeviceRingServer_Example.modulemap */,
+				50BD6CABEF5C0FC46DDBF1BB6D1948E8 /* Pods-SQDeviceRingServer_Example-acknowledgements.markdown */,
+				125619C3891CD47E461A455DD0DE1B54 /* Pods-SQDeviceRingServer_Example-acknowledgements.plist */,
+				D7F4151091B5F4C214DBC6D2073A13A5 /* Pods-SQDeviceRingServer_Example-dummy.m */,
+				D89E8057694966C235EF06A136B8FC91 /* Pods-SQDeviceRingServer_Example-frameworks.sh */,
+				2E7CE36E96693CDF2113AB289DDD14ED /* Pods-SQDeviceRingServer_Example-Info.plist */,
+				407CEA16089E5044C9A8F973EF290F69 /* Pods-SQDeviceRingServer_Example-umbrella.h */,
+				4F80667D7E04784E2A2FFA5493C7DC17 /* Pods-SQDeviceRingServer_Example.debug.xcconfig */,
+				15ECB2A909A7A3C048358839421D033D /* Pods-SQDeviceRingServer_Example.release.xcconfig */,
+			);
+			name = "Pods-SQDeviceRingServer_Example";
+			path = "Target Support Files/Pods-SQDeviceRingServer_Example";
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		5EBD4477B2AA737C38C8A4C9959F785A /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				496BE12DC0A12B57CDEC7050F505E7EB /* Pods-SQDeviceRingServer_Example */,
+				2D0149836EC844F7EFFE86512FECD635 /* Pods-SQDeviceRingServer_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				25CA3E36E51A557ED6A6C2864E3FC099 /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				D8D31753F24B9CC4DDA4458A037A3964 /* Products */,
+				5EBD4477B2AA737C38C8A4C9959F785A /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D8D31753F24B9CC4DDA4458A037A3964 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				06E24BF0F1AF682F7F580707B9B0F46F /* Pods_SQDeviceRingServer_Example.framework */,
+				A3005CE668B3046A1545A8DF0760BD58 /* Pods_SQDeviceRingServer_Tests.framework */,
+				CFA2939F29C47DBD4E464B9CF723E685 /* SQDeviceRingServer.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F47FD5B05F0FF5842B0662D78FD92D3F /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				27A84EC4C33D236BEDE5313B42503A93 /* LICENSE */,
+				17078FE29E34537D2579535A734F958B /* README.md */,
+				1B2BBF9C7A4B73CAEB045E6E29D95DD6 /* SQDeviceRingServer.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		02EBC21A08428FCAE9494DF424FE94BB /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C16B9A8478A2BA1A484A130ECDAC962 /* Pods-SQDeviceRingServer_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		879B46E54720C39F02EFDEE0DB457A5E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3132800D47AB6BF3FA549B85F8D2FD55 /* SQDeviceRingServer-umbrella.h in Headers */,
+				61302099873AAFD20C6010E105BF9E43 /* SQDeviceRingServer.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A49D9CCE8DFD209F4C5B5334FF5797ED /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A6739AD075A1D1898CFABDE878154E6 /* Pods-SQDeviceRingServer_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		5BB4369C40816BADE185947BD9056310 /* Pods-SQDeviceRingServer_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 75A773F50A42521A9C1AB07A82199EFD /* Build configuration list for PBXNativeTarget "Pods-SQDeviceRingServer_Example" */;
+			buildPhases = (
+				02EBC21A08428FCAE9494DF424FE94BB /* Headers */,
+				65D094F7059AF18C6AC3C4B2CBD42F69 /* Sources */,
+				1EEC25652DE5A83BBD1B7CDFAB603DF4 /* Frameworks */,
+				8532C408DD03E75DD9A315EFB706CB60 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E7DB524EE00245B337B111F12AD19638 /* PBXTargetDependency */,
+			);
+			name = "Pods-SQDeviceRingServer_Example";
+			productName = "Pods-SQDeviceRingServer_Example";
+			productReference = 06E24BF0F1AF682F7F580707B9B0F46F /* Pods_SQDeviceRingServer_Example.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		89017FB761A08C5D3EAF25C15EA5400C /* SQDeviceRingServer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5B679656D94488D559AED45A5BB96070 /* Build configuration list for PBXNativeTarget "SQDeviceRingServer" */;
+			buildPhases = (
+				879B46E54720C39F02EFDEE0DB457A5E /* Headers */,
+				AA4AC21B2653D4B13021648E6C33DAC5 /* Sources */,
+				77725CBDF5120AC149B4BC9E00EC2757 /* Frameworks */,
+				542F8ABD243C83DC4A2B568B82A0D465 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SQDeviceRingServer;
+			productName = SQDeviceRingServer;
+			productReference = CFA2939F29C47DBD4E464B9CF723E685 /* SQDeviceRingServer.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		E37478BE67DC2EE90EC5E99375E9FB94 /* Pods-SQDeviceRingServer_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 401DB91D6F23BD50C402F93CD6B7A21D /* Build configuration list for PBXNativeTarget "Pods-SQDeviceRingServer_Tests" */;
+			buildPhases = (
+				A49D9CCE8DFD209F4C5B5334FF5797ED /* Headers */,
+				B7491939070BD7B0C02B8B02FEC9F080 /* Sources */,
+				DF3CBEE29F408C0B761B546086DB2F1B /* Frameworks */,
+				0E9BAF51515781C6E8886AD5D25313DD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0065B59C71DE5730F7CB79E4B96BB6E2 /* PBXTargetDependency */,
+			);
+			name = "Pods-SQDeviceRingServer_Tests";
+			productName = "Pods-SQDeviceRingServer_Tests";
+			productReference = A3005CE668B3046A1545A8DF0760BD58 /* Pods_SQDeviceRingServer_Tests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1100;
+				LastUpgradeCheck = 1100;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = D8D31753F24B9CC4DDA4458A037A3964 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5BB4369C40816BADE185947BD9056310 /* Pods-SQDeviceRingServer_Example */,
+				E37478BE67DC2EE90EC5E99375E9FB94 /* Pods-SQDeviceRingServer_Tests */,
+				89017FB761A08C5D3EAF25C15EA5400C /* SQDeviceRingServer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0E9BAF51515781C6E8886AD5D25313DD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		542F8ABD243C83DC4A2B568B82A0D465 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8532C408DD03E75DD9A315EFB706CB60 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		65D094F7059AF18C6AC3C4B2CBD42F69 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A768D9F5895DDB870CC7EB5DA8A9E947 /* Pods-SQDeviceRingServer_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA4AC21B2653D4B13021648E6C33DAC5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A162C730EB904A116F395E8251079D00 /* SQDeviceRingServer-dummy.m in Sources */,
+				27EFBA77D2C3BAB5811C0D933DA5C0D2 /* SQDeviceRingServer.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B7491939070BD7B0C02B8B02FEC9F080 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				63D2E92FBD6AC207C920DC10D330A719 /* Pods-SQDeviceRingServer_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0065B59C71DE5730F7CB79E4B96BB6E2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-SQDeviceRingServer_Example";
+			target = 5BB4369C40816BADE185947BD9056310 /* Pods-SQDeviceRingServer_Example */;
+			targetProxy = D124ED23D507704F1E69740CD2B5A78E /* PBXContainerItemProxy */;
+		};
+		E7DB524EE00245B337B111F12AD19638 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SQDeviceRingServer;
+			target = 89017FB761A08C5D3EAF25C15EA5400C /* SQDeviceRingServer */;
+			targetProxy = 03478BD0A2070BDB646A969AB77FF4F8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0CD40AC56CAE62A18390B91EC2C72D21 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A4F2D084E5E7461B58A0E25A6CAB0C27 /* SQDeviceRingServer.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQDeviceRingServer/SQDeviceRingServer-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQDeviceRingServer/SQDeviceRingServer-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQDeviceRingServer/SQDeviceRingServer.modulemap";
+				PRODUCT_MODULE_NAME = SQDeviceRingServer;
+				PRODUCT_NAME = SQDeviceRingServer;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		41815DDF7308894ABECA59FC1A332EE6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E0525C26D537A71881B4A61BF86C2660 /* SQDeviceRingServer.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQDeviceRingServer/SQDeviceRingServer-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQDeviceRingServer/SQDeviceRingServer-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQDeviceRingServer/SQDeviceRingServer.modulemap";
+				PRODUCT_MODULE_NAME = SQDeviceRingServer;
+				PRODUCT_NAME = SQDeviceRingServer;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		7AA9CEF61BCC5C7D18D25D2265FD19AF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4F80667D7E04784E2A2FFA5493C7DC17 /* Pods-SQDeviceRingServer_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQDeviceRingServer_Example/Pods-SQDeviceRingServer_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQDeviceRingServer_Example/Pods-SQDeviceRingServer_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		A685AC2D3A2A230F0A67AB313FA5B674 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 39068B9E360B370754E8FEF33536D480 /* Pods-SQDeviceRingServer_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQDeviceRingServer_Tests/Pods-SQDeviceRingServer_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQDeviceRingServer_Tests/Pods-SQDeviceRingServer_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		FC88AF54A249BB4382E81EED140B922A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 79A584F0D274E4FBEC9849766BE43273 /* Pods-SQDeviceRingServer_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQDeviceRingServer_Tests/Pods-SQDeviceRingServer_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQDeviceRingServer_Tests/Pods-SQDeviceRingServer_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		FFC5AC99FEC1426A290CE553E0A243FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 15ECB2A909A7A3C048358839421D033D /* Pods-SQDeviceRingServer_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQDeviceRingServer_Example/Pods-SQDeviceRingServer_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQDeviceRingServer_Example/Pods-SQDeviceRingServer_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		401DB91D6F23BD50C402F93CD6B7A21D /* Build configuration list for PBXNativeTarget "Pods-SQDeviceRingServer_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC88AF54A249BB4382E81EED140B922A /* Debug */,
+				A685AC2D3A2A230F0A67AB313FA5B674 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5B679656D94488D559AED45A5BB96070 /* Build configuration list for PBXNativeTarget "SQDeviceRingServer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				41815DDF7308894ABECA59FC1A332EE6 /* Debug */,
+				0CD40AC56CAE62A18390B91EC2C72D21 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		75A773F50A42521A9C1AB07A82199EFD /* Build configuration list for PBXNativeTarget "Pods-SQDeviceRingServer_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7AA9CEF61BCC5C7D18D25D2265FD19AF /* Debug */,
+				FFC5AC99FEC1426A290CE553E0A243FC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

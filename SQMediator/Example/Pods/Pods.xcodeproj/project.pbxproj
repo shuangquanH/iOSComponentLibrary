@@ -1,0 +1,776 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0853892F936A5CFD67AABBB0B7EFAE44 /* Pods-SQMediator_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 78F7A4CA9E018D0ECF33EF201331DA46 /* Pods-SQMediator_Example-dummy.m */; };
+		139CA9082099778534E31914EAF5BB80 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3212113385A8FBBDB272BD23C409FF61 /* Foundation.framework */; };
+		18FFE6E13DF495DA0364BF386A1D7C8A /* Pods-SQMediator_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 0BE54FDE8EB1718802F54A20FF6466A6 /* Pods-SQMediator_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2E0106AD8AF173281526CB3E1719FCC1 /* Pods-SQMediator_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = B52E428216BF9A86FAAB83CD16E49626 /* Pods-SQMediator_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		33A236B5B5F0CC0E4F5B437D64F01279 /* SQMediator-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 803D113DF2C092B29C8382DEB8AE5996 /* SQMediator-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		89A8C404AF373588F733079FE8C33C6C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3212113385A8FBBDB272BD23C409FF61 /* Foundation.framework */; };
+		96D2B98755ED09F907825F709B93C7B5 /* SQMediator-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 6F1FEF9BF7DD16C25F91D54BD75FE797 /* SQMediator-dummy.m */; };
+		A6D1451F4D151A7A9CC5DAD4F997BD15 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3212113385A8FBBDB272BD23C409FF61 /* Foundation.framework */; };
+		B9D1D8426F15D8D74FB1752A87F4A686 /* SQMediator.h in Headers */ = {isa = PBXBuildFile; fileRef = 4CA8A7A3504644455C37E03BE1DBC627 /* SQMediator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D6EBAD48720C3ED4A11ACCA26BF6A38C /* SQMediator.m in Sources */ = {isa = PBXBuildFile; fileRef = 6E9BF3DB3968E6EA23A6BD0439DD3FC6 /* SQMediator.m */; };
+		EA1F40A0496532598FB823031F5567DC /* Pods-SQMediator_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 4AADC206707BF269387D0D79C90FD768 /* Pods-SQMediator_Tests-dummy.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		12D125C1DF96806AE2F6D4BD62948F2D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B0CDE6976CA16BFCE2C73FD5E0C16A7A;
+			remoteInfo = SQMediator;
+		};
+		348C86C8B83F4D012AB7DACA18295A0C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0BA9F24812BEDB6A2119732417AA7F90;
+			remoteInfo = "Pods-SQMediator_Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0BE54FDE8EB1718802F54A20FF6466A6 /* Pods-SQMediator_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQMediator_Example-umbrella.h"; sourceTree = "<group>"; };
+		1264E073A9F7122AAE9DCDADB6128389 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		16B403517E5574B2C2C672CE54ED1CE3 /* SQMediator-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SQMediator-Info.plist"; sourceTree = "<group>"; };
+		242BDAE201EF1EF39ADB904B80811A0C /* Pods_SQMediator_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SQMediator_Example.framework; path = "Pods-SQMediator_Example.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		300FDD5D04FEEF6BD6004646E0DBFDDC /* Pods-SQMediator_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SQMediator_Example-frameworks.sh"; sourceTree = "<group>"; };
+		311EFFCF4B390398A2F9B75C3A95E224 /* Pods-SQMediator_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQMediator_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		3212113385A8FBBDB272BD23C409FF61 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS12.2.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3476597E8A0EFBE40668A4684087E93D /* Pods-SQMediator_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQMediator_Example.release.xcconfig"; sourceTree = "<group>"; };
+		34AC25D80198663BC574265182AB500F /* SQMediator.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQMediator.release.xcconfig; sourceTree = "<group>"; };
+		3E6DED1BCD27679EA1CECF803B3F1921 /* Pods-SQMediator_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQMediator_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		3EF2A65F539491484ED66FC00FE82F99 /* SQMediator.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQMediator.debug.xcconfig; sourceTree = "<group>"; };
+		4AADC206707BF269387D0D79C90FD768 /* Pods-SQMediator_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQMediator_Tests-dummy.m"; sourceTree = "<group>"; };
+		4CA8A7A3504644455C37E03BE1DBC627 /* SQMediator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQMediator.h; path = SQMediator/Classes/SQMediator.h; sourceTree = "<group>"; };
+		5AF62C37E7B2D35E711F50F08172514C /* Pods-SQMediator_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQMediator_Tests-Info.plist"; sourceTree = "<group>"; };
+		611C8DF7EF1398C112AFEEEF35FA9EB8 /* Pods-SQMediator_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQMediator_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		6E9BF3DB3968E6EA23A6BD0439DD3FC6 /* SQMediator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQMediator.m; path = SQMediator/Classes/SQMediator.m; sourceTree = "<group>"; };
+		6F1FEF9BF7DD16C25F91D54BD75FE797 /* SQMediator-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SQMediator-dummy.m"; sourceTree = "<group>"; };
+		78F7A4CA9E018D0ECF33EF201331DA46 /* Pods-SQMediator_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQMediator_Example-dummy.m"; sourceTree = "<group>"; };
+		803D113DF2C092B29C8382DEB8AE5996 /* SQMediator-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQMediator-umbrella.h"; sourceTree = "<group>"; };
+		880CC049BE958DAC9A5762CF033FAA2D /* Pods-SQMediator_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQMediator_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		92C197070185C1FBCF7C999FBB073290 /* SQMediator.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = SQMediator.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		95242C974B948A5685D9D068DFD00B36 /* Pods-SQMediator_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQMediator_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		99BD5FF2656A42B6031E63D9B9382033 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		9CEEFC35A42D0A46328972D7E1AA4103 /* Pods-SQMediator_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQMediator_Tests.modulemap"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A04B9F79D51C6694130F3DA57EB1566A /* SQMediator.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SQMediator.modulemap; sourceTree = "<group>"; };
+		A8644E7E287A24F76C91BB0DC73354EF /* Pods-SQMediator_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQMediator_Example.modulemap"; sourceTree = "<group>"; };
+		A9E7E3F5CEF29FDBC683698B212CB332 /* Pods-SQMediator_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQMediator_Example-Info.plist"; sourceTree = "<group>"; };
+		B2C28EE0B053B946674C7069B8DF5696 /* SQMediator.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SQMediator.framework; path = SQMediator.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B351BD8637D49E200499E7D014A4CAE6 /* Pods_SQMediator_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SQMediator_Tests.framework; path = "Pods-SQMediator_Tests.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B52E428216BF9A86FAAB83CD16E49626 /* Pods-SQMediator_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQMediator_Tests-umbrella.h"; sourceTree = "<group>"; };
+		CEC58573C6AC257DF001C90A1C940EF1 /* Pods-SQMediator_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQMediator_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		E77195147BFD7F577981730785E0077C /* SQMediator-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQMediator-prefix.pch"; sourceTree = "<group>"; };
+		ECD8424570281C120F06F219CBB02528 /* Pods-SQMediator_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQMediator_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		03421EBCCB1E18791EC9DBA0CFAABB96 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A6D1451F4D151A7A9CC5DAD4F997BD15 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5759D1F143F620EE0F250781E9DA163E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				139CA9082099778534E31914EAF5BB80 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		869A64EF8DA90FFFA8D6745F167FE9CB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89A8C404AF373588F733079FE8C33C6C /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00C66EE11B5D380CF17CB805B1BBD945 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				82A69A7955836ABEB9DCF9075E65A901 /* SQMediator */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		2EE52EA6D512C3CD2FF53F1BE86F177E /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				99BD5FF2656A42B6031E63D9B9382033 /* LICENSE */,
+				1264E073A9F7122AAE9DCDADB6128389 /* README.md */,
+				92C197070185C1FBCF7C999FBB073290 /* SQMediator.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		36064DECC0685DEACFDF3BAF94BB25E9 /* Pods-SQMediator_Example */ = {
+			isa = PBXGroup;
+			children = (
+				A8644E7E287A24F76C91BB0DC73354EF /* Pods-SQMediator_Example.modulemap */,
+				ECD8424570281C120F06F219CBB02528 /* Pods-SQMediator_Example-acknowledgements.markdown */,
+				3E6DED1BCD27679EA1CECF803B3F1921 /* Pods-SQMediator_Example-acknowledgements.plist */,
+				78F7A4CA9E018D0ECF33EF201331DA46 /* Pods-SQMediator_Example-dummy.m */,
+				300FDD5D04FEEF6BD6004646E0DBFDDC /* Pods-SQMediator_Example-frameworks.sh */,
+				A9E7E3F5CEF29FDBC683698B212CB332 /* Pods-SQMediator_Example-Info.plist */,
+				0BE54FDE8EB1718802F54A20FF6466A6 /* Pods-SQMediator_Example-umbrella.h */,
+				880CC049BE958DAC9A5762CF033FAA2D /* Pods-SQMediator_Example.debug.xcconfig */,
+				3476597E8A0EFBE40668A4684087E93D /* Pods-SQMediator_Example.release.xcconfig */,
+			);
+			name = "Pods-SQMediator_Example";
+			path = "Target Support Files/Pods-SQMediator_Example";
+			sourceTree = "<group>";
+		};
+		82A69A7955836ABEB9DCF9075E65A901 /* SQMediator */ = {
+			isa = PBXGroup;
+			children = (
+				4CA8A7A3504644455C37E03BE1DBC627 /* SQMediator.h */,
+				6E9BF3DB3968E6EA23A6BD0439DD3FC6 /* SQMediator.m */,
+				2EE52EA6D512C3CD2FF53F1BE86F177E /* Pod */,
+				A73F7A9EE6A31AB71E7238724F371447 /* Support Files */,
+			);
+			name = SQMediator;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		8CF5E979A2AB4C25E26D20FE239E71AB /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				36064DECC0685DEACFDF3BAF94BB25E9 /* Pods-SQMediator_Example */,
+				9424E3C7D937BF0FE5F75DB6E236D4BF /* Pods-SQMediator_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		9424E3C7D937BF0FE5F75DB6E236D4BF /* Pods-SQMediator_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				9CEEFC35A42D0A46328972D7E1AA4103 /* Pods-SQMediator_Tests.modulemap */,
+				611C8DF7EF1398C112AFEEEF35FA9EB8 /* Pods-SQMediator_Tests-acknowledgements.markdown */,
+				CEC58573C6AC257DF001C90A1C940EF1 /* Pods-SQMediator_Tests-acknowledgements.plist */,
+				4AADC206707BF269387D0D79C90FD768 /* Pods-SQMediator_Tests-dummy.m */,
+				5AF62C37E7B2D35E711F50F08172514C /* Pods-SQMediator_Tests-Info.plist */,
+				B52E428216BF9A86FAAB83CD16E49626 /* Pods-SQMediator_Tests-umbrella.h */,
+				95242C974B948A5685D9D068DFD00B36 /* Pods-SQMediator_Tests.debug.xcconfig */,
+				311EFFCF4B390398A2F9B75C3A95E224 /* Pods-SQMediator_Tests.release.xcconfig */,
+			);
+			name = "Pods-SQMediator_Tests";
+			path = "Target Support Files/Pods-SQMediator_Tests";
+			sourceTree = "<group>";
+		};
+		A73F7A9EE6A31AB71E7238724F371447 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				A04B9F79D51C6694130F3DA57EB1566A /* SQMediator.modulemap */,
+				6F1FEF9BF7DD16C25F91D54BD75FE797 /* SQMediator-dummy.m */,
+				16B403517E5574B2C2C672CE54ED1CE3 /* SQMediator-Info.plist */,
+				E77195147BFD7F577981730785E0077C /* SQMediator-prefix.pch */,
+				803D113DF2C092B29C8382DEB8AE5996 /* SQMediator-umbrella.h */,
+				3EF2A65F539491484ED66FC00FE82F99 /* SQMediator.debug.xcconfig */,
+				34AC25D80198663BC574265182AB500F /* SQMediator.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/SQMediator";
+			sourceTree = "<group>";
+		};
+		C0834CEBB1379A84116EF29F93051C60 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				3212113385A8FBBDB272BD23C409FF61 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				00C66EE11B5D380CF17CB805B1BBD945 /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				E1F58424458ABF9E0459240D90515CD4 /* Products */,
+				8CF5E979A2AB4C25E26D20FE239E71AB /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C0834CEBB1379A84116EF29F93051C60 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E1F58424458ABF9E0459240D90515CD4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				242BDAE201EF1EF39ADB904B80811A0C /* Pods_SQMediator_Example.framework */,
+				B351BD8637D49E200499E7D014A4CAE6 /* Pods_SQMediator_Tests.framework */,
+				B2C28EE0B053B946674C7069B8DF5696 /* SQMediator.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		6819422D5CFAD75FE7B0B19A14636470 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				18FFE6E13DF495DA0364BF386A1D7C8A /* Pods-SQMediator_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D76F6CD5B01A3F5C4D917CEFE28C970E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E0106AD8AF173281526CB3E1719FCC1 /* Pods-SQMediator_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7DC37A0E2C500066A994553D41468C0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				33A236B5B5F0CC0E4F5B437D64F01279 /* SQMediator-umbrella.h in Headers */,
+				B9D1D8426F15D8D74FB1752A87F4A686 /* SQMediator.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		0BA9F24812BEDB6A2119732417AA7F90 /* Pods-SQMediator_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13EA2B58D53BD65C206646E4D662E48E /* Build configuration list for PBXNativeTarget "Pods-SQMediator_Example" */;
+			buildPhases = (
+				6819422D5CFAD75FE7B0B19A14636470 /* Headers */,
+				8E86A217FB29ED2822294C5CC7FCA196 /* Sources */,
+				03421EBCCB1E18791EC9DBA0CFAABB96 /* Frameworks */,
+				8520CB54C6B0FD67AE3A7F3CC82020F2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				69C2ADD5C86DB57B11060500CB7F0AFC /* PBXTargetDependency */,
+			);
+			name = "Pods-SQMediator_Example";
+			productName = "Pods-SQMediator_Example";
+			productReference = 242BDAE201EF1EF39ADB904B80811A0C /* Pods_SQMediator_Example.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		80122066408B0E16E8E79FDF5AF078DA /* Pods-SQMediator_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D08079D9E37AE4850F818B22EF0AC0EC /* Build configuration list for PBXNativeTarget "Pods-SQMediator_Tests" */;
+			buildPhases = (
+				D76F6CD5B01A3F5C4D917CEFE28C970E /* Headers */,
+				07E99025A7AE11BD6148572A7735CC45 /* Sources */,
+				869A64EF8DA90FFFA8D6745F167FE9CB /* Frameworks */,
+				C7559BE716B95FB33520E49060C5AD0E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0E292BD8D0827DB1C5C0FC8FC910E002 /* PBXTargetDependency */,
+			);
+			name = "Pods-SQMediator_Tests";
+			productName = "Pods-SQMediator_Tests";
+			productReference = B351BD8637D49E200499E7D014A4CAE6 /* Pods_SQMediator_Tests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		B0CDE6976CA16BFCE2C73FD5E0C16A7A /* SQMediator */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B752A8B83A9FD58EAA9AC00BAABFFFB5 /* Build configuration list for PBXNativeTarget "SQMediator" */;
+			buildPhases = (
+				E7DC37A0E2C500066A994553D41468C0 /* Headers */,
+				054750C8E861CC9D2FD2B889E3739773 /* Sources */,
+				5759D1F143F620EE0F250781E9DA163E /* Frameworks */,
+				CD3D9C0B402FD9A66617EDCF01E7C89A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SQMediator;
+			productName = SQMediator;
+			productReference = B2C28EE0B053B946674C7069B8DF5696 /* SQMediator.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1100;
+				LastUpgradeCheck = 1100;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = E1F58424458ABF9E0459240D90515CD4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0BA9F24812BEDB6A2119732417AA7F90 /* Pods-SQMediator_Example */,
+				80122066408B0E16E8E79FDF5AF078DA /* Pods-SQMediator_Tests */,
+				B0CDE6976CA16BFCE2C73FD5E0C16A7A /* SQMediator */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8520CB54C6B0FD67AE3A7F3CC82020F2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C7559BE716B95FB33520E49060C5AD0E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD3D9C0B402FD9A66617EDCF01E7C89A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		054750C8E861CC9D2FD2B889E3739773 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96D2B98755ED09F907825F709B93C7B5 /* SQMediator-dummy.m in Sources */,
+				D6EBAD48720C3ED4A11ACCA26BF6A38C /* SQMediator.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		07E99025A7AE11BD6148572A7735CC45 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA1F40A0496532598FB823031F5567DC /* Pods-SQMediator_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E86A217FB29ED2822294C5CC7FCA196 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0853892F936A5CFD67AABBB0B7EFAE44 /* Pods-SQMediator_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0E292BD8D0827DB1C5C0FC8FC910E002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-SQMediator_Example";
+			target = 0BA9F24812BEDB6A2119732417AA7F90 /* Pods-SQMediator_Example */;
+			targetProxy = 348C86C8B83F4D012AB7DACA18295A0C /* PBXContainerItemProxy */;
+		};
+		69C2ADD5C86DB57B11060500CB7F0AFC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SQMediator;
+			target = B0CDE6976CA16BFCE2C73FD5E0C16A7A /* SQMediator */;
+			targetProxy = 12D125C1DF96806AE2F6D4BD62948F2D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		098361ED53257113EBCE7530474D568E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3EF2A65F539491484ED66FC00FE82F99 /* SQMediator.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQMediator/SQMediator-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQMediator/SQMediator-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQMediator/SQMediator.modulemap";
+				PRODUCT_MODULE_NAME = SQMediator;
+				PRODUCT_NAME = SQMediator;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		3E5D11ED4BEB84E9D84EBC68A0C4675A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 311EFFCF4B390398A2F9B75C3A95E224 /* Pods-SQMediator_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQMediator_Tests/Pods-SQMediator_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQMediator_Tests/Pods-SQMediator_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		4BE66A09A74FD25164AAB3C2645B9B93 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		7EF7227D9B20A1D549000096ACCB23D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		943D04563C39578C64F827E7C466FFED /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3476597E8A0EFBE40668A4684087E93D /* Pods-SQMediator_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQMediator_Example/Pods-SQMediator_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQMediator_Example/Pods-SQMediator_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		C9C4FDBE3983A23B766F89C468387E67 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 34AC25D80198663BC574265182AB500F /* SQMediator.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQMediator/SQMediator-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQMediator/SQMediator-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQMediator/SQMediator.modulemap";
+				PRODUCT_MODULE_NAME = SQMediator;
+				PRODUCT_NAME = SQMediator;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		D45EA7DC1F3F4A7510AE6502E5C63BB3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 95242C974B948A5685D9D068DFD00B36 /* Pods-SQMediator_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQMediator_Tests/Pods-SQMediator_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQMediator_Tests/Pods-SQMediator_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		E7279948F2FEC222DA914E7E30EA77C5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 880CC049BE958DAC9A5762CF033FAA2D /* Pods-SQMediator_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQMediator_Example/Pods-SQMediator_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQMediator_Example/Pods-SQMediator_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		13EA2B58D53BD65C206646E4D662E48E /* Build configuration list for PBXNativeTarget "Pods-SQMediator_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7279948F2FEC222DA914E7E30EA77C5 /* Debug */,
+				943D04563C39578C64F827E7C466FFED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7EF7227D9B20A1D549000096ACCB23D7 /* Debug */,
+				4BE66A09A74FD25164AAB3C2645B9B93 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B752A8B83A9FD58EAA9AC00BAABFFFB5 /* Build configuration list for PBXNativeTarget "SQMediator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				098361ED53257113EBCE7530474D568E /* Debug */,
+				C9C4FDBE3983A23B766F89C468387E67 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D08079D9E37AE4850F818B22EF0AC0EC /* Build configuration list for PBXNativeTarget "Pods-SQMediator_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D45EA7DC1F3F4A7510AE6502E5C63BB3 /* Debug */,
+				3E5D11ED4BEB84E9D84EBC68A0C4675A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

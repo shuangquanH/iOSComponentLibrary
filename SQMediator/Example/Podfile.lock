@@ -1,0 +1,16 @@
+PODS:
+  - SQMediator (0.1.0)
+
+DEPENDENCIES:
+  - SQMediator (from `../`)
+
+EXTERNAL SOURCES:
+  SQMediator:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  SQMediator: 47d04f62fe50f9294c7da47c0cd704c9fbf7a28b
+
+PODFILE CHECKSUM: 6185f830a540dc21eb9fdce68cc16ab5b6963072
+
+COCOAPODS: 1.9.3

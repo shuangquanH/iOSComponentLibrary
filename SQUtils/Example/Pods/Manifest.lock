@@ -1,0 +1,38 @@
+PODS:
+  - SQUtils (0.4.3):
+    - SQUtils/Bases (= 0.4.3)
+    - SQUtils/Categories (= 0.4.3)
+    - SQUtils/Tools (= 0.4.3)
+    - SQUtils/Views (= 0.4.3)
+  - SQUtils/Bases (0.4.3):
+    - SQUtils/Bases/BaseController (= 0.4.3)
+    - SQUtils/Bases/BaseModel (= 0.4.3)
+    - SQUtils/Bases/BaseView (= 0.4.3)
+  - SQUtils/Bases/BaseController (0.4.3)
+  - SQUtils/Bases/BaseModel (0.4.3)
+  - SQUtils/Bases/BaseView (0.4.3)
+  - SQUtils/Categories (0.4.3)
+  - SQUtils/Tools (0.4.3)
+  - SQUtils/Views (0.4.3):
+    - SQUtils/Views/SQAlertAndSheet (= 0.4.3)
+    - SQUtils/Views/SQAsyncDraw (= 0.4.3)
+    - SQUtils/Views/SQDatePickerView (= 0.4.3)
+    - SQUtils/Views/YYWebImage (= 0.4.3)
+  - SQUtils/Views/SQAlertAndSheet (0.4.3)
+  - SQUtils/Views/SQAsyncDraw (0.4.3)
+  - SQUtils/Views/SQDatePickerView (0.4.3)
+  - SQUtils/Views/YYWebImage (0.4.3)
+
+DEPENDENCIES:
+  - SQUtils (from `../`)
+
+EXTERNAL SOURCES:
+  SQUtils:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  SQUtils: 66eebdc92becd856f46b89465c527030c13df940
+
+PODFILE CHECKSUM: 29066e1efd2107d0ef852695f9955fc3a91ac665
+
+COCOAPODS: 1.11.2

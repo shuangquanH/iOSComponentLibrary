@@ -1,0 +1,1022 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0160319288209FA30AAAFADCDE435B94 /* SQPhotoAlbumManager.m in Sources */ = {isa = PBXBuildFile; fileRef = BE6C5661D03DCABE7ABF26EB64D8D909 /* SQPhotoAlbumManager.m */; };
+		01FCA786E0336B9418840E219E5F22F1 /* SQPhotoAlbumEditerViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = EA2E63128630B1290F38A048CF128A42 /* SQPhotoAlbumEditerViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		029C26CEC58725DE0C5CDAB2CCD21E96 /* SQPhotoAlbumGridView.h in Headers */ = {isa = PBXBuildFile; fileRef = CCEA6F6D0E5BBF89A873F57CF4985E31 /* SQPhotoAlbumGridView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0C39AF9B317449420749D3C6E762864A /* SQPhotoAlbumSource.h in Headers */ = {isa = PBXBuildFile; fileRef = 28E9B43AFEB4CB73BE96882ABBB7F924 /* SQPhotoAlbumSource.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1478F42B172F2010B53BC9AD52904514 /* SQPhotoAlbumPemValView.h in Headers */ = {isa = PBXBuildFile; fileRef = C31D0AFD5BF9A84E98A9E8A6F01E3FC3 /* SQPhotoAlbumPemValView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1DA95E49D1F8DDD70B723CCC4FEEE44D /* Pods-SQPhotoAlbum_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F6435D56B2606FA29B747F2ADBB400D8 /* Pods-SQPhotoAlbum_Tests-dummy.m */; };
+		1DD3632104447691940CF8B2C576824D /* SQPhotoAlbumViewsPresenter.h in Headers */ = {isa = PBXBuildFile; fileRef = 84F98E258B5311E7A471A5B85CC9860B /* SQPhotoAlbumViewsPresenter.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2756731EE8DB16A3A38C0BD5290BDE3C /* SQPhotoAlbumViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 1715B13D48B655588233F37D0A019FEA /* SQPhotoAlbumViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		29A028D970428E6B3AA6FEB5E95BA732 /* SQPhotoAlbumPreviewCollectionView.h in Headers */ = {isa = PBXBuildFile; fileRef = FBE00C43DFFD929F7735CD724FDDD34B /* SQPhotoAlbumPreviewCollectionView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2B8B3CCD98003D1B65CA5793E36285B0 /* SQBlurButton.h in Headers */ = {isa = PBXBuildFile; fileRef = C1B3851131A7FF2789CF828EB45E85B3 /* SQBlurButton.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		34C39E7D7B3B2C2776F1662B4047B688 /* SQPhotoAlbumCollectionView.h in Headers */ = {isa = PBXBuildFile; fileRef = D503FBE831D71499C9AB57CC9C730913 /* SQPhotoAlbumCollectionView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3EB8774F2460C3E6ECB5E61A44C7421D /* SQPhotoAlbumEditerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 77DC250477D79EA44534D8BBBAD9130A /* SQPhotoAlbumEditerViewController.m */; };
+		41629E59B1C87D01D16B4893582D25B8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		43C56CAD2B801464BAECDB2F7257A0A4 /* Pods-SQPhotoAlbum_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F8E4B25E497085A2AE83A3B368287F6C /* Pods-SQPhotoAlbum_Example-dummy.m */; };
+		44C607681F27C0126EE9028FB3DFCE49 /* SQAlbumConfigure.m in Sources */ = {isa = PBXBuildFile; fileRef = 1C28EAE872DA6D66CAA9A4F8583DEC8D /* SQAlbumConfigure.m */; };
+		47C245B69BD501AFDCBB374408A62E82 /* SQPhotoAlbumCollectionViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = C7D562F3E5DC7D056CBD0EDA075C7092 /* SQPhotoAlbumCollectionViewCell.m */; };
+		49F1CBD1062073A034AC29B3EE2C0A42 /* SQPhotoAlbumCameraViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 0015BFEED68F2E55016251D3D363E339 /* SQPhotoAlbumCameraViewController.m */; };
+		4F91AF8CFCB6D64E22B69F7DAEF0606F /* Pods-SQPhotoAlbum_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 8D4CD6A24B98D303477366AAFEA8BF7A /* Pods-SQPhotoAlbum_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		530A749A1C80ED2AF44992222B4AA6AB /* SQPhotoPreviewViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 303E63AB1140EB60A177719C599A9B57 /* SQPhotoPreviewViewController.m */; };
+		551C5D81B48AABA5AC80D5D23CDD3C1C /* SQPhotoAlbum.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 9340AE0BE158891A934B896C10DB01E3 /* SQPhotoAlbum.bundle */; };
+		55A1C4ABF9C9CFF590A78000E9D05294 /* SQPhotoPreviewViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 945EFBE40AD967C4B7E29DB078DDF81B /* SQPhotoPreviewViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5B123C3D4EC90AD01AC704916C1CB628 /* SQAlbumConfigure.h in Headers */ = {isa = PBXBuildFile; fileRef = 108841F71AB37A68A358D1B83D88CDFF /* SQAlbumConfigure.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5F2CA39181A38246F58CE3300C83B57D /* SQPhotoAlbumConfirmViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = F4DBCADBF4F75BD321B47172C8ED72CB /* SQPhotoAlbumConfirmViewController.m */; };
+		5F63E2DD8C1E301B89A2A93E68C0159E /* SQPhotoAlbumImageZoomView.h in Headers */ = {isa = PBXBuildFile; fileRef = CCDC07458E3BC260422D1BF478940855 /* SQPhotoAlbumImageZoomView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		602E86774AE8A415E93D58DB422DCC42 /* SQPhotoAlbumVideoPlayer.h in Headers */ = {isa = PBXBuildFile; fileRef = 0232FED7783726F1F3994FBD93997D50 /* SQPhotoAlbumVideoPlayer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6B58F23413EB7DF7123A319C0FE05340 /* SQPhotoAlbumViewsPresenter.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B19A382A66F669796036CBD3F9F380F /* SQPhotoAlbumViewsPresenter.m */; };
+		6C000C299A941BB0DE134931CE9BCCB2 /* Pods-SQPhotoAlbum_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = EB630DA34DFD8F9397F9E0CA31F7C870 /* Pods-SQPhotoAlbum_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		70D8F17FBF50CB5576AEDB2E016CC963 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		73AA1A10A92B7D91A33487803FF6D7A6 /* SQPhotoAlbumCollectionView.m in Sources */ = {isa = PBXBuildFile; fileRef = 70132C03AFBD86A1666D55141654833F /* SQPhotoAlbumCollectionView.m */; };
+		74FEBC28E71105405C1A19C5B0C06B8F /* SQPhotoAlbumPermission.m in Sources */ = {isa = PBXBuildFile; fileRef = 489702BD3EC4F0967A560873124C3C8A /* SQPhotoAlbumPermission.m */; };
+		75255566FCD95F4A6A0F6DACFCA9ACF4 /* SQPhotoAlbum-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 355B7BC080A946129107365696DB85EA /* SQPhotoAlbum-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7993CD0EF0C14EE1175179120F06F066 /* SQPhotoAlbumThumbnailCollectionView.m in Sources */ = {isa = PBXBuildFile; fileRef = E7139BEF8846BD49609CC301BA5353BF /* SQPhotoAlbumThumbnailCollectionView.m */; };
+		7A6BE62C24AF09A078E2C685BD074F26 /* SQPhotoAlbumSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 105A906AB7A09F2404C3695FB91706B4 /* SQPhotoAlbumSource.m */; };
+		7FE6BC80F44561D765E979F1F581953E /* SQPhotoAlbumGridView.m in Sources */ = {isa = PBXBuildFile; fileRef = 5806390D388A2B2F19D054E60210648B /* SQPhotoAlbumGridView.m */; };
+		80CC8F9C17432055467695A198F8A5DF /* SQPhotoPreviewCollectionViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = D27D025542DAFB77762D0CBBF3F00BF2 /* SQPhotoPreviewCollectionViewCell.m */; };
+		8B0FCE1AFAF2A3C153DA667243661406 /* SQPhotoPreviewCollectionViewCell.h in Headers */ = {isa = PBXBuildFile; fileRef = 4A9A9F54745E8965908415606E57B6C1 /* SQPhotoPreviewCollectionViewCell.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8EB0645390795DFF21D57E947CEFCBED /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		95F432E856F060A948D1106DF465B38B /* SQPhotoAlbumBaseCaptureView.m in Sources */ = {isa = PBXBuildFile; fileRef = 0BB1C4F3700B67416D1E0A3EBA1E3589 /* SQPhotoAlbumBaseCaptureView.m */; };
+		971BD7B9D8182FA457FE59AAD9125270 /* SQPhotoAlbumManager.h in Headers */ = {isa = PBXBuildFile; fileRef = CF1DA7C46AE7718BC946A25D11BA350F /* SQPhotoAlbumManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9A558DCAFC76FE5CF003ED2CAD1F4493 /* SQPhotoAlbumPerViewTab.m in Sources */ = {isa = PBXBuildFile; fileRef = 90F03D51EB7FCE3DF441AEB9072324A8 /* SQPhotoAlbumPerViewTab.m */; };
+		A00BD0946CFCCF996BABA3302DD64869 /* SQPhotoAlbumBaseViewsController.h in Headers */ = {isa = PBXBuildFile; fileRef = 59E9C77DDD41CD9F22346B3461409F0D /* SQPhotoAlbumBaseViewsController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A1F867ACFAB088E65C24EB2C86D8963D /* SQPhotoListViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 1BFE5C69A9EBB67D8A07069940E36D0C /* SQPhotoListViewController.m */; };
+		A48AC2621316A71FFE3548C9DDCB94B5 /* SQPhotoAlbumSelectButton.m in Sources */ = {isa = PBXBuildFile; fileRef = F35A2B876F7E3E5814BE0A1055E75BE3 /* SQPhotoAlbumSelectButton.m */; };
+		A5F557C4741C9C6764DF6A7FFC7F844F /* SQPhotoAlbumPemValView.m in Sources */ = {isa = PBXBuildFile; fileRef = 3F3BF0283E39B2B353584E847CE966EA /* SQPhotoAlbumPemValView.m */; };
+		AA32EB0B56066973BFCC1DABF321E428 /* SQPhotoAlbumBaseViewsController.m in Sources */ = {isa = PBXBuildFile; fileRef = 49CC29DC486ECC5255C11B49A8840A02 /* SQPhotoAlbumBaseViewsController.m */; };
+		AD57510AD8F46AE552FDD3A2B14899B6 /* SQPhotoAlbumStartButton.h in Headers */ = {isa = PBXBuildFile; fileRef = C961C7E522B7873EAB9CA81256209A8A /* SQPhotoAlbumStartButton.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B6E2C20ED3D9D5A637DAE939AF0E9C57 /* SQPhotoAlbumImageZoomView.m in Sources */ = {isa = PBXBuildFile; fileRef = D424D801BFA3FA4C61032BE5F8E77D87 /* SQPhotoAlbumImageZoomView.m */; };
+		B7AF6DB3A79B43425ED8565DE9DDA08E /* SQPhotoAlbumCameraViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = E6A2D5DEAB9785232B15D93D204D79F1 /* SQPhotoAlbumCameraViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BE03E39C11BA316EFBEEDD284C2C8810 /* SQPhotoAlbumViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A8C174A8A60D8069144F685779DA8880 /* SQPhotoAlbumViewController.m */; };
+		C623821C3106385F76EB47826FF98754 /* SQPhotoAlbum-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = CB1ADFF4D9F93D0E21DDEC3BB79672B7 /* SQPhotoAlbum-dummy.m */; };
+		C7844148028F3FCB8482A09AC06DD20D /* SQBlurButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 08D1C8BC050F86EF2B7C6BA67CFA73B0 /* SQBlurButton.m */; };
+		CEABEF6849356415A735824B8C847576 /* SQPhotoAlbumPreviewCollectionView.m in Sources */ = {isa = PBXBuildFile; fileRef = 58466820CEA66F3B6C41027F73512748 /* SQPhotoAlbumPreviewCollectionView.m */; };
+		CF45161D1D30398AB4B1D02921FF5DC9 /* SQPhotoAlbumThumbnailCollectionView.h in Headers */ = {isa = PBXBuildFile; fileRef = A3ECDEDAD1619824EE3D1DDCC71333C1 /* SQPhotoAlbumThumbnailCollectionView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DB8257B5D7AFDCAE6BC4754AEAC0F6A4 /* SQPhotoAlbumPermission.h in Headers */ = {isa = PBXBuildFile; fileRef = B4DFD7FCFA2F259C412F7D9C0456B084 /* SQPhotoAlbumPermission.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DBCA39D164D63DDB6C565F2A530C7D10 /* SQPhotoAlbumSelectButton.h in Headers */ = {isa = PBXBuildFile; fileRef = 82ABD546CF38AE20D2A6F1EC7D28D6EA /* SQPhotoAlbumSelectButton.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DBCF43DC36F44494F314B34E7BF126C3 /* SQPhotoAlbum.h in Headers */ = {isa = PBXBuildFile; fileRef = F4F3E5B3DD9280DCD7D0A154E10B1397 /* SQPhotoAlbum.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DD5A009CBCCF8E776413D1F6FFC3D4E8 /* SQPhotoAlbumPerViewTab.h in Headers */ = {isa = PBXBuildFile; fileRef = 94D303DCC7E6882B41AACD68D1595517 /* SQPhotoAlbumPerViewTab.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E0CDE7D4C9B1E31F16CE1B9E440C6F60 /* SQPhotoAlbumCollectionViewCell.h in Headers */ = {isa = PBXBuildFile; fileRef = FF5C45AE344F500644D6B3598F96D36D /* SQPhotoAlbumCollectionViewCell.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E1943E6FD73C1E49F46158E53FADA7FC /* SQPhotoListViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 48504200E5CCB75EDD1EF00649537B3A /* SQPhotoListViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E28B918CD7FFAE2E0E3D125FC048CC29 /* SQPhotoAlbumBaseCaptureView.h in Headers */ = {isa = PBXBuildFile; fileRef = 9F6CC7D9665392559BD997B01D446F7B /* SQPhotoAlbumBaseCaptureView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E5E4BACF3F3359E1CFE86BEE4A116EF2 /* SQPhotoAlbumEnumerations.h in Headers */ = {isa = PBXBuildFile; fileRef = 35CA0A878807FF5855E9A5078309DC17 /* SQPhotoAlbumEnumerations.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E6E1F3333F0FC0B6E12BC6E41C41C0F6 /* SQPhotoAlbumConfirmViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = A2B803F6161693F79FA101E7970514D6 /* SQPhotoAlbumConfirmViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F065714EA9BE871160D0A4F8C14A1238 /* SQPhotoAlbumStartButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 7724CA612331C6A6A1F2388EC5B37E6C /* SQPhotoAlbumStartButton.m */; };
+		FCD95D3F3E8460F7123A1EED4DB5FCE5 /* SQPhotoAlbumVideoPlayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 90B0C95F2EAE198793FCD7C00CF0F034 /* SQPhotoAlbumVideoPlayer.m */; };
+		FE6EE275434775CE8381408023381FB5 /* SQPhotoAlbum.m in Sources */ = {isa = PBXBuildFile; fileRef = D5B7981FE5B1572BD8AC321B1FDB083E /* SQPhotoAlbum.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		129E052DA3C6AC4C619D3C6B1A0EFEDD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FD966F79C98C5071A930673E94096F79;
+			remoteInfo = "Pods-SQPhotoAlbum_Example";
+		};
+		4E7109A8E3BD08F71C105768D5377781 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 73FCA28E6A90A05377570A4B943322C3;
+			remoteInfo = SQPhotoAlbum;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0015BFEED68F2E55016251D3D363E339 /* SQPhotoAlbumCameraViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumCameraViewController.m; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoAlbumCameraViewController.m; sourceTree = "<group>"; };
+		0232FED7783726F1F3994FBD93997D50 /* SQPhotoAlbumVideoPlayer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumVideoPlayer.h; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumVideoPlayer.h; sourceTree = "<group>"; };
+		06201E0223A8CD4AE20BCA6146E219F4 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		08D1C8BC050F86EF2B7C6BA67CFA73B0 /* SQBlurButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQBlurButton.m; path = SQPhotoAlbum/Classes/Views/View/SQBlurButton.m; sourceTree = "<group>"; };
+		0B7604EF4B5F1C12B28804B5C03BD8F5 /* Pods-SQPhotoAlbum_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQPhotoAlbum_Tests.modulemap"; sourceTree = "<group>"; };
+		0BB1C4F3700B67416D1E0A3EBA1E3589 /* SQPhotoAlbumBaseCaptureView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumBaseCaptureView.m; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumBaseCaptureView.m; sourceTree = "<group>"; };
+		105A906AB7A09F2404C3695FB91706B4 /* SQPhotoAlbumSource.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumSource.m; path = SQPhotoAlbum/Classes/Services/SQPhotoAlbumSource.m; sourceTree = "<group>"; };
+		108841F71AB37A68A358D1B83D88CDFF /* SQAlbumConfigure.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQAlbumConfigure.h; path = SQPhotoAlbum/Classes/Services/SQAlbumConfigure.h; sourceTree = "<group>"; };
+		1715B13D48B655588233F37D0A019FEA /* SQPhotoAlbumViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumViewController.h; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoAlbumViewController.h; sourceTree = "<group>"; };
+		1B19A382A66F669796036CBD3F9F380F /* SQPhotoAlbumViewsPresenter.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumViewsPresenter.m; path = SQPhotoAlbum/Classes/Views/SQPhotoAlbumViewsPresenter.m; sourceTree = "<group>"; };
+		1BFE5C69A9EBB67D8A07069940E36D0C /* SQPhotoListViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoListViewController.m; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoListViewController.m; sourceTree = "<group>"; };
+		1C28EAE872DA6D66CAA9A4F8583DEC8D /* SQAlbumConfigure.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQAlbumConfigure.m; path = SQPhotoAlbum/Classes/Services/SQAlbumConfigure.m; sourceTree = "<group>"; };
+		2283D3E0F1E5E71FF7A1545007DE8528 /* Pods-SQPhotoAlbum_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQPhotoAlbum_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		28E9B43AFEB4CB73BE96882ABBB7F924 /* SQPhotoAlbumSource.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumSource.h; path = SQPhotoAlbum/Classes/Services/SQPhotoAlbumSource.h; sourceTree = "<group>"; };
+		2A7CC609FE4836E60A6AB29856341792 /* SQPhotoAlbum */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SQPhotoAlbum; path = SQPhotoAlbum.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		303E63AB1140EB60A177719C599A9B57 /* SQPhotoPreviewViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoPreviewViewController.m; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoPreviewViewController.m; sourceTree = "<group>"; };
+		3488EF50E4DC16328FBC64DD8AD37A53 /* Pods-SQPhotoAlbum_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQPhotoAlbum_Example-Info.plist"; sourceTree = "<group>"; };
+		355B7BC080A946129107365696DB85EA /* SQPhotoAlbum-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQPhotoAlbum-umbrella.h"; sourceTree = "<group>"; };
+		35CA0A878807FF5855E9A5078309DC17 /* SQPhotoAlbumEnumerations.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumEnumerations.h; path = SQPhotoAlbum/Classes/Services/SQPhotoAlbumEnumerations.h; sourceTree = "<group>"; };
+		35F6FC0CBB58A1BF3EC4325BF417BC74 /* Pods-SQPhotoAlbum_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQPhotoAlbum_Tests-Info.plist"; sourceTree = "<group>"; };
+		3F3BF0283E39B2B353584E847CE966EA /* SQPhotoAlbumPemValView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumPemValView.m; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumPemValView.m; sourceTree = "<group>"; };
+		467D76CEC45AAC6889E6E049184BD177 /* Pods-SQPhotoAlbum_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQPhotoAlbum_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		48504200E5CCB75EDD1EF00649537B3A /* SQPhotoListViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoListViewController.h; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoListViewController.h; sourceTree = "<group>"; };
+		489702BD3EC4F0967A560873124C3C8A /* SQPhotoAlbumPermission.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumPermission.m; path = SQPhotoAlbum/Classes/Services/SQPhotoAlbumPermission.m; sourceTree = "<group>"; };
+		49CC29DC486ECC5255C11B49A8840A02 /* SQPhotoAlbumBaseViewsController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumBaseViewsController.m; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoAlbumBaseViewsController.m; sourceTree = "<group>"; };
+		4A9A9F54745E8965908415606E57B6C1 /* SQPhotoPreviewCollectionViewCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoPreviewCollectionViewCell.h; path = SQPhotoAlbum/Classes/Views/View/SQPhotoPreviewCollectionViewCell.h; sourceTree = "<group>"; };
+		4B05A2B17A07BA1F4989A47C8D76C171 /* Pods-SQPhotoAlbum_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SQPhotoAlbum_Example"; path = Pods_SQPhotoAlbum_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5806390D388A2B2F19D054E60210648B /* SQPhotoAlbumGridView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumGridView.m; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumGridView.m; sourceTree = "<group>"; };
+		58466820CEA66F3B6C41027F73512748 /* SQPhotoAlbumPreviewCollectionView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumPreviewCollectionView.m; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumPreviewCollectionView.m; sourceTree = "<group>"; };
+		59E9C77DDD41CD9F22346B3461409F0D /* SQPhotoAlbumBaseViewsController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumBaseViewsController.h; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoAlbumBaseViewsController.h; sourceTree = "<group>"; };
+		5C60FB3DC28731EF6CB811C8FEA9680B /* Pods-SQPhotoAlbum_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SQPhotoAlbum_Tests"; path = Pods_SQPhotoAlbum_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5C897D71C5B867B0570E3CC00EA59BBB /* SQPhotoAlbum-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SQPhotoAlbum-Info.plist"; sourceTree = "<group>"; };
+		6421EB3B215BECCBEFBBE79C67515A06 /* SQPhotoAlbum.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQPhotoAlbum.release.xcconfig; sourceTree = "<group>"; };
+		6648A34242976847971A64B87E725B9B /* SQPhotoAlbum.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQPhotoAlbum.debug.xcconfig; sourceTree = "<group>"; };
+		698AA7931C45D7A674670B3521512486 /* SQPhotoAlbum.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = SQPhotoAlbum.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		6BBCE04D645404E26C95ADC0FD2C58AA /* Pods-SQPhotoAlbum_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SQPhotoAlbum_Example-frameworks.sh"; sourceTree = "<group>"; };
+		70132C03AFBD86A1666D55141654833F /* SQPhotoAlbumCollectionView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumCollectionView.m; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumCollectionView.m; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		7724CA612331C6A6A1F2388EC5B37E6C /* SQPhotoAlbumStartButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumStartButton.m; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumStartButton.m; sourceTree = "<group>"; };
+		77DC250477D79EA44534D8BBBAD9130A /* SQPhotoAlbumEditerViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumEditerViewController.m; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoAlbumEditerViewController.m; sourceTree = "<group>"; };
+		81B095A62ED7E1D0CF3B4B0CF6AEC119 /* Pods-SQPhotoAlbum_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQPhotoAlbum_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		82ABD546CF38AE20D2A6F1EC7D28D6EA /* SQPhotoAlbumSelectButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumSelectButton.h; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumSelectButton.h; sourceTree = "<group>"; };
+		84F98E258B5311E7A471A5B85CC9860B /* SQPhotoAlbumViewsPresenter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumViewsPresenter.h; path = SQPhotoAlbum/Classes/Views/SQPhotoAlbumViewsPresenter.h; sourceTree = "<group>"; };
+		8627369FF41D5A758DFAA1404734CC90 /* SQPhotoAlbum.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SQPhotoAlbum.modulemap; sourceTree = "<group>"; };
+		8D4CD6A24B98D303477366AAFEA8BF7A /* Pods-SQPhotoAlbum_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQPhotoAlbum_Example-umbrella.h"; sourceTree = "<group>"; };
+		90B0C95F2EAE198793FCD7C00CF0F034 /* SQPhotoAlbumVideoPlayer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumVideoPlayer.m; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumVideoPlayer.m; sourceTree = "<group>"; };
+		90F03D51EB7FCE3DF441AEB9072324A8 /* SQPhotoAlbumPerViewTab.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumPerViewTab.m; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumPerViewTab.m; sourceTree = "<group>"; };
+		9340AE0BE158891A934B896C10DB01E3 /* SQPhotoAlbum.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = SQPhotoAlbum.bundle; path = SQPhotoAlbum/Assets/SQPhotoAlbum.bundle; sourceTree = "<group>"; };
+		93F80F12FACCA02F708E063E6E77E805 /* Pods-SQPhotoAlbum_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQPhotoAlbum_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		945EFBE40AD967C4B7E29DB078DDF81B /* SQPhotoPreviewViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoPreviewViewController.h; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoPreviewViewController.h; sourceTree = "<group>"; };
+		94D303DCC7E6882B41AACD68D1595517 /* SQPhotoAlbumPerViewTab.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumPerViewTab.h; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumPerViewTab.h; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9F6CC7D9665392559BD997B01D446F7B /* SQPhotoAlbumBaseCaptureView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumBaseCaptureView.h; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumBaseCaptureView.h; sourceTree = "<group>"; };
+		A2B803F6161693F79FA101E7970514D6 /* SQPhotoAlbumConfirmViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumConfirmViewController.h; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoAlbumConfirmViewController.h; sourceTree = "<group>"; };
+		A3ECDEDAD1619824EE3D1DDCC71333C1 /* SQPhotoAlbumThumbnailCollectionView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumThumbnailCollectionView.h; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumThumbnailCollectionView.h; sourceTree = "<group>"; };
+		A8C174A8A60D8069144F685779DA8880 /* SQPhotoAlbumViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumViewController.m; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoAlbumViewController.m; sourceTree = "<group>"; };
+		B4DFD7FCFA2F259C412F7D9C0456B084 /* SQPhotoAlbumPermission.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumPermission.h; path = SQPhotoAlbum/Classes/Services/SQPhotoAlbumPermission.h; sourceTree = "<group>"; };
+		B5E3B5414B8184EAA40BA626A63D5F3E /* Pods-SQPhotoAlbum_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQPhotoAlbum_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		B6BC60F08D7FED1BBCA532E68C3BC66E /* Pods-SQPhotoAlbum_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQPhotoAlbum_Example.modulemap"; sourceTree = "<group>"; };
+		BE6C5661D03DCABE7ABF26EB64D8D909 /* SQPhotoAlbumManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumManager.m; path = SQPhotoAlbum/Classes/Services/SQPhotoAlbumManager.m; sourceTree = "<group>"; };
+		C1B3851131A7FF2789CF828EB45E85B3 /* SQBlurButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQBlurButton.h; path = SQPhotoAlbum/Classes/Views/View/SQBlurButton.h; sourceTree = "<group>"; };
+		C31D0AFD5BF9A84E98A9E8A6F01E3FC3 /* SQPhotoAlbumPemValView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumPemValView.h; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumPemValView.h; sourceTree = "<group>"; };
+		C7D562F3E5DC7D056CBD0EDA075C7092 /* SQPhotoAlbumCollectionViewCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumCollectionViewCell.m; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumCollectionViewCell.m; sourceTree = "<group>"; };
+		C961C7E522B7873EAB9CA81256209A8A /* SQPhotoAlbumStartButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumStartButton.h; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumStartButton.h; sourceTree = "<group>"; };
+		C9AF3A5382D25FC062100277B924ADC2 /* Pods-SQPhotoAlbum_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQPhotoAlbum_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		CB1ADFF4D9F93D0E21DDEC3BB79672B7 /* SQPhotoAlbum-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SQPhotoAlbum-dummy.m"; sourceTree = "<group>"; };
+		CC44F59EC31D7BC0191A88AF17D6C2B9 /* SQPhotoAlbum-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQPhotoAlbum-prefix.pch"; sourceTree = "<group>"; };
+		CCDC07458E3BC260422D1BF478940855 /* SQPhotoAlbumImageZoomView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumImageZoomView.h; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumImageZoomView.h; sourceTree = "<group>"; };
+		CCEA6F6D0E5BBF89A873F57CF4985E31 /* SQPhotoAlbumGridView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumGridView.h; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumGridView.h; sourceTree = "<group>"; };
+		CF1DA7C46AE7718BC946A25D11BA350F /* SQPhotoAlbumManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumManager.h; path = SQPhotoAlbum/Classes/Services/SQPhotoAlbumManager.h; sourceTree = "<group>"; };
+		D0F4BA4538F9F59F7D1180BC11DFD57D /* Pods-SQPhotoAlbum_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQPhotoAlbum_Example.release.xcconfig"; sourceTree = "<group>"; };
+		D27D025542DAFB77762D0CBBF3F00BF2 /* SQPhotoPreviewCollectionViewCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoPreviewCollectionViewCell.m; path = SQPhotoAlbum/Classes/Views/View/SQPhotoPreviewCollectionViewCell.m; sourceTree = "<group>"; };
+		D424D801BFA3FA4C61032BE5F8E77D87 /* SQPhotoAlbumImageZoomView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumImageZoomView.m; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumImageZoomView.m; sourceTree = "<group>"; };
+		D503FBE831D71499C9AB57CC9C730913 /* SQPhotoAlbumCollectionView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumCollectionView.h; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumCollectionView.h; sourceTree = "<group>"; };
+		D5B7981FE5B1572BD8AC321B1FDB083E /* SQPhotoAlbum.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbum.m; path = SQPhotoAlbum/Classes/SQPhotoAlbum.m; sourceTree = "<group>"; };
+		E6A2D5DEAB9785232B15D93D204D79F1 /* SQPhotoAlbumCameraViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumCameraViewController.h; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoAlbumCameraViewController.h; sourceTree = "<group>"; };
+		E7139BEF8846BD49609CC301BA5353BF /* SQPhotoAlbumThumbnailCollectionView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumThumbnailCollectionView.m; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumThumbnailCollectionView.m; sourceTree = "<group>"; };
+		EA2E63128630B1290F38A048CF128A42 /* SQPhotoAlbumEditerViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumEditerViewController.h; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoAlbumEditerViewController.h; sourceTree = "<group>"; };
+		EB630DA34DFD8F9397F9E0CA31F7C870 /* Pods-SQPhotoAlbum_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQPhotoAlbum_Tests-umbrella.h"; sourceTree = "<group>"; };
+		EBE08F04359B9B7F0F346B61F93E6027 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		F35A2B876F7E3E5814BE0A1055E75BE3 /* SQPhotoAlbumSelectButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumSelectButton.m; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumSelectButton.m; sourceTree = "<group>"; };
+		F4DBCADBF4F75BD321B47172C8ED72CB /* SQPhotoAlbumConfirmViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPhotoAlbumConfirmViewController.m; path = SQPhotoAlbum/Classes/Views/Controller/SQPhotoAlbumConfirmViewController.m; sourceTree = "<group>"; };
+		F4F3E5B3DD9280DCD7D0A154E10B1397 /* SQPhotoAlbum.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbum.h; path = SQPhotoAlbum/Classes/SQPhotoAlbum.h; sourceTree = "<group>"; };
+		F6435D56B2606FA29B747F2ADBB400D8 /* Pods-SQPhotoAlbum_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQPhotoAlbum_Tests-dummy.m"; sourceTree = "<group>"; };
+		F8E4B25E497085A2AE83A3B368287F6C /* Pods-SQPhotoAlbum_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQPhotoAlbum_Example-dummy.m"; sourceTree = "<group>"; };
+		FBE00C43DFFD929F7735CD724FDDD34B /* SQPhotoAlbumPreviewCollectionView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumPreviewCollectionView.h; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumPreviewCollectionView.h; sourceTree = "<group>"; };
+		FF5C45AE344F500644D6B3598F96D36D /* SQPhotoAlbumCollectionViewCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPhotoAlbumCollectionViewCell.h; path = SQPhotoAlbum/Classes/Views/View/SQPhotoAlbumCollectionViewCell.h; sourceTree = "<group>"; };
+		FFDF8348E9D2E65F86D6B8082756582F /* Pods-SQPhotoAlbum_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQPhotoAlbum_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1935CF97F023C3012C90AE0D5F38AB4E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				70D8F17FBF50CB5576AEDB2E016CC963 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B9EB0FC6E47D946DA609550835304788 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41629E59B1C87D01D16B4893582D25B8 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3ECE0BA9F83361470C57AA9E44AF61C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8EB0645390795DFF21D57E947CEFCBED /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		04F0618F24266B3C29A5012E73CD4A19 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				84F98E258B5311E7A471A5B85CC9860B /* SQPhotoAlbumViewsPresenter.h */,
+				1B19A382A66F669796036CBD3F9F380F /* SQPhotoAlbumViewsPresenter.m */,
+				E73114383C96EE5A51EF89E1AA96E469 /* Controller */,
+				9434346780212D48D4E66B91131AD94A /* View */,
+			);
+			name = Views;
+			sourceTree = "<group>";
+		};
+		0797413FB44A8DF8D98113D8774FA563 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				7F3CB91509D2D54BE63E95BBA2DAF868 /* SQPhotoAlbum */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		3945DBE1ABDCE3258C727DF43811D614 /* Pods-SQPhotoAlbum_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				0B7604EF4B5F1C12B28804B5C03BD8F5 /* Pods-SQPhotoAlbum_Tests.modulemap */,
+				FFDF8348E9D2E65F86D6B8082756582F /* Pods-SQPhotoAlbum_Tests-acknowledgements.markdown */,
+				81B095A62ED7E1D0CF3B4B0CF6AEC119 /* Pods-SQPhotoAlbum_Tests-acknowledgements.plist */,
+				F6435D56B2606FA29B747F2ADBB400D8 /* Pods-SQPhotoAlbum_Tests-dummy.m */,
+				35F6FC0CBB58A1BF3EC4325BF417BC74 /* Pods-SQPhotoAlbum_Tests-Info.plist */,
+				EB630DA34DFD8F9397F9E0CA31F7C870 /* Pods-SQPhotoAlbum_Tests-umbrella.h */,
+				B5E3B5414B8184EAA40BA626A63D5F3E /* Pods-SQPhotoAlbum_Tests.debug.xcconfig */,
+				467D76CEC45AAC6889E6E049184BD177 /* Pods-SQPhotoAlbum_Tests.release.xcconfig */,
+			);
+			name = "Pods-SQPhotoAlbum_Tests";
+			path = "Target Support Files/Pods-SQPhotoAlbum_Tests";
+			sourceTree = "<group>";
+		};
+		448C89EFA503954D338CFF7CF153D4AE /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				108841F71AB37A68A358D1B83D88CDFF /* SQAlbumConfigure.h */,
+				1C28EAE872DA6D66CAA9A4F8583DEC8D /* SQAlbumConfigure.m */,
+				35CA0A878807FF5855E9A5078309DC17 /* SQPhotoAlbumEnumerations.h */,
+				CF1DA7C46AE7718BC946A25D11BA350F /* SQPhotoAlbumManager.h */,
+				BE6C5661D03DCABE7ABF26EB64D8D909 /* SQPhotoAlbumManager.m */,
+				B4DFD7FCFA2F259C412F7D9C0456B084 /* SQPhotoAlbumPermission.h */,
+				489702BD3EC4F0967A560873124C3C8A /* SQPhotoAlbumPermission.m */,
+				28E9B43AFEB4CB73BE96882ABBB7F924 /* SQPhotoAlbumSource.h */,
+				105A906AB7A09F2404C3695FB91706B4 /* SQPhotoAlbumSource.m */,
+			);
+			name = Services;
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		7F3CB91509D2D54BE63E95BBA2DAF868 /* SQPhotoAlbum */ = {
+			isa = PBXGroup;
+			children = (
+				9340AE0BE158891A934B896C10DB01E3 /* SQPhotoAlbum.bundle */,
+				F4F3E5B3DD9280DCD7D0A154E10B1397 /* SQPhotoAlbum.h */,
+				D5B7981FE5B1572BD8AC321B1FDB083E /* SQPhotoAlbum.m */,
+				E6E6B3E2C3702A8B4C1590D71C2A48F9 /* Pod */,
+				448C89EFA503954D338CFF7CF153D4AE /* Services */,
+				9A8A94426B7377F5A318D81BC134B53C /* Support Files */,
+				04F0618F24266B3C29A5012E73CD4A19 /* Views */,
+			);
+			name = SQPhotoAlbum;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		9434346780212D48D4E66B91131AD94A /* View */ = {
+			isa = PBXGroup;
+			children = (
+				C1B3851131A7FF2789CF828EB45E85B3 /* SQBlurButton.h */,
+				08D1C8BC050F86EF2B7C6BA67CFA73B0 /* SQBlurButton.m */,
+				9F6CC7D9665392559BD997B01D446F7B /* SQPhotoAlbumBaseCaptureView.h */,
+				0BB1C4F3700B67416D1E0A3EBA1E3589 /* SQPhotoAlbumBaseCaptureView.m */,
+				D503FBE831D71499C9AB57CC9C730913 /* SQPhotoAlbumCollectionView.h */,
+				70132C03AFBD86A1666D55141654833F /* SQPhotoAlbumCollectionView.m */,
+				FF5C45AE344F500644D6B3598F96D36D /* SQPhotoAlbumCollectionViewCell.h */,
+				C7D562F3E5DC7D056CBD0EDA075C7092 /* SQPhotoAlbumCollectionViewCell.m */,
+				CCEA6F6D0E5BBF89A873F57CF4985E31 /* SQPhotoAlbumGridView.h */,
+				5806390D388A2B2F19D054E60210648B /* SQPhotoAlbumGridView.m */,
+				CCDC07458E3BC260422D1BF478940855 /* SQPhotoAlbumImageZoomView.h */,
+				D424D801BFA3FA4C61032BE5F8E77D87 /* SQPhotoAlbumImageZoomView.m */,
+				C31D0AFD5BF9A84E98A9E8A6F01E3FC3 /* SQPhotoAlbumPemValView.h */,
+				3F3BF0283E39B2B353584E847CE966EA /* SQPhotoAlbumPemValView.m */,
+				94D303DCC7E6882B41AACD68D1595517 /* SQPhotoAlbumPerViewTab.h */,
+				90F03D51EB7FCE3DF441AEB9072324A8 /* SQPhotoAlbumPerViewTab.m */,
+				FBE00C43DFFD929F7735CD724FDDD34B /* SQPhotoAlbumPreviewCollectionView.h */,
+				58466820CEA66F3B6C41027F73512748 /* SQPhotoAlbumPreviewCollectionView.m */,
+				82ABD546CF38AE20D2A6F1EC7D28D6EA /* SQPhotoAlbumSelectButton.h */,
+				F35A2B876F7E3E5814BE0A1055E75BE3 /* SQPhotoAlbumSelectButton.m */,
+				C961C7E522B7873EAB9CA81256209A8A /* SQPhotoAlbumStartButton.h */,
+				7724CA612331C6A6A1F2388EC5B37E6C /* SQPhotoAlbumStartButton.m */,
+				A3ECDEDAD1619824EE3D1DDCC71333C1 /* SQPhotoAlbumThumbnailCollectionView.h */,
+				E7139BEF8846BD49609CC301BA5353BF /* SQPhotoAlbumThumbnailCollectionView.m */,
+				0232FED7783726F1F3994FBD93997D50 /* SQPhotoAlbumVideoPlayer.h */,
+				90B0C95F2EAE198793FCD7C00CF0F034 /* SQPhotoAlbumVideoPlayer.m */,
+				4A9A9F54745E8965908415606E57B6C1 /* SQPhotoPreviewCollectionViewCell.h */,
+				D27D025542DAFB77762D0CBBF3F00BF2 /* SQPhotoPreviewCollectionViewCell.m */,
+			);
+			name = View;
+			sourceTree = "<group>";
+		};
+		9A8A94426B7377F5A318D81BC134B53C /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				8627369FF41D5A758DFAA1404734CC90 /* SQPhotoAlbum.modulemap */,
+				CB1ADFF4D9F93D0E21DDEC3BB79672B7 /* SQPhotoAlbum-dummy.m */,
+				5C897D71C5B867B0570E3CC00EA59BBB /* SQPhotoAlbum-Info.plist */,
+				CC44F59EC31D7BC0191A88AF17D6C2B9 /* SQPhotoAlbum-prefix.pch */,
+				355B7BC080A946129107365696DB85EA /* SQPhotoAlbum-umbrella.h */,
+				6648A34242976847971A64B87E725B9B /* SQPhotoAlbum.debug.xcconfig */,
+				6421EB3B215BECCBEFBBE79C67515A06 /* SQPhotoAlbum.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/SQPhotoAlbum";
+			sourceTree = "<group>";
+		};
+		9E6E74EC668C5BA7043B3838D2F9D007 /* Pods-SQPhotoAlbum_Example */ = {
+			isa = PBXGroup;
+			children = (
+				B6BC60F08D7FED1BBCA532E68C3BC66E /* Pods-SQPhotoAlbum_Example.modulemap */,
+				C9AF3A5382D25FC062100277B924ADC2 /* Pods-SQPhotoAlbum_Example-acknowledgements.markdown */,
+				2283D3E0F1E5E71FF7A1545007DE8528 /* Pods-SQPhotoAlbum_Example-acknowledgements.plist */,
+				F8E4B25E497085A2AE83A3B368287F6C /* Pods-SQPhotoAlbum_Example-dummy.m */,
+				6BBCE04D645404E26C95ADC0FD2C58AA /* Pods-SQPhotoAlbum_Example-frameworks.sh */,
+				3488EF50E4DC16328FBC64DD8AD37A53 /* Pods-SQPhotoAlbum_Example-Info.plist */,
+				8D4CD6A24B98D303477366AAFEA8BF7A /* Pods-SQPhotoAlbum_Example-umbrella.h */,
+				93F80F12FACCA02F708E063E6E77E805 /* Pods-SQPhotoAlbum_Example.debug.xcconfig */,
+				D0F4BA4538F9F59F7D1180BC11DFD57D /* Pods-SQPhotoAlbum_Example.release.xcconfig */,
+			);
+			name = "Pods-SQPhotoAlbum_Example";
+			path = "Target Support Files/Pods-SQPhotoAlbum_Example";
+			sourceTree = "<group>";
+		};
+		B751786877B92871008FF184290EA453 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				9E6E74EC668C5BA7043B3838D2F9D007 /* Pods-SQPhotoAlbum_Example */,
+				3945DBE1ABDCE3258C727DF43811D614 /* Pods-SQPhotoAlbum_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		CE856F3AE26A07A7870B1D894FF976E6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4B05A2B17A07BA1F4989A47C8D76C171 /* Pods-SQPhotoAlbum_Example */,
+				5C60FB3DC28731EF6CB811C8FEA9680B /* Pods-SQPhotoAlbum_Tests */,
+				2A7CC609FE4836E60A6AB29856341792 /* SQPhotoAlbum */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				0797413FB44A8DF8D98113D8774FA563 /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				CE856F3AE26A07A7870B1D894FF976E6 /* Products */,
+				B751786877B92871008FF184290EA453 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E6E6B3E2C3702A8B4C1590D71C2A48F9 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				06201E0223A8CD4AE20BCA6146E219F4 /* LICENSE */,
+				EBE08F04359B9B7F0F346B61F93E6027 /* README.md */,
+				698AA7931C45D7A674670B3521512486 /* SQPhotoAlbum.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		E73114383C96EE5A51EF89E1AA96E469 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				59E9C77DDD41CD9F22346B3461409F0D /* SQPhotoAlbumBaseViewsController.h */,
+				49CC29DC486ECC5255C11B49A8840A02 /* SQPhotoAlbumBaseViewsController.m */,
+				E6A2D5DEAB9785232B15D93D204D79F1 /* SQPhotoAlbumCameraViewController.h */,
+				0015BFEED68F2E55016251D3D363E339 /* SQPhotoAlbumCameraViewController.m */,
+				A2B803F6161693F79FA101E7970514D6 /* SQPhotoAlbumConfirmViewController.h */,
+				F4DBCADBF4F75BD321B47172C8ED72CB /* SQPhotoAlbumConfirmViewController.m */,
+				EA2E63128630B1290F38A048CF128A42 /* SQPhotoAlbumEditerViewController.h */,
+				77DC250477D79EA44534D8BBBAD9130A /* SQPhotoAlbumEditerViewController.m */,
+				1715B13D48B655588233F37D0A019FEA /* SQPhotoAlbumViewController.h */,
+				A8C174A8A60D8069144F685779DA8880 /* SQPhotoAlbumViewController.m */,
+				48504200E5CCB75EDD1EF00649537B3A /* SQPhotoListViewController.h */,
+				1BFE5C69A9EBB67D8A07069940E36D0C /* SQPhotoListViewController.m */,
+				945EFBE40AD967C4B7E29DB078DDF81B /* SQPhotoPreviewViewController.h */,
+				303E63AB1140EB60A177719C599A9B57 /* SQPhotoPreviewViewController.m */,
+			);
+			name = Controller;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		113B19C3F9F78DC3173E5B804AD443A2 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C000C299A941BB0DE134931CE9BCCB2 /* Pods-SQPhotoAlbum_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		63D80FC91E2DB22F28E75F201E445EE2 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F91AF8CFCB6D64E22B69F7DAEF0606F /* Pods-SQPhotoAlbum_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5B2934A62228ADB9AA1F423EA46D534 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B123C3D4EC90AD01AC704916C1CB628 /* SQAlbumConfigure.h in Headers */,
+				2B8B3CCD98003D1B65CA5793E36285B0 /* SQBlurButton.h in Headers */,
+				DBCF43DC36F44494F314B34E7BF126C3 /* SQPhotoAlbum.h in Headers */,
+				75255566FCD95F4A6A0F6DACFCA9ACF4 /* SQPhotoAlbum-umbrella.h in Headers */,
+				E28B918CD7FFAE2E0E3D125FC048CC29 /* SQPhotoAlbumBaseCaptureView.h in Headers */,
+				A00BD0946CFCCF996BABA3302DD64869 /* SQPhotoAlbumBaseViewsController.h in Headers */,
+				B7AF6DB3A79B43425ED8565DE9DDA08E /* SQPhotoAlbumCameraViewController.h in Headers */,
+				34C39E7D7B3B2C2776F1662B4047B688 /* SQPhotoAlbumCollectionView.h in Headers */,
+				E0CDE7D4C9B1E31F16CE1B9E440C6F60 /* SQPhotoAlbumCollectionViewCell.h in Headers */,
+				E6E1F3333F0FC0B6E12BC6E41C41C0F6 /* SQPhotoAlbumConfirmViewController.h in Headers */,
+				01FCA786E0336B9418840E219E5F22F1 /* SQPhotoAlbumEditerViewController.h in Headers */,
+				E5E4BACF3F3359E1CFE86BEE4A116EF2 /* SQPhotoAlbumEnumerations.h in Headers */,
+				029C26CEC58725DE0C5CDAB2CCD21E96 /* SQPhotoAlbumGridView.h in Headers */,
+				5F63E2DD8C1E301B89A2A93E68C0159E /* SQPhotoAlbumImageZoomView.h in Headers */,
+				971BD7B9D8182FA457FE59AAD9125270 /* SQPhotoAlbumManager.h in Headers */,
+				1478F42B172F2010B53BC9AD52904514 /* SQPhotoAlbumPemValView.h in Headers */,
+				DB8257B5D7AFDCAE6BC4754AEAC0F6A4 /* SQPhotoAlbumPermission.h in Headers */,
+				DD5A009CBCCF8E776413D1F6FFC3D4E8 /* SQPhotoAlbumPerViewTab.h in Headers */,
+				29A028D970428E6B3AA6FEB5E95BA732 /* SQPhotoAlbumPreviewCollectionView.h in Headers */,
+				DBCA39D164D63DDB6C565F2A530C7D10 /* SQPhotoAlbumSelectButton.h in Headers */,
+				0C39AF9B317449420749D3C6E762864A /* SQPhotoAlbumSource.h in Headers */,
+				AD57510AD8F46AE552FDD3A2B14899B6 /* SQPhotoAlbumStartButton.h in Headers */,
+				CF45161D1D30398AB4B1D02921FF5DC9 /* SQPhotoAlbumThumbnailCollectionView.h in Headers */,
+				602E86774AE8A415E93D58DB422DCC42 /* SQPhotoAlbumVideoPlayer.h in Headers */,
+				2756731EE8DB16A3A38C0BD5290BDE3C /* SQPhotoAlbumViewController.h in Headers */,
+				1DD3632104447691940CF8B2C576824D /* SQPhotoAlbumViewsPresenter.h in Headers */,
+				E1943E6FD73C1E49F46158E53FADA7FC /* SQPhotoListViewController.h in Headers */,
+				8B0FCE1AFAF2A3C153DA667243661406 /* SQPhotoPreviewCollectionViewCell.h in Headers */,
+				55A1C4ABF9C9CFF590A78000E9D05294 /* SQPhotoPreviewViewController.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		73FCA28E6A90A05377570A4B943322C3 /* SQPhotoAlbum */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E305E373041841C7CE6F0D86B8EFE856 /* Build configuration list for PBXNativeTarget "SQPhotoAlbum" */;
+			buildPhases = (
+				F5B2934A62228ADB9AA1F423EA46D534 /* Headers */,
+				036B3B9112CDC1066710B0C2CE24AB70 /* Sources */,
+				1935CF97F023C3012C90AE0D5F38AB4E /* Frameworks */,
+				55D87132B02373A7690EF30A5C00971B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SQPhotoAlbum;
+			productName = SQPhotoAlbum;
+			productReference = 2A7CC609FE4836E60A6AB29856341792 /* SQPhotoAlbum */;
+			productType = "com.apple.product-type.framework";
+		};
+		8F30F40D5A155DDF0B63DC69BEC2EEC8 /* Pods-SQPhotoAlbum_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A204B795DE9B9AE0D4E21A6230973CD /* Build configuration list for PBXNativeTarget "Pods-SQPhotoAlbum_Tests" */;
+			buildPhases = (
+				113B19C3F9F78DC3173E5B804AD443A2 /* Headers */,
+				21DCFE5CCF707618076F832FAD143183 /* Sources */,
+				B9EB0FC6E47D946DA609550835304788 /* Frameworks */,
+				12326C04A6761DC59C953E4028E3802C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4CE93A4A1335940FAE6EB8340EFAB02B /* PBXTargetDependency */,
+			);
+			name = "Pods-SQPhotoAlbum_Tests";
+			productName = Pods_SQPhotoAlbum_Tests;
+			productReference = 5C60FB3DC28731EF6CB811C8FEA9680B /* Pods-SQPhotoAlbum_Tests */;
+			productType = "com.apple.product-type.framework";
+		};
+		FD966F79C98C5071A930673E94096F79 /* Pods-SQPhotoAlbum_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DA5E010C59FC6424B6E793EECD984A8D /* Build configuration list for PBXNativeTarget "Pods-SQPhotoAlbum_Example" */;
+			buildPhases = (
+				63D80FC91E2DB22F28E75F201E445EE2 /* Headers */,
+				A4D633EF015603F0DDB49FC8C70C76BF /* Sources */,
+				F3ECE0BA9F83361470C57AA9E44AF61C /* Frameworks */,
+				3D6A8345608097C47E729E02B4F20CB8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BFC111867FB5ED58852AE3EF6725512C /* PBXTargetDependency */,
+			);
+			name = "Pods-SQPhotoAlbum_Example";
+			productName = Pods_SQPhotoAlbum_Example;
+			productReference = 4B05A2B17A07BA1F4989A47C8D76C171 /* Pods-SQPhotoAlbum_Example */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1240;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = CE856F3AE26A07A7870B1D894FF976E6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FD966F79C98C5071A930673E94096F79 /* Pods-SQPhotoAlbum_Example */,
+				8F30F40D5A155DDF0B63DC69BEC2EEC8 /* Pods-SQPhotoAlbum_Tests */,
+				73FCA28E6A90A05377570A4B943322C3 /* SQPhotoAlbum */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		12326C04A6761DC59C953E4028E3802C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D6A8345608097C47E729E02B4F20CB8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		55D87132B02373A7690EF30A5C00971B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				551C5D81B48AABA5AC80D5D23CDD3C1C /* SQPhotoAlbum.bundle in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		036B3B9112CDC1066710B0C2CE24AB70 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44C607681F27C0126EE9028FB3DFCE49 /* SQAlbumConfigure.m in Sources */,
+				C7844148028F3FCB8482A09AC06DD20D /* SQBlurButton.m in Sources */,
+				FE6EE275434775CE8381408023381FB5 /* SQPhotoAlbum.m in Sources */,
+				C623821C3106385F76EB47826FF98754 /* SQPhotoAlbum-dummy.m in Sources */,
+				95F432E856F060A948D1106DF465B38B /* SQPhotoAlbumBaseCaptureView.m in Sources */,
+				AA32EB0B56066973BFCC1DABF321E428 /* SQPhotoAlbumBaseViewsController.m in Sources */,
+				49F1CBD1062073A034AC29B3EE2C0A42 /* SQPhotoAlbumCameraViewController.m in Sources */,
+				73AA1A10A92B7D91A33487803FF6D7A6 /* SQPhotoAlbumCollectionView.m in Sources */,
+				47C245B69BD501AFDCBB374408A62E82 /* SQPhotoAlbumCollectionViewCell.m in Sources */,
+				5F2CA39181A38246F58CE3300C83B57D /* SQPhotoAlbumConfirmViewController.m in Sources */,
+				3EB8774F2460C3E6ECB5E61A44C7421D /* SQPhotoAlbumEditerViewController.m in Sources */,
+				7FE6BC80F44561D765E979F1F581953E /* SQPhotoAlbumGridView.m in Sources */,
+				B6E2C20ED3D9D5A637DAE939AF0E9C57 /* SQPhotoAlbumImageZoomView.m in Sources */,
+				0160319288209FA30AAAFADCDE435B94 /* SQPhotoAlbumManager.m in Sources */,
+				A5F557C4741C9C6764DF6A7FFC7F844F /* SQPhotoAlbumPemValView.m in Sources */,
+				74FEBC28E71105405C1A19C5B0C06B8F /* SQPhotoAlbumPermission.m in Sources */,
+				9A558DCAFC76FE5CF003ED2CAD1F4493 /* SQPhotoAlbumPerViewTab.m in Sources */,
+				CEABEF6849356415A735824B8C847576 /* SQPhotoAlbumPreviewCollectionView.m in Sources */,
+				A48AC2621316A71FFE3548C9DDCB94B5 /* SQPhotoAlbumSelectButton.m in Sources */,
+				7A6BE62C24AF09A078E2C685BD074F26 /* SQPhotoAlbumSource.m in Sources */,
+				F065714EA9BE871160D0A4F8C14A1238 /* SQPhotoAlbumStartButton.m in Sources */,
+				7993CD0EF0C14EE1175179120F06F066 /* SQPhotoAlbumThumbnailCollectionView.m in Sources */,
+				FCD95D3F3E8460F7123A1EED4DB5FCE5 /* SQPhotoAlbumVideoPlayer.m in Sources */,
+				BE03E39C11BA316EFBEEDD284C2C8810 /* SQPhotoAlbumViewController.m in Sources */,
+				6B58F23413EB7DF7123A319C0FE05340 /* SQPhotoAlbumViewsPresenter.m in Sources */,
+				A1F867ACFAB088E65C24EB2C86D8963D /* SQPhotoListViewController.m in Sources */,
+				80CC8F9C17432055467695A198F8A5DF /* SQPhotoPreviewCollectionViewCell.m in Sources */,
+				530A749A1C80ED2AF44992222B4AA6AB /* SQPhotoPreviewViewController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		21DCFE5CCF707618076F832FAD143183 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1DA95E49D1F8DDD70B723CCC4FEEE44D /* Pods-SQPhotoAlbum_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A4D633EF015603F0DDB49FC8C70C76BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				43C56CAD2B801464BAECDB2F7257A0A4 /* Pods-SQPhotoAlbum_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4CE93A4A1335940FAE6EB8340EFAB02B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-SQPhotoAlbum_Example";
+			target = FD966F79C98C5071A930673E94096F79 /* Pods-SQPhotoAlbum_Example */;
+			targetProxy = 129E052DA3C6AC4C619D3C6B1A0EFEDD /* PBXContainerItemProxy */;
+		};
+		BFC111867FB5ED58852AE3EF6725512C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SQPhotoAlbum;
+			target = 73FCA28E6A90A05377570A4B943322C3 /* SQPhotoAlbum */;
+			targetProxy = 4E7109A8E3BD08F71C105768D5377781 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0CBCC52AEB9A0259FEFAA19CCC3628E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6421EB3B215BECCBEFBBE79C67515A06 /* SQPhotoAlbum.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQPhotoAlbum/SQPhotoAlbum-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQPhotoAlbum/SQPhotoAlbum-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQPhotoAlbum/SQPhotoAlbum.modulemap";
+				PRODUCT_MODULE_NAME = SQPhotoAlbum;
+				PRODUCT_NAME = SQPhotoAlbum;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		4FEECD4C11E00693672B5B33429E910D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 467D76CEC45AAC6889E6E049184BD177 /* Pods-SQPhotoAlbum_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQPhotoAlbum_Tests/Pods-SQPhotoAlbum_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQPhotoAlbum_Tests/Pods-SQPhotoAlbum_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		9893D3994B9A5BAAB85B938FFC0F4112 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 93F80F12FACCA02F708E063E6E77E805 /* Pods-SQPhotoAlbum_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQPhotoAlbum_Example/Pods-SQPhotoAlbum_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQPhotoAlbum_Example/Pods-SQPhotoAlbum_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		9A60297A48F247671B752D8F68A418F5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D0F4BA4538F9F59F7D1180BC11DFD57D /* Pods-SQPhotoAlbum_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQPhotoAlbum_Example/Pods-SQPhotoAlbum_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQPhotoAlbum_Example/Pods-SQPhotoAlbum_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		B1954F45B05E4A12E217CA4AC6152EEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B5E3B5414B8184EAA40BA626A63D5F3E /* Pods-SQPhotoAlbum_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQPhotoAlbum_Tests/Pods-SQPhotoAlbum_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQPhotoAlbum_Tests/Pods-SQPhotoAlbum_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		CBEA04A278AB37F2231083BC35E596BE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6648A34242976847971A64B87E725B9B /* SQPhotoAlbum.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQPhotoAlbum/SQPhotoAlbum-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQPhotoAlbum/SQPhotoAlbum-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQPhotoAlbum/SQPhotoAlbum.modulemap";
+				PRODUCT_MODULE_NAME = SQPhotoAlbum;
+				PRODUCT_NAME = SQPhotoAlbum;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5A204B795DE9B9AE0D4E21A6230973CD /* Build configuration list for PBXNativeTarget "Pods-SQPhotoAlbum_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1954F45B05E4A12E217CA4AC6152EEB /* Debug */,
+				4FEECD4C11E00693672B5B33429E910D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DA5E010C59FC6424B6E793EECD984A8D /* Build configuration list for PBXNativeTarget "Pods-SQPhotoAlbum_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9893D3994B9A5BAAB85B938FFC0F4112 /* Debug */,
+				9A60297A48F247671B752D8F68A418F5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E305E373041841C7CE6F0D86B8EFE856 /* Build configuration list for PBXNativeTarget "SQPhotoAlbum" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CBEA04A278AB37F2231083BC35E596BE /* Debug */,
+				0CBCC52AEB9A0259FEFAA19CCC3628E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

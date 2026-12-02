@@ -1,0 +1,774 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		334C8197810472143D41AFAB692080EB /* SQLogServer.m in Sources */ = {isa = PBXBuildFile; fileRef = D117ADF3314613D7E93D3AB16B607EEC /* SQLogServer.m */; };
+		60F07D9D988C8BE374699E82589C99F7 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		663FB7B9AB80A4014890FE64042834FC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		816152A5B2352E393BDC7F409FE320E7 /* Pods-SQLogServer_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 1164F32BCED58AA825272376302DFAB4 /* Pods-SQLogServer_Tests-dummy.m */; };
+		893E00EBC521667AA9ED6D5DC7443965 /* SQLogServer-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = AED038D4A65BB185685AFCD615831E0C /* SQLogServer-dummy.m */; };
+		A7E1FDB6625E336240A8DDA4019DC7C2 /* SQLogServer-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 5E46722A84F0A489718028D2C3AD124C /* SQLogServer-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A932DC14184973BA26580291F82405BB /* Pods-SQLogServer_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 05AA51B801F1CCE432C8FEF0F5A7F1C6 /* Pods-SQLogServer_Example-dummy.m */; };
+		ADA62EDFEFB965B0FDA0A1D07970D341 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		ADF5F3363B6706BF17F68F7C85C978DA /* Pods-SQLogServer_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = C273990BF4CDEA605DD59FADB545C465 /* Pods-SQLogServer_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BC13D323F47362AEFE5439F4AD9E39C4 /* Pods-SQLogServer_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 1A83BE5C50F2226B1C1DC9780E6A3B59 /* Pods-SQLogServer_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D38DCA8D5FC65974B315F8BC1EC8DE1E /* SQLogServer.h in Headers */ = {isa = PBXBuildFile; fileRef = 2B3AF9B10F24E50105DC10505EB364CE /* SQLogServer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		849F4E3B2F43B21EBE90DB9D504B4C72 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5BCC325C18B5CD9B0C5C5250482F902B;
+			remoteInfo = "Pods-SQLogServer_Example";
+		};
+		E185CCF7E51D7CCA4F314DB02F2A8155 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3A10E0D9B763632662B61A6F8CD43B51;
+			remoteInfo = SQLogServer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		05AA51B801F1CCE432C8FEF0F5A7F1C6 /* Pods-SQLogServer_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQLogServer_Example-dummy.m"; sourceTree = "<group>"; };
+		094308BFADCD9E1D6D155FB48988C356 /* SQLogServer-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQLogServer-prefix.pch"; sourceTree = "<group>"; };
+		1164F32BCED58AA825272376302DFAB4 /* Pods-SQLogServer_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQLogServer_Tests-dummy.m"; sourceTree = "<group>"; };
+		16956F4BD07F231C3888C61560E82D10 /* Pods_SQLogServer_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SQLogServer_Example.framework; path = "Pods-SQLogServer_Example.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A83BE5C50F2226B1C1DC9780E6A3B59 /* Pods-SQLogServer_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQLogServer_Example-umbrella.h"; sourceTree = "<group>"; };
+		22158BEE72563082995C237FAB953780 /* Pods-SQLogServer_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQLogServer_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		2458CD9AD9F4BDEB1D259A856FE4860C /* Pods-SQLogServer_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQLogServer_Example.modulemap"; sourceTree = "<group>"; };
+		2B3AF9B10F24E50105DC10505EB364CE /* SQLogServer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQLogServer.h; path = SQLogServer/Classes/SQLogServer.h; sourceTree = "<group>"; };
+		33B64E63652A4350B5B4925EC4F46893 /* Pods_SQLogServer_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SQLogServer_Tests.framework; path = "Pods-SQLogServer_Tests.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3422F777BE806AF83A6AC269DA19B6B7 /* Pods-SQLogServer_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQLogServer_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		3870AFE1DA6454027E39256E0B233AEB /* Pods-SQLogServer_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQLogServer_Example.release.xcconfig"; sourceTree = "<group>"; };
+		4506E04A2B07F68CCFFFFAAD27DAE98C /* SQLogServer.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = SQLogServer.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		46789D37F80E8281F137DB7D6AEE9876 /* SQLogServer.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SQLogServer.framework; path = SQLogServer.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5379ED706016876508B8FEC093B77182 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		5E46722A84F0A489718028D2C3AD124C /* SQLogServer-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQLogServer-umbrella.h"; sourceTree = "<group>"; };
+		622902DBC40F019B497B94180DD18AA4 /* Pods-SQLogServer_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SQLogServer_Example-frameworks.sh"; sourceTree = "<group>"; };
+		6C3EE9166B48E2A7244444D0FC1C802A /* Pods-SQLogServer_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQLogServer_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		6F972BF488DCD5C7B9505E5850D15789 /* SQLogServer.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQLogServer.release.xcconfig; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		91095D2683E26A4D18926FC9DCFEDBFC /* SQLogServer.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQLogServer.debug.xcconfig; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A3D0403467A1EA28500364B0083278AD /* SQLogServer.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SQLogServer.modulemap; sourceTree = "<group>"; };
+		A61A0BDF81C17C4245167DFEF6622D8D /* Pods-SQLogServer_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQLogServer_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		AB5D1BD355291CDB4E8913D903570567 /* SQLogServer-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SQLogServer-Info.plist"; sourceTree = "<group>"; };
+		AED038D4A65BB185685AFCD615831E0C /* SQLogServer-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SQLogServer-dummy.m"; sourceTree = "<group>"; };
+		C273990BF4CDEA605DD59FADB545C465 /* Pods-SQLogServer_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQLogServer_Tests-umbrella.h"; sourceTree = "<group>"; };
+		D117ADF3314613D7E93D3AB16B607EEC /* SQLogServer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQLogServer.m; path = SQLogServer/Classes/SQLogServer.m; sourceTree = "<group>"; };
+		E80133AD6D7B14581B0F9D9A839F3F5E /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		E993E8C603E531B54E1B206955ED5F56 /* Pods-SQLogServer_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQLogServer_Tests-Info.plist"; sourceTree = "<group>"; };
+		EAC083DADD8FFDEE2C27B98F3F4ECF03 /* Pods-SQLogServer_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQLogServer_Example-Info.plist"; sourceTree = "<group>"; };
+		ED62D608006574C9407EA00C58C1109B /* Pods-SQLogServer_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQLogServer_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		F5667D4BEECA084713FEA76DB3D216BB /* Pods-SQLogServer_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQLogServer_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		F80128C1902B7959660C57FAF96065D2 /* Pods-SQLogServer_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQLogServer_Tests.modulemap"; sourceTree = "<group>"; };
+		FB081A07ADB233E041B40173C040F5D6 /* Pods-SQLogServer_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQLogServer_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		51B05CC9B9499BC63B6B36313EFC1FA3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ADA62EDFEFB965B0FDA0A1D07970D341 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBD24B0B21BDC04DA72234F69770D956 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60F07D9D988C8BE374699E82589C99F7 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E40D80343528FE352E902410D7CB38C5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				663FB7B9AB80A4014890FE64042834FC /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2AFFE06DD6820C254DA8723A0ECFF9DF /* Pods-SQLogServer_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				F80128C1902B7959660C57FAF96065D2 /* Pods-SQLogServer_Tests.modulemap */,
+				22158BEE72563082995C237FAB953780 /* Pods-SQLogServer_Tests-acknowledgements.markdown */,
+				3422F777BE806AF83A6AC269DA19B6B7 /* Pods-SQLogServer_Tests-acknowledgements.plist */,
+				1164F32BCED58AA825272376302DFAB4 /* Pods-SQLogServer_Tests-dummy.m */,
+				E993E8C603E531B54E1B206955ED5F56 /* Pods-SQLogServer_Tests-Info.plist */,
+				C273990BF4CDEA605DD59FADB545C465 /* Pods-SQLogServer_Tests-umbrella.h */,
+				F5667D4BEECA084713FEA76DB3D216BB /* Pods-SQLogServer_Tests.debug.xcconfig */,
+				ED62D608006574C9407EA00C58C1109B /* Pods-SQLogServer_Tests.release.xcconfig */,
+			);
+			name = "Pods-SQLogServer_Tests";
+			path = "Target Support Files/Pods-SQLogServer_Tests";
+			sourceTree = "<group>";
+		};
+		3435E4DB5B17A63FF66A92752B9A419E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				16956F4BD07F231C3888C61560E82D10 /* Pods_SQLogServer_Example.framework */,
+				33B64E63652A4350B5B4925EC4F46893 /* Pods_SQLogServer_Tests.framework */,
+				46789D37F80E8281F137DB7D6AEE9876 /* SQLogServer.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		405E32DE7B75CB4A77A4D5377A441D6A /* Pods-SQLogServer_Example */ = {
+			isa = PBXGroup;
+			children = (
+				2458CD9AD9F4BDEB1D259A856FE4860C /* Pods-SQLogServer_Example.modulemap */,
+				FB081A07ADB233E041B40173C040F5D6 /* Pods-SQLogServer_Example-acknowledgements.markdown */,
+				A61A0BDF81C17C4245167DFEF6622D8D /* Pods-SQLogServer_Example-acknowledgements.plist */,
+				05AA51B801F1CCE432C8FEF0F5A7F1C6 /* Pods-SQLogServer_Example-dummy.m */,
+				622902DBC40F019B497B94180DD18AA4 /* Pods-SQLogServer_Example-frameworks.sh */,
+				EAC083DADD8FFDEE2C27B98F3F4ECF03 /* Pods-SQLogServer_Example-Info.plist */,
+				1A83BE5C50F2226B1C1DC9780E6A3B59 /* Pods-SQLogServer_Example-umbrella.h */,
+				6C3EE9166B48E2A7244444D0FC1C802A /* Pods-SQLogServer_Example.debug.xcconfig */,
+				3870AFE1DA6454027E39256E0B233AEB /* Pods-SQLogServer_Example.release.xcconfig */,
+			);
+			name = "Pods-SQLogServer_Example";
+			path = "Target Support Files/Pods-SQLogServer_Example";
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		B3AB01BA1F75B9261C0C5B3061CCF4A8 /* SQLogServer */ = {
+			isa = PBXGroup;
+			children = (
+				2B3AF9B10F24E50105DC10505EB364CE /* SQLogServer.h */,
+				D117ADF3314613D7E93D3AB16B607EEC /* SQLogServer.m */,
+				C439CAC918A0E5C2FC4897647ACE4759 /* Pod */,
+				BBCABCF0B71FCD70F1214330AF268F8D /* Support Files */,
+			);
+			name = SQLogServer;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		BBCABCF0B71FCD70F1214330AF268F8D /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				A3D0403467A1EA28500364B0083278AD /* SQLogServer.modulemap */,
+				AED038D4A65BB185685AFCD615831E0C /* SQLogServer-dummy.m */,
+				AB5D1BD355291CDB4E8913D903570567 /* SQLogServer-Info.plist */,
+				094308BFADCD9E1D6D155FB48988C356 /* SQLogServer-prefix.pch */,
+				5E46722A84F0A489718028D2C3AD124C /* SQLogServer-umbrella.h */,
+				91095D2683E26A4D18926FC9DCFEDBFC /* SQLogServer.debug.xcconfig */,
+				6F972BF488DCD5C7B9505E5850D15789 /* SQLogServer.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/SQLogServer";
+			sourceTree = "<group>";
+		};
+		C439CAC918A0E5C2FC4897647ACE4759 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				E80133AD6D7B14581B0F9D9A839F3F5E /* LICENSE */,
+				5379ED706016876508B8FEC093B77182 /* README.md */,
+				4506E04A2B07F68CCFFFFAAD27DAE98C /* SQLogServer.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				F64DDA8D00B6083677C55765348E2979 /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				3435E4DB5B17A63FF66A92752B9A419E /* Products */,
+				D54812822274F963E1A6DF6A4479E482 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D54812822274F963E1A6DF6A4479E482 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				405E32DE7B75CB4A77A4D5377A441D6A /* Pods-SQLogServer_Example */,
+				2AFFE06DD6820C254DA8723A0ECFF9DF /* Pods-SQLogServer_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		F64DDA8D00B6083677C55765348E2979 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				B3AB01BA1F75B9261C0C5B3061CCF4A8 /* SQLogServer */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		59C3A7187A27B1764DB39F48AE427D30 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC13D323F47362AEFE5439F4AD9E39C4 /* Pods-SQLogServer_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61BBA0A458C2AB422FC0C5AEB76985AD /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ADF5F3363B6706BF17F68F7C85C978DA /* Pods-SQLogServer_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6471343665B5529755395FC3CEEAA1D1 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7E1FDB6625E336240A8DDA4019DC7C2 /* SQLogServer-umbrella.h in Headers */,
+				D38DCA8D5FC65974B315F8BC1EC8DE1E /* SQLogServer.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		3A10E0D9B763632662B61A6F8CD43B51 /* SQLogServer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA72D43BD66287A51EAB7186E3A20BA4 /* Build configuration list for PBXNativeTarget "SQLogServer" */;
+			buildPhases = (
+				6471343665B5529755395FC3CEEAA1D1 /* Headers */,
+				EC71A8EBBCADFFDB5B907E5D43F3D59A /* Sources */,
+				51B05CC9B9499BC63B6B36313EFC1FA3 /* Frameworks */,
+				E9268E728382B0F4C777A37F8AA1F5D2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SQLogServer;
+			productName = SQLogServer;
+			productReference = 46789D37F80E8281F137DB7D6AEE9876 /* SQLogServer.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		3A1F42C9B473EB3ADACDF1A412B04412 /* Pods-SQLogServer_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0DAE2E5491BC65E0601F325D57BCC36F /* Build configuration list for PBXNativeTarget "Pods-SQLogServer_Tests" */;
+			buildPhases = (
+				61BBA0A458C2AB422FC0C5AEB76985AD /* Headers */,
+				DD6B3C3771E9D3855FFA01ADA588A2C9 /* Sources */,
+				DBD24B0B21BDC04DA72234F69770D956 /* Frameworks */,
+				C6F41BDC96F3C004AF69DF5DE1EA3B2B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				35C986E2EC28DAB5B78897342FBAA819 /* PBXTargetDependency */,
+			);
+			name = "Pods-SQLogServer_Tests";
+			productName = "Pods-SQLogServer_Tests";
+			productReference = 33B64E63652A4350B5B4925EC4F46893 /* Pods_SQLogServer_Tests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		5BCC325C18B5CD9B0C5C5250482F902B /* Pods-SQLogServer_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 732468D986399709F95B5316DA145F27 /* Build configuration list for PBXNativeTarget "Pods-SQLogServer_Example" */;
+			buildPhases = (
+				59C3A7187A27B1764DB39F48AE427D30 /* Headers */,
+				9A23BD53AB90B255710534F6EA62DEA9 /* Sources */,
+				E40D80343528FE352E902410D7CB38C5 /* Frameworks */,
+				AFBEF3537450EAA9AD730D58C62B7221 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3E520DACCC20A8B43B5AC3630A0C7BAC /* PBXTargetDependency */,
+			);
+			name = "Pods-SQLogServer_Example";
+			productName = "Pods-SQLogServer_Example";
+			productReference = 16956F4BD07F231C3888C61560E82D10 /* Pods_SQLogServer_Example.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1100;
+				LastUpgradeCheck = 1100;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 3435E4DB5B17A63FF66A92752B9A419E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5BCC325C18B5CD9B0C5C5250482F902B /* Pods-SQLogServer_Example */,
+				3A1F42C9B473EB3ADACDF1A412B04412 /* Pods-SQLogServer_Tests */,
+				3A10E0D9B763632662B61A6F8CD43B51 /* SQLogServer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AFBEF3537450EAA9AD730D58C62B7221 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C6F41BDC96F3C004AF69DF5DE1EA3B2B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9268E728382B0F4C777A37F8AA1F5D2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9A23BD53AB90B255710534F6EA62DEA9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A932DC14184973BA26580291F82405BB /* Pods-SQLogServer_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD6B3C3771E9D3855FFA01ADA588A2C9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				816152A5B2352E393BDC7F409FE320E7 /* Pods-SQLogServer_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC71A8EBBCADFFDB5B907E5D43F3D59A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				893E00EBC521667AA9ED6D5DC7443965 /* SQLogServer-dummy.m in Sources */,
+				334C8197810472143D41AFAB692080EB /* SQLogServer.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		35C986E2EC28DAB5B78897342FBAA819 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-SQLogServer_Example";
+			target = 5BCC325C18B5CD9B0C5C5250482F902B /* Pods-SQLogServer_Example */;
+			targetProxy = 849F4E3B2F43B21EBE90DB9D504B4C72 /* PBXContainerItemProxy */;
+		};
+		3E520DACCC20A8B43B5AC3630A0C7BAC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SQLogServer;
+			target = 3A10E0D9B763632662B61A6F8CD43B51 /* SQLogServer */;
+			targetProxy = E185CCF7E51D7CCA4F314DB02F2A8155 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		38FD6EFE957DF99C6465DF6996C469BE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3870AFE1DA6454027E39256E0B233AEB /* Pods-SQLogServer_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQLogServer_Example/Pods-SQLogServer_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQLogServer_Example/Pods-SQLogServer_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		7F8A39D285152239A547CF29AFC03867 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6C3EE9166B48E2A7244444D0FC1C802A /* Pods-SQLogServer_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQLogServer_Example/Pods-SQLogServer_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQLogServer_Example/Pods-SQLogServer_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		9854F16621D5C9BC57465E6D31EA2004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ED62D608006574C9407EA00C58C1109B /* Pods-SQLogServer_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQLogServer_Tests/Pods-SQLogServer_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQLogServer_Tests/Pods-SQLogServer_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		BA59C3866331E28B476A31F11BA79189 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F5667D4BEECA084713FEA76DB3D216BB /* Pods-SQLogServer_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQLogServer_Tests/Pods-SQLogServer_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQLogServer_Tests/Pods-SQLogServer_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		E0471FF2A3E11EA2C62D24A6E72B0AE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 91095D2683E26A4D18926FC9DCFEDBFC /* SQLogServer.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQLogServer/SQLogServer-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQLogServer/SQLogServer-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQLogServer/SQLogServer.modulemap";
+				PRODUCT_MODULE_NAME = SQLogServer;
+				PRODUCT_NAME = SQLogServer;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		EE97C8C7795A8C0B13CD9F0A3D7DDF72 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6F972BF488DCD5C7B9505E5850D15789 /* SQLogServer.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQLogServer/SQLogServer-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQLogServer/SQLogServer-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQLogServer/SQLogServer.modulemap";
+				PRODUCT_MODULE_NAME = SQLogServer;
+				PRODUCT_NAME = SQLogServer;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0DAE2E5491BC65E0601F325D57BCC36F /* Build configuration list for PBXNativeTarget "Pods-SQLogServer_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA59C3866331E28B476A31F11BA79189 /* Debug */,
+				9854F16621D5C9BC57465E6D31EA2004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		732468D986399709F95B5316DA145F27 /* Build configuration list for PBXNativeTarget "Pods-SQLogServer_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7F8A39D285152239A547CF29AFC03867 /* Debug */,
+				38FD6EFE957DF99C6465DF6996C469BE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CA72D43BD66287A51EAB7186E3A20BA4 /* Build configuration list for PBXNativeTarget "SQLogServer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0471FF2A3E11EA2C62D24A6E72B0AE9 /* Debug */,
+				EE97C8C7795A8C0B13CD9F0A3D7DDF72 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

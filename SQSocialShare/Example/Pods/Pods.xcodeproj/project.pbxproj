@@ -1,0 +1,798 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C7A4F7DC40743479636EA8FDD9FF698 /* SQSocialShareActivity.h in Headers */ = {isa = PBXBuildFile; fileRef = 5005548EE10F7F69269802F503FED51F /* SQSocialShareActivity.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1E082BB7B4232FF8F0268BDB399DFD6B /* Pods-SQSocialShare_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = D769799E49D4F371E216EEFBC36B98FD /* Pods-SQSocialShare_Tests-dummy.m */; };
+		439D8AC7FB2743194D424F64CA70D4D9 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		4FAE3BFA4A66F95EE530E0392E439CF4 /* Pods-SQSocialShare_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 62D175BBF1CF17FB611CE322778E7E29 /* Pods-SQSocialShare_Example-dummy.m */; };
+		701E230A61982822E53A198370F353B6 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		7031A145467CA5350EE3D0B945F20916 /* SQSocialShare.m in Sources */ = {isa = PBXBuildFile; fileRef = 2656285E6C413D44B96878AC761A9230 /* SQSocialShare.m */; };
+		8F4E8C1AD2E2D9A55361A2CB7C1F1EAF /* SQSocialShare-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = AB4ACE5723891216FB035BC02ED37B58 /* SQSocialShare-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		90423D38E97F9A904379D400CAA172D5 /* Pods-SQSocialShare_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 7FBB00C7E7DA2C1C87BF22CF469EEA5B /* Pods-SQSocialShare_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		96FDDA3FE7AC9DC45FB202ABCD81AB40 /* SQSocialShare.h in Headers */ = {isa = PBXBuildFile; fileRef = 610CDE49C729F6531C72F7E7F27C7171 /* SQSocialShare.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B4615D82995259D53C0C0714A5F85C31 /* SQSocialShare-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F7F6066002C6C0D214C37858BE1EC4FC /* SQSocialShare-dummy.m */; };
+		BF89A7536BD863DF4F1C2C1C048FEBFE /* SQSocialOpen.m in Sources */ = {isa = PBXBuildFile; fileRef = 09488E22326BF343EBFF32C91C0268F4 /* SQSocialOpen.m */; };
+		BF9E16B9BD60D1DA009EC5FEA974171D /* SQSocialUnits.h in Headers */ = {isa = PBXBuildFile; fileRef = 086A5561D4F6161491FA4995AED584BC /* SQSocialUnits.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C1DAA2540AB4B3DF6593C6D72DF6D633 /* SQSocialUnits.m in Sources */ = {isa = PBXBuildFile; fileRef = 02C80F465F9FE96744D5AD3E4D5D6264 /* SQSocialUnits.m */; };
+		CC3D034D9F5E56D26EFEC27B3ACCBD27 /* SQSocialShareActivity.m in Sources */ = {isa = PBXBuildFile; fileRef = 23A8EA2923D35D10F08E6E97A6E24FFD /* SQSocialShareActivity.m */; };
+		E80F74DFA49A46EB2EF7267CCF06F77E /* SQSocialOpen.h in Headers */ = {isa = PBXBuildFile; fileRef = 35535AE4587268A7139A9BAFD949B6D9 /* SQSocialOpen.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EC41A4E7B9E79797410F71F4CFDAEDE1 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		EE50D46942405AF13E98E0AA0B59FBB1 /* Pods-SQSocialShare_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = F0F9480312943BB5F7AC819AA864EA40 /* Pods-SQSocialShare_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CF128BCD539F6D04D75706157D5AEA3E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 35ACCE67E2ECEB755609B8F7866F90AB;
+			remoteInfo = SQSocialShare;
+		};
+		E7E268A2B28F5E7AD7ABB773A0538B46 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 31A559C2BE3CE0E92EDEB88F491C063D;
+			remoteInfo = "Pods-SQSocialShare_Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		02C80F465F9FE96744D5AD3E4D5D6264 /* SQSocialUnits.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQSocialUnits.m; path = SQSocialShare/Classes/SQSocialUnits.m; sourceTree = "<group>"; };
+		086A5561D4F6161491FA4995AED584BC /* SQSocialUnits.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQSocialUnits.h; path = SQSocialShare/Classes/SQSocialUnits.h; sourceTree = "<group>"; };
+		09488E22326BF343EBFF32C91C0268F4 /* SQSocialOpen.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQSocialOpen.m; path = SQSocialShare/Classes/SQSocialOpen.m; sourceTree = "<group>"; };
+		0FBABE57BB207FC34D306D3E88030033 /* Pods_SQSocialShare_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SQSocialShare_Example.framework; path = "Pods-SQSocialShare_Example.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1BCF7FC3D27FAB6C2B142139D6F8FCF7 /* Pods-SQSocialShare_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQSocialShare_Example.modulemap"; sourceTree = "<group>"; };
+		23A8EA2923D35D10F08E6E97A6E24FFD /* SQSocialShareActivity.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQSocialShareActivity.m; path = SQSocialShare/Classes/SQSocialShareActivity.m; sourceTree = "<group>"; };
+		249759614C39FEC042A804E15110EA71 /* SQSocialShare.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SQSocialShare.framework; path = SQSocialShare.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2656285E6C413D44B96878AC761A9230 /* SQSocialShare.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQSocialShare.m; path = SQSocialShare/Classes/SQSocialShare.m; sourceTree = "<group>"; };
+		2B8197F18F5D4809F044D15F876A9255 /* Pods-SQSocialShare_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQSocialShare_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		304BD7353384B9AA9B5902D1530D9D64 /* SQSocialShare-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SQSocialShare-Info.plist"; sourceTree = "<group>"; };
+		34F5D397C8CC84C19A9018CB14E768BB /* SQSocialShare-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQSocialShare-prefix.pch"; sourceTree = "<group>"; };
+		35535AE4587268A7139A9BAFD949B6D9 /* SQSocialOpen.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQSocialOpen.h; path = SQSocialShare/Classes/SQSocialOpen.h; sourceTree = "<group>"; };
+		49F6BA000EC52F5D4A64EA79732E1A49 /* SQSocialShare.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = SQSocialShare.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		5005548EE10F7F69269802F503FED51F /* SQSocialShareActivity.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQSocialShareActivity.h; path = SQSocialShare/Classes/SQSocialShareActivity.h; sourceTree = "<group>"; };
+		5822C495081CC1781BF69A5884022344 /* Pods-SQSocialShare_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQSocialShare_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		610CDE49C729F6531C72F7E7F27C7171 /* SQSocialShare.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQSocialShare.h; path = SQSocialShare/Classes/SQSocialShare.h; sourceTree = "<group>"; };
+		62D175BBF1CF17FB611CE322778E7E29 /* Pods-SQSocialShare_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQSocialShare_Example-dummy.m"; sourceTree = "<group>"; };
+		63F852C3B6F22BE7872C516A92206807 /* Pods-SQSocialShare_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQSocialShare_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		69E94901EF2A2360D1AEED961C56BBC6 /* Pods-SQSocialShare_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQSocialShare_Example.release.xcconfig"; sourceTree = "<group>"; };
+		6C55E450C3B591CD600D88BDADE91FB7 /* SQSocialShare.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SQSocialShare.modulemap; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		76EF1436CF078D81145EEFEDFFB4712D /* SQSocialShare.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQSocialShare.release.xcconfig; sourceTree = "<group>"; };
+		775C1C74020334EBAE24CF3FFCFE7D53 /* Pods-SQSocialShare_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQSocialShare_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		7FBB00C7E7DA2C1C87BF22CF469EEA5B /* Pods-SQSocialShare_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQSocialShare_Example-umbrella.h"; sourceTree = "<group>"; };
+		7FF9CC9C5AA6185B3444DACB6455C543 /* Pods-SQSocialShare_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQSocialShare_Example-Info.plist"; sourceTree = "<group>"; };
+		81FE593BDF843F618B19156F16D30487 /* Pods_SQSocialShare_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SQSocialShare_Tests.framework; path = "Pods-SQSocialShare_Tests.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8E1F27D58F720960BAFD037CF71BB0C7 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A44B09DE84FF2498A9480346D02C0577 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		A6EDFC8E9203E149C82AD6B989533AFD /* Pods-SQSocialShare_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQSocialShare_Tests-Info.plist"; sourceTree = "<group>"; };
+		AB4ACE5723891216FB035BC02ED37B58 /* SQSocialShare-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQSocialShare-umbrella.h"; sourceTree = "<group>"; };
+		B12C05F33B1016E8DD43B8A313AD416E /* Pods-SQSocialShare_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SQSocialShare_Example-frameworks.sh"; sourceTree = "<group>"; };
+		C124CC051652D1418A9D0C3E39244FA4 /* SQSocialShare.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQSocialShare.debug.xcconfig; sourceTree = "<group>"; };
+		D769799E49D4F371E216EEFBC36B98FD /* Pods-SQSocialShare_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQSocialShare_Tests-dummy.m"; sourceTree = "<group>"; };
+		D802DC7D34F080F99230F220CC8D00DD /* Pods-SQSocialShare_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQSocialShare_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		F0F9480312943BB5F7AC819AA864EA40 /* Pods-SQSocialShare_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQSocialShare_Tests-umbrella.h"; sourceTree = "<group>"; };
+		F3519B245B63EBD54993EA37D9F74DD4 /* Pods-SQSocialShare_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQSocialShare_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		F4E1525FC985C48A74CAD72ED37AE1B4 /* Pods-SQSocialShare_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQSocialShare_Tests.modulemap"; sourceTree = "<group>"; };
+		F56F11ACB4828989750ED4CD3FBDC665 /* Pods-SQSocialShare_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQSocialShare_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		F7F6066002C6C0D214C37858BE1EC4FC /* SQSocialShare-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SQSocialShare-dummy.m"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4EEB6E0E4C4CE9C4583F682BC5E45036 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EC41A4E7B9E79797410F71F4CFDAEDE1 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		73E0FE02A7C1E2E1FD33E2E36419F81C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				701E230A61982822E53A198370F353B6 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		82B123382F96E3175346B0405ECDE3B9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				439D8AC7FB2743194D424F64CA70D4D9 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		56CA3346C02B8A5736AA6E2050A970C7 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				8E1F27D58F720960BAFD037CF71BB0C7 /* LICENSE */,
+				A44B09DE84FF2498A9480346D02C0577 /* README.md */,
+				49F6BA000EC52F5D4A64EA79732E1A49 /* SQSocialShare.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		6C7FE5D412A42E274686672C08D5C3E8 /* Pods-SQSocialShare_Example */ = {
+			isa = PBXGroup;
+			children = (
+				1BCF7FC3D27FAB6C2B142139D6F8FCF7 /* Pods-SQSocialShare_Example.modulemap */,
+				F56F11ACB4828989750ED4CD3FBDC665 /* Pods-SQSocialShare_Example-acknowledgements.markdown */,
+				775C1C74020334EBAE24CF3FFCFE7D53 /* Pods-SQSocialShare_Example-acknowledgements.plist */,
+				62D175BBF1CF17FB611CE322778E7E29 /* Pods-SQSocialShare_Example-dummy.m */,
+				B12C05F33B1016E8DD43B8A313AD416E /* Pods-SQSocialShare_Example-frameworks.sh */,
+				7FF9CC9C5AA6185B3444DACB6455C543 /* Pods-SQSocialShare_Example-Info.plist */,
+				7FBB00C7E7DA2C1C87BF22CF469EEA5B /* Pods-SQSocialShare_Example-umbrella.h */,
+				63F852C3B6F22BE7872C516A92206807 /* Pods-SQSocialShare_Example.debug.xcconfig */,
+				69E94901EF2A2360D1AEED961C56BBC6 /* Pods-SQSocialShare_Example.release.xcconfig */,
+			);
+			name = "Pods-SQSocialShare_Example";
+			path = "Target Support Files/Pods-SQSocialShare_Example";
+			sourceTree = "<group>";
+		};
+		8558DA79A57B1353EBC662EC23BDCF87 /* Pods-SQSocialShare_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				F4E1525FC985C48A74CAD72ED37AE1B4 /* Pods-SQSocialShare_Tests.modulemap */,
+				5822C495081CC1781BF69A5884022344 /* Pods-SQSocialShare_Tests-acknowledgements.markdown */,
+				F3519B245B63EBD54993EA37D9F74DD4 /* Pods-SQSocialShare_Tests-acknowledgements.plist */,
+				D769799E49D4F371E216EEFBC36B98FD /* Pods-SQSocialShare_Tests-dummy.m */,
+				A6EDFC8E9203E149C82AD6B989533AFD /* Pods-SQSocialShare_Tests-Info.plist */,
+				F0F9480312943BB5F7AC819AA864EA40 /* Pods-SQSocialShare_Tests-umbrella.h */,
+				D802DC7D34F080F99230F220CC8D00DD /* Pods-SQSocialShare_Tests.debug.xcconfig */,
+				2B8197F18F5D4809F044D15F876A9255 /* Pods-SQSocialShare_Tests.release.xcconfig */,
+			);
+			name = "Pods-SQSocialShare_Tests";
+			path = "Target Support Files/Pods-SQSocialShare_Tests";
+			sourceTree = "<group>";
+		};
+		89AC02CB6A24C2ABCC7E3A70661CBFAA /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				6C7FE5D412A42E274686672C08D5C3E8 /* Pods-SQSocialShare_Example */,
+				8558DA79A57B1353EBC662EC23BDCF87 /* Pods-SQSocialShare_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		AF31FBE7D1D0B0E028A9154B25C8380E /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				6C55E450C3B591CD600D88BDADE91FB7 /* SQSocialShare.modulemap */,
+				F7F6066002C6C0D214C37858BE1EC4FC /* SQSocialShare-dummy.m */,
+				304BD7353384B9AA9B5902D1530D9D64 /* SQSocialShare-Info.plist */,
+				34F5D397C8CC84C19A9018CB14E768BB /* SQSocialShare-prefix.pch */,
+				AB4ACE5723891216FB035BC02ED37B58 /* SQSocialShare-umbrella.h */,
+				C124CC051652D1418A9D0C3E39244FA4 /* SQSocialShare.debug.xcconfig */,
+				76EF1436CF078D81145EEFEDFFB4712D /* SQSocialShare.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/SQSocialShare";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D7A7F498521EF8A85CF3D2B05CD98C69 /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				F91C8EDCF7BE9D5C47563235B7C1FAE5 /* Products */,
+				89AC02CB6A24C2ABCC7E3A70661CBFAA /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D7A7F498521EF8A85CF3D2B05CD98C69 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				E94DF73B646F5EE055C2CCA18236ED01 /* SQSocialShare */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		E94DF73B646F5EE055C2CCA18236ED01 /* SQSocialShare */ = {
+			isa = PBXGroup;
+			children = (
+				35535AE4587268A7139A9BAFD949B6D9 /* SQSocialOpen.h */,
+				09488E22326BF343EBFF32C91C0268F4 /* SQSocialOpen.m */,
+				610CDE49C729F6531C72F7E7F27C7171 /* SQSocialShare.h */,
+				2656285E6C413D44B96878AC761A9230 /* SQSocialShare.m */,
+				5005548EE10F7F69269802F503FED51F /* SQSocialShareActivity.h */,
+				23A8EA2923D35D10F08E6E97A6E24FFD /* SQSocialShareActivity.m */,
+				086A5561D4F6161491FA4995AED584BC /* SQSocialUnits.h */,
+				02C80F465F9FE96744D5AD3E4D5D6264 /* SQSocialUnits.m */,
+				56CA3346C02B8A5736AA6E2050A970C7 /* Pod */,
+				AF31FBE7D1D0B0E028A9154B25C8380E /* Support Files */,
+			);
+			name = SQSocialShare;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		F91C8EDCF7BE9D5C47563235B7C1FAE5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0FBABE57BB207FC34D306D3E88030033 /* Pods_SQSocialShare_Example.framework */,
+				81FE593BDF843F618B19156F16D30487 /* Pods_SQSocialShare_Tests.framework */,
+				249759614C39FEC042A804E15110EA71 /* SQSocialShare.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		571055453BBF86E03F066C8365F4BF88 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E80F74DFA49A46EB2EF7267CCF06F77E /* SQSocialOpen.h in Headers */,
+				8F4E8C1AD2E2D9A55361A2CB7C1F1EAF /* SQSocialShare-umbrella.h in Headers */,
+				96FDDA3FE7AC9DC45FB202ABCD81AB40 /* SQSocialShare.h in Headers */,
+				0C7A4F7DC40743479636EA8FDD9FF698 /* SQSocialShareActivity.h in Headers */,
+				BF9E16B9BD60D1DA009EC5FEA974171D /* SQSocialUnits.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD8B588B68CADC2F80ED2348787A2AF2 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90423D38E97F9A904379D400CAA172D5 /* Pods-SQSocialShare_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1A6C570B8760C22A8AF834A0A366523 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE50D46942405AF13E98E0AA0B59FBB1 /* Pods-SQSocialShare_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		31A559C2BE3CE0E92EDEB88F491C063D /* Pods-SQSocialShare_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2F59417A53FB5F21712CAFB9493E6486 /* Build configuration list for PBXNativeTarget "Pods-SQSocialShare_Example" */;
+			buildPhases = (
+				BD8B588B68CADC2F80ED2348787A2AF2 /* Headers */,
+				625F2B5716CB6E1D5454BD2AF631064A /* Sources */,
+				82B123382F96E3175346B0405ECDE3B9 /* Frameworks */,
+				C3AFD5BD9033374682863D4A0742B2F9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F584633E5F6B5E7FE26356CB842A3CFC /* PBXTargetDependency */,
+			);
+			name = "Pods-SQSocialShare_Example";
+			productName = "Pods-SQSocialShare_Example";
+			productReference = 0FBABE57BB207FC34D306D3E88030033 /* Pods_SQSocialShare_Example.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		35ACCE67E2ECEB755609B8F7866F90AB /* SQSocialShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C55935D91ABE9BC100F15CB767D3400C /* Build configuration list for PBXNativeTarget "SQSocialShare" */;
+			buildPhases = (
+				571055453BBF86E03F066C8365F4BF88 /* Headers */,
+				70E851E3B4541730D43D4D432AEFFA0B /* Sources */,
+				73E0FE02A7C1E2E1FD33E2E36419F81C /* Frameworks */,
+				293805BCA711DACAF6E6694DF2FAE870 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SQSocialShare;
+			productName = SQSocialShare;
+			productReference = 249759614C39FEC042A804E15110EA71 /* SQSocialShare.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		6C484EFD70BCF10E0CA92E8C7E782BF4 /* Pods-SQSocialShare_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 630BE9D85E519BC73CA8495E4009E36A /* Build configuration list for PBXNativeTarget "Pods-SQSocialShare_Tests" */;
+			buildPhases = (
+				E1A6C570B8760C22A8AF834A0A366523 /* Headers */,
+				5CF8D0EAABB406FCF554A29CADBB3470 /* Sources */,
+				4EEB6E0E4C4CE9C4583F682BC5E45036 /* Frameworks */,
+				3988D75A39D2B6E38521C578095656B0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C572A9CF2A085CCCD4D452C1CDF6AE36 /* PBXTargetDependency */,
+			);
+			name = "Pods-SQSocialShare_Tests";
+			productName = "Pods-SQSocialShare_Tests";
+			productReference = 81FE593BDF843F618B19156F16D30487 /* Pods_SQSocialShare_Tests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1100;
+				LastUpgradeCheck = 1100;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = F91C8EDCF7BE9D5C47563235B7C1FAE5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				31A559C2BE3CE0E92EDEB88F491C063D /* Pods-SQSocialShare_Example */,
+				6C484EFD70BCF10E0CA92E8C7E782BF4 /* Pods-SQSocialShare_Tests */,
+				35ACCE67E2ECEB755609B8F7866F90AB /* SQSocialShare */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		293805BCA711DACAF6E6694DF2FAE870 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3988D75A39D2B6E38521C578095656B0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3AFD5BD9033374682863D4A0742B2F9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5CF8D0EAABB406FCF554A29CADBB3470 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1E082BB7B4232FF8F0268BDB399DFD6B /* Pods-SQSocialShare_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		625F2B5716CB6E1D5454BD2AF631064A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4FAE3BFA4A66F95EE530E0392E439CF4 /* Pods-SQSocialShare_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70E851E3B4541730D43D4D432AEFFA0B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF89A7536BD863DF4F1C2C1C048FEBFE /* SQSocialOpen.m in Sources */,
+				B4615D82995259D53C0C0714A5F85C31 /* SQSocialShare-dummy.m in Sources */,
+				7031A145467CA5350EE3D0B945F20916 /* SQSocialShare.m in Sources */,
+				CC3D034D9F5E56D26EFEC27B3ACCBD27 /* SQSocialShareActivity.m in Sources */,
+				C1DAA2540AB4B3DF6593C6D72DF6D633 /* SQSocialUnits.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C572A9CF2A085CCCD4D452C1CDF6AE36 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-SQSocialShare_Example";
+			target = 31A559C2BE3CE0E92EDEB88F491C063D /* Pods-SQSocialShare_Example */;
+			targetProxy = E7E268A2B28F5E7AD7ABB773A0538B46 /* PBXContainerItemProxy */;
+		};
+		F584633E5F6B5E7FE26356CB842A3CFC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SQSocialShare;
+			target = 35ACCE67E2ECEB755609B8F7866F90AB /* SQSocialShare */;
+			targetProxy = CF128BCD539F6D04D75706157D5AEA3E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1AAFD692617F536344118463587C773C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D802DC7D34F080F99230F220CC8D00DD /* Pods-SQSocialShare_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQSocialShare_Tests/Pods-SQSocialShare_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQSocialShare_Tests/Pods-SQSocialShare_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		54B8DBEF15CDBE181A33F9C3D653F5C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 76EF1436CF078D81145EEFEDFFB4712D /* SQSocialShare.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQSocialShare/SQSocialShare-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQSocialShare/SQSocialShare-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQSocialShare/SQSocialShare.modulemap";
+				PRODUCT_MODULE_NAME = SQSocialShare;
+				PRODUCT_NAME = SQSocialShare;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		616F28231720FF148AB53709E5C58B24 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C124CC051652D1418A9D0C3E39244FA4 /* SQSocialShare.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQSocialShare/SQSocialShare-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQSocialShare/SQSocialShare-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQSocialShare/SQSocialShare.modulemap";
+				PRODUCT_MODULE_NAME = SQSocialShare;
+				PRODUCT_NAME = SQSocialShare;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		9F97F2E639D714ABAA44637B32A07616 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 63F852C3B6F22BE7872C516A92206807 /* Pods-SQSocialShare_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQSocialShare_Example/Pods-SQSocialShare_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQSocialShare_Example/Pods-SQSocialShare_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		CF8409725232FED337D11FE8AD06F2DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2B8197F18F5D4809F044D15F876A9255 /* Pods-SQSocialShare_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQSocialShare_Tests/Pods-SQSocialShare_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQSocialShare_Tests/Pods-SQSocialShare_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		EA81DBCEBAB7E0C1504F11B2BA6CF2DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69E94901EF2A2360D1AEED961C56BBC6 /* Pods-SQSocialShare_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQSocialShare_Example/Pods-SQSocialShare_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQSocialShare_Example/Pods-SQSocialShare_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2F59417A53FB5F21712CAFB9493E6486 /* Build configuration list for PBXNativeTarget "Pods-SQSocialShare_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F97F2E639D714ABAA44637B32A07616 /* Debug */,
+				EA81DBCEBAB7E0C1504F11B2BA6CF2DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		630BE9D85E519BC73CA8495E4009E36A /* Build configuration list for PBXNativeTarget "Pods-SQSocialShare_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1AAFD692617F536344118463587C773C /* Debug */,
+				CF8409725232FED337D11FE8AD06F2DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C55935D91ABE9BC100F15CB767D3400C /* Build configuration list for PBXNativeTarget "SQSocialShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				616F28231720FF148AB53709E5C58B24 /* Debug */,
+				54B8DBEF15CDBE181A33F9C3D653F5C3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

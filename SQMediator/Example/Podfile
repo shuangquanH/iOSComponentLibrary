@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '8.0'
+
+target 'SQMediator_Example' do
+  pod 'SQMediator', :path => '../'
+
+  target 'SQMediator_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end

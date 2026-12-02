@@ -1,0 +1,38 @@
+//
+//  PrefixHeader.pch
+//  SQUtils_Example
+//
+//  Created by 爵耳 on 2020/12/7.
+//  Copyright © 2020 黄双全. All rights reserved.
+//
+
+#ifndef PrefixHeader_pch
+#define PrefixHeader_pch
+
+// Include any system framework and library headers here that should be included in all compilation units.
+// You will also need to set the Prefix Header build setting of one or more of your targets to reference this file.
+
+/**
+ 常用宏
+ */
+#import "SQMacroFile.h"
+/**
+ 常用拓展
+ */
+#import "SQCategoriesHeader.h"
+/**
+ 常用时间工具
+ */
+#import "SQGCD.h"
+
+
+/**
+ 常用基类
+ */
+#import "SQBaseImageView.h"
+#import "SQBaseTableView.h"
+#import "SQBaseTableViewCell.h"
+#import "SQBaseHeaderFooterView.h"
+
+
+#endif /* PrefixHeader_pch */

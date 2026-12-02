@@ -1,0 +1,6 @@
+framework module Pods_SQBluetoothTool_Tests {
+  umbrella header "Pods-SQBluetoothTool_Tests-umbrella.h"
+
+  export *
+  module * { export * }
+}

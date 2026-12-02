@@ -1,0 +1,70 @@
+{
+  "name": "SQUtils",
+  "version": "0.4.0",
+  "summary": "基础UI,功能组件",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "http://git2.superboss.cc/erp-pda-ios-components/squtils.git",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "黄双全": "jueer.hsq@raycloud.com"
+  },
+  "source": {
+    "git": "http://git2.superboss.cc/erp-pda-ios-components/squtils.git",
+    "tag": "0.4.0"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "source_files": "SQUtils/Classes/SQMacroFile.h",
+  "subspecs": [
+    {
+      "name": "Bases",
+      "subspecs": [
+        {
+          "name": "BaseController",
+          "source_files": "SQUtils/Classes/Bases/BaseController/**/*"
+        },
+        {
+          "name": "BaseModel",
+          "source_files": "SQUtils/Classes/Bases/BaseModel/**/*"
+        },
+        {
+          "name": "BaseView",
+          "source_files": "SQUtils/Classes/Bases/BaseView/**/*"
+        }
+      ]
+    },
+    {
+      "name": "Categories",
+      "source_files": "SQUtils/Classes/Categories/**/*"
+    },
+    {
+      "name": "Tools",
+      "source_files": "SQUtils/Classes/Tools/**/*"
+    },
+    {
+      "name": "Views",
+      "subspecs": [
+        {
+          "name": "SQAlertAndSheet",
+          "source_files": "SQUtils/Classes/Views/SQAlertAndSheet/**/*"
+        },
+        {
+          "name": "SQDatePickerView",
+          "source_files": "SQUtils/Classes/Views/SQDatePickerView/**/*"
+        },
+        {
+          "name": "YYWebImage",
+          "source_files": "SQUtils/Classes/Views/YYWebImage/**/*"
+        },
+        {
+          "name": "SQAsyncDraw",
+          "source_files": "SQUtils/Classes/Views/SQAsyncDraw/**/*"
+        }
+      ]
+    }
+  ]
+}

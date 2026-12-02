@@ -1,0 +1,6 @@
+framework module Pods_SQCameraTool_Tests {
+  umbrella header "Pods-SQCameraTool_Tests-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,16 @@
+PODS:
+  - SQReachability (0.1.1)
+
+DEPENDENCIES:
+  - SQReachability (from `../`)
+
+EXTERNAL SOURCES:
+  SQReachability:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  SQReachability: 2047bc787c437a4314679856222109f1de7e6d67
+
+PODFILE CHECKSUM: 7f6237ba577c8409846604b8154a1f73496efed9
+
+COCOAPODS: 1.10.0

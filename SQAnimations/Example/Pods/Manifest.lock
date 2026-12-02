@@ -1,0 +1,27 @@
+PODS:
+  - lottie-ios (3.1.9)
+  - Masonry (1.1.0)
+  - SQAnimations (0.1.0)
+
+DEPENDENCIES:
+  - lottie-ios
+  - Masonry
+  - SQAnimations (from `../`)
+
+SPEC REPOS:
+  trunk:
+    - lottie-ios
+    - Masonry
+
+EXTERNAL SOURCES:
+  SQAnimations:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  lottie-ios: 3a3758ef5a008e762faec9c9d50a39842f26d124
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  SQAnimations: fa7db9ee42920d4f877ab178ea237e3ff02ce0f7
+
+PODFILE CHECKSUM: 9c0abbdc39ad609d9d0df2b8ab2f3a68bbe83b5b
+
+COCOAPODS: 1.10.0

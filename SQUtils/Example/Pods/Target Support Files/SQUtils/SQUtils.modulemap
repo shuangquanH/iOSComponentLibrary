@@ -1,0 +1,6 @@
+framework module SQUtils {
+  umbrella header "SQUtils-umbrella.h"
+
+  export *
+  module * { export * }
+}

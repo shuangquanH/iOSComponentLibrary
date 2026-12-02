@@ -1,0 +1,6 @@
+framework module SQMediator {
+  umbrella header "SQMediator-umbrella.h"
+
+  export *
+  module * { export * }
+}

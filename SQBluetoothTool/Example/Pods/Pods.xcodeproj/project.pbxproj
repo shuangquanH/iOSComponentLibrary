@@ -1,0 +1,1467 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00C4B09262E9BC574066EE70B5DA09F2 /* SQBaseViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = EFEFF42CBAB09611A71C45F63B26D5D0 /* SQBaseViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		02FF04E5A519298000554807876AF83D /* UIButton+SQExtension.h in Headers */ = {isa = PBXBuildFile; fileRef = BDC2EB6756764EF17EAB251FF9582AD9 /* UIButton+SQExtension.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		072A95FB520486286014B48FF9F215A2 /* SQBaseWebViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 5F601376550E80270A79277B9286D7EA /* SQBaseWebViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0846DED2C249EBEA228AFBF3A26BE8FF /* SQBaseTableViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = E44EC737552D8E92EE467528190D730F /* SQBaseTableViewCell.m */; };
+		09514DCBEF32606BF3F447A97C6EA817 /* YYDiskCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 7524DA34FE28B41119FABAAB0CCE9438 /* YYDiskCache.m */; };
+		0A64638BC6861B9FAAE69E75B3614D87 /* SQBluetoothDeviceModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 8CB32DCC852A0E6BD8D1E80F2FA76375 /* SQBluetoothDeviceModel.m */; };
+		0D594890E27AD30A0905462285D9145E /* UIView+SQPlaceholdView.h in Headers */ = {isa = PBXBuildFile; fileRef = 0A4BDBFA2FEF0F73CFA13ACE5570FE62 /* UIView+SQPlaceholdView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0D8E28BF0CD3AC91640646343E1B401D /* UIImage+SQExtension.h in Headers */ = {isa = PBXBuildFile; fileRef = 739253E08A26B5752697FA00C49B14CE /* UIImage+SQExtension.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0F06E480839A50A81C3EF0753BA448DD /* SQDatePickerView.m in Sources */ = {isa = PBXBuildFile; fileRef = D8B01CF4D65FDFB8CE67FBF18544E3C6 /* SQDatePickerView.m */; };
+		100462004E843385255453D47779971B /* SQBaseCollectionViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = D01FFC83D1EA46F19A9554012E4AD9FE /* SQBaseCollectionViewCell.m */; };
+		1443EA89A7832EFB2805EBABB12E9B04 /* YYWebImageOperation.h in Headers */ = {isa = PBXBuildFile; fileRef = 08FE7EE5C722F0494B01B252C4E07250 /* YYWebImageOperation.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		16A3D4DAEFEECBA4A7BDEDAB0EE5E731 /* YYSpriteSheetImage.m in Sources */ = {isa = PBXBuildFile; fileRef = 323AFBAD84CAAD4E5361631E1C18C0EA /* YYSpriteSheetImage.m */; };
+		189792F6F900E6B1176B4B31879E19DA /* SQUtils-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = C6D8695D1D943472B9FF2F42BD515F41 /* SQUtils-dummy.m */; };
+		1AEE284F64747364D5B57A791D9DF134 /* YYWebImageOperation.m in Sources */ = {isa = PBXBuildFile; fileRef = AE34FE80C21DF1E5B6228D5B06A59000 /* YYWebImageOperation.m */; };
+		1B98DE35CC60F03EB853927501EBD439 /* YYImageCoder.h in Headers */ = {isa = PBXBuildFile; fileRef = 2784C7265942DC3F16080DCD5C06A7C3 /* YYImageCoder.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1D5335BE8675F93E2B2BAC462AC6EFD3 /* SQBluetoothTool.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DD2C85B1E27BC2254C8D62A6CC38136 /* SQBluetoothTool.m */; };
+		1F05972921C350DA6B0CED224DB8A571 /* NSDate+SQExtension.h in Headers */ = {isa = PBXBuildFile; fileRef = A61085163D16DBA41AC6A5150EF85FDC /* NSDate+SQExtension.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1F3CFAFFA1CCB4C61AF5E4EA3180C300 /* SQBluetoothTool-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 65DB0DF527BF2B24453A839B7779A481 /* SQBluetoothTool-dummy.m */; };
+		1F542DC28094DFFD8AEA04CB787B1AEB /* UIImage+SQExtension.m in Sources */ = {isa = PBXBuildFile; fileRef = B32670C3386D5FFCFDFCDD7A27911E3C /* UIImage+SQExtension.m */; };
+		216A25E7F22644DF0B763107664479D6 /* SQIphonePx.m in Sources */ = {isa = PBXBuildFile; fileRef = 22E20D4F5A375601172EE52A37D74013 /* SQIphonePx.m */; };
+		27F0CABB97F67872496F2AF2C8816AB0 /* SQHook.m in Sources */ = {isa = PBXBuildFile; fileRef = 312A739CCF83F60D30F4CC7462B67D86 /* SQHook.m */; };
+		282DBD029252E116578C7783724C6FD0 /* SQBaseModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 542E447CD0EDC7B832B5471394898287 /* SQBaseModel.m */; };
+		2CD2E4721A096C602128B0CAAEA92830 /* SQPermenantThread.h in Headers */ = {isa = PBXBuildFile; fileRef = C14A75B2BBFA370FCFBC62E78703F8B6 /* SQPermenantThread.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2D95BEAD73ABE818DB905A3E51E70440 /* SQPermenantThread.m in Sources */ = {isa = PBXBuildFile; fileRef = E2D70BB2669E9B53E5A600E8CC3CD6D3 /* SQPermenantThread.m */; };
+		2E1F86CC48A25BFB05D64DE72368BE95 /* YYAnimatedImageView.h in Headers */ = {isa = PBXBuildFile; fileRef = FB107EFC9CF5688BDFD64A8C28AB56C3 /* YYAnimatedImageView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2F9ADCB24E9C5919554FCF6C7CAD52D0 /* YYCache.h in Headers */ = {isa = PBXBuildFile; fileRef = ECB40B7433031E1D99E428431A02E3F4 /* YYCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3285CBF5860E965B97EFA2AFA6C4030C /* UIView+SQPlaceholdView.m in Sources */ = {isa = PBXBuildFile; fileRef = 949BF403120CCDB7E50CF09E4544F497 /* UIView+SQPlaceholdView.m */; };
+		34560E41480E1479D6B22293ACF1D9F0 /* MKAnnotationView+YYWebImage.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A46B2F2A2E0DB46A935623D90CB2B2E /* MKAnnotationView+YYWebImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		34CE7AF88749FBA0F5F6EED2AA4CF231 /* SQShowAlertAndSheet.h in Headers */ = {isa = PBXBuildFile; fileRef = F4B79AD017730AD68BF05D31F66F4135 /* SQShowAlertAndSheet.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		385616DDE554A188A23B4CDEBF4DC98F /* SQAnimationAlertConf.m in Sources */ = {isa = PBXBuildFile; fileRef = 4FA15867FD9A3F65F74C3078B3883480 /* SQAnimationAlertConf.m */; };
+		386AD3FDBBFEA272E790F386483E30F8 /* SQAnimationAlertConf.h in Headers */ = {isa = PBXBuildFile; fileRef = 1C4E4AA0B91C0AD9D3EB0F3792F1CBA9 /* SQAnimationAlertConf.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		39D088DE81C4132C5442514BA59B89B2 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		3A9EABA66002B5357103CF5F0A2FF237 /* SQBaseTableView.h in Headers */ = {isa = PBXBuildFile; fileRef = C20374C42BE3D7B534D490187A78AD6C /* SQBaseTableView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3F5A1A29DF7E7C41D38E4844B9BCA414 /* YYMemoryCache.m in Sources */ = {isa = PBXBuildFile; fileRef = AC9042A8FB87EDE7E5DE3E306325783F /* YYMemoryCache.m */; };
+		42A6BAB31DD18C284066A90F3183B2A0 /* YYDiskCache.h in Headers */ = {isa = PBXBuildFile; fileRef = D7B0E4AA2BBBA0022B6354519874EA2C /* YYDiskCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		433F3E738ECEE7F3FABD8277C0D21E90 /* UIView+SQExtension.m in Sources */ = {isa = PBXBuildFile; fileRef = E560EEE77C3DE19B0F8BB70C80545739 /* UIView+SQExtension.m */; };
+		45B855C5B8B70E142D830446C659F494 /* YYWebImageManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 1029C10F52B46D4945AE5086D3ED3F1F /* YYWebImageManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		45DCDE2D859CD80B9436DE71625E6593 /* UILabel+SQExtension.h in Headers */ = {isa = PBXBuildFile; fileRef = DD89B2F3A3A83261DF87DE2057EF5ADA /* UILabel+SQExtension.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		46DCA25C41B6A8F7FF5209AB6277CAE8 /* YYFrameImage.m in Sources */ = {isa = PBXBuildFile; fileRef = D78B0A20BD7750692331F371324E70AC /* YYFrameImage.m */; };
+		490D0FB3B90B00D2108CF17C0AA46C63 /* SQDocumentManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 42118BDFC015D81FD21BE7FCF81927DC /* SQDocumentManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		49354F29196843F322D26C864FE8032D /* UIColor+Extension.h in Headers */ = {isa = PBXBuildFile; fileRef = E7C5203CF812340654EFA3D46147ED0E /* UIColor+Extension.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		496D6B145463719090C2CB808057FEF3 /* YYImage.m in Sources */ = {isa = PBXBuildFile; fileRef = 69AA24F4ABDD5B99422C2761A43067D6 /* YYImage.m */; };
+		4ADDB648B22AD87E99417CEBE81E90A9 /* YYAnimatedImageView.m in Sources */ = {isa = PBXBuildFile; fileRef = 735E97369022B50FA8AE78EF134F1C11 /* YYAnimatedImageView.m */; };
+		4CF96FDE27219112C5A806A460C5A75C /* SQAsyncDraw.h in Headers */ = {isa = PBXBuildFile; fileRef = 555C92C1A9988FB456B0761004F14592 /* SQAsyncDraw.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4E0259718CEFA38F882AB7B52F749F5B /* SQHook.h in Headers */ = {isa = PBXBuildFile; fileRef = 0E95D82AC51E87F45017A5BA754BDC79 /* SQHook.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4F73BD7B176A559A581F2AE33A80F8CD /* UIButton+SQExtension.m in Sources */ = {isa = PBXBuildFile; fileRef = AB7754844D2FD84EA03729A88AFC3858 /* UIButton+SQExtension.m */; };
+		504F7C4C2A8D525FCE5FF85A729BB094 /* NSDate+SQExtension.m in Sources */ = {isa = PBXBuildFile; fileRef = FBC82811829AF23EBA053375664236CD /* NSDate+SQExtension.m */; };
+		57DD06E38625631C07F506D4769A545F /* UIImage+YYWebImage.h in Headers */ = {isa = PBXBuildFile; fileRef = 4AEB7806A48450EC3631DB297EA0503B /* UIImage+YYWebImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5E095A6C0087453D1A3C31BFBD83030F /* SQBaseCollectionView.m in Sources */ = {isa = PBXBuildFile; fileRef = E229DEF2FB3347A93E0F5E2D8697B11E /* SQBaseCollectionView.m */; };
+		5E9A9833A7ED8153CB8419B240D2266A /* Pods-SQBluetoothTool_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 233C9FE48C88F027FADE8E0D4F60B02E /* Pods-SQBluetoothTool_Tests-dummy.m */; };
+		5ED180CA05F7EAE30D878FACA1076E03 /* SQUtils-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 86DA94AFBE51D663946D2CA1DFA82D40 /* SQUtils-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		63964B2AE646839E5B8212E0461B55FA /* YYKVStorage.m in Sources */ = {isa = PBXBuildFile; fileRef = C3CE53BF8D18EE7354A74E0220A917C4 /* YYKVStorage.m */; };
+		669008C9F6780DA57166072EE39546E6 /* NSString+SQExtension.h in Headers */ = {isa = PBXBuildFile; fileRef = 262A6BDC10CCF426E97E603961FCE91B /* NSString+SQExtension.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		66DB792F8DF01EDC0FD4024EDE6BA345 /* YYImageCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 41142B81FF7AC3BEA51C8F8B909ADB2D /* YYImageCache.m */; };
+		6AD1DF3D6D18A7937F1A0DFB2F10C0B1 /* CALayer+YYWebImage.h in Headers */ = {isa = PBXBuildFile; fileRef = C7A5AA57AE0B5BF233AFD0A754F6F564 /* CALayer+YYWebImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6C514E3EA6DE3E72ABFEBA366873205D /* SQBaseHeaderFooterView.h in Headers */ = {isa = PBXBuildFile; fileRef = 2B1B6EB33CD1B174BC798B98DE30B0BF /* SQBaseHeaderFooterView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6E44B118F1AD0EB1B56B47E6CE134129 /* SQBluetoothTool-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = DE827CE39B427D3ABBB575894224B5D3 /* SQBluetoothTool-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		70069657C7D881D5A36499D09F2A7010 /* SQBluetoothDeviceModel.h in Headers */ = {isa = PBXBuildFile; fileRef = DAA92E21F4B6E1A519508C5EBF38BBF9 /* SQBluetoothDeviceModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		730B8235CA75894DF4868BB25405F7ED /* SQBluetoothCmd.m in Sources */ = {isa = PBXBuildFile; fileRef = CCE2CE89C1DF0865E6CACA1F4362FBC6 /* SQBluetoothCmd.m */; };
+		7417B69199037DBE313DBFC77F7BA34B /* YYWebImage.h in Headers */ = {isa = PBXBuildFile; fileRef = 9455111B1E049BB701698E977DE01F26 /* YYWebImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		783DD566930E53C292235C279D331001 /* UIImageView+YYWebImage.h in Headers */ = {isa = PBXBuildFile; fileRef = 9F7A94AD59700A2B9DC32CAE5AE0DB56 /* UIImageView+YYWebImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7A32B199D1E12B81B829B1E5774B4F07 /* YYCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 62E67F62387D3F446DF248AE83036786 /* YYCache.m */; };
+		7B0A085B8F417C4AF1D936730D529E42 /* SQBaseTableView.m in Sources */ = {isa = PBXBuildFile; fileRef = 87E91FCADD075CB0DEC810209B7CE045 /* SQBaseTableView.m */; };
+		7C4D8E382D07060A7F5D9003BBB0A4A2 /* CALayer+YYWebImage.m in Sources */ = {isa = PBXBuildFile; fileRef = 16E413DBF407B0A4A5F4C68855D84CEE /* CALayer+YYWebImage.m */; };
+		7EA42A40184BF03DCBCD9E6D0C72F5EE /* UIView+SQAnimations.h in Headers */ = {isa = PBXBuildFile; fileRef = 151842D163F2522244FB18CD079CDAD9 /* UIView+SQAnimations.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		81709508EAEA3878D3543DC930C883A0 /* Pods-SQBluetoothTool_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 203A83B73971E8147A9C4503B0790E30 /* Pods-SQBluetoothTool_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		82FA57AC7750D01EED47A81A68F69A9C /* SQBaseHeaderFooterView.m in Sources */ = {isa = PBXBuildFile; fileRef = C47260EAA9802F6E34545407B23CFCEC /* SQBaseHeaderFooterView.m */; };
+		8888896823C68AA286F4E7E078826148 /* YYSpriteSheetImage.h in Headers */ = {isa = PBXBuildFile; fileRef = 2D0B68B1D39FDAEBF0B703E450356E36 /* YYSpriteSheetImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		88B96E644FC99F7B6FE924AC27DC42CD /* YYWebImageManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 17823BD2E4718023BBE5F296C627D4E4 /* YYWebImageManager.m */; };
+		88C15CEB5FAE20C672A38AC4DFE3E7FA /* YYFrameImage.h in Headers */ = {isa = PBXBuildFile; fileRef = B8784B89E7546BBF86B3E48A65803A9A /* YYFrameImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8E89100DDBA81262D26E947A1397CF60 /* SQCategoriesHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 72DEDCB1311479CF21E4A2B2824F87C3 /* SQCategoriesHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9085DCAAB7AB1184C62D7891629AD279 /* SQBaseWebViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7A85CFC19C1A6E3091D4D56BD8F1A9AC /* SQBaseWebViewController.m */; };
+		91A18461728F44F12AB88B817A62723E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		97CBA57ADD21BFB4BA32B97C8194651E /* UIView+SQAnimations.m in Sources */ = {isa = PBXBuildFile; fileRef = 18FF51E46307C8D2E7B455CEA68F87A4 /* UIView+SQAnimations.m */; };
+		9982685497FC17998C1B9550B85E630E /* SQPlayerViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 4B6FA366B10B978B38CD609D9B744B51 /* SQPlayerViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9B1729E945B40CD634DA4D2A58EF948E /* YYImageCoder.m in Sources */ = {isa = PBXBuildFile; fileRef = E621027E10C88044618AF08F757C1DD9 /* YYImageCoder.m */; };
+		9BCD16672740A75976984D7E57BFA18D /* SQDeviceOrientation.m in Sources */ = {isa = PBXBuildFile; fileRef = 1C41C7C8EE2C5190DA8D3A1740F6ED26 /* SQDeviceOrientation.m */; };
+		A67756881BBAFF12F5D0E9936B18D328 /* SQDeviceOrientation.h in Headers */ = {isa = PBXBuildFile; fileRef = 32CFC61DD96AD9F280E937C9E47113AE /* SQDeviceOrientation.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AD028058CEE8FD31F7AA09BE2CAB67B8 /* NSDictionary+SQExtension.m in Sources */ = {isa = PBXBuildFile; fileRef = 42D6D76E1B5E40D42A028E16ACD30DAD /* NSDictionary+SQExtension.m */; };
+		B1E68CC55C325C72C0A524526596951B /* SQIphonePx.h in Headers */ = {isa = PBXBuildFile; fileRef = 591178955CEA37B41A55D9A1E6014FB7 /* SQIphonePx.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B2A64EA360EE2FB126BABFE69CA185CE /* _YYWebImageSetter.h in Headers */ = {isa = PBXBuildFile; fileRef = 5BAC9B22E3DB6264C4B19AB7CBF059AA /* _YYWebImageSetter.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B4310BFD1EC7D742C00A27A0DB97B8A8 /* NSString+SQExtension.m in Sources */ = {isa = PBXBuildFile; fileRef = D19F20239D420FB07C7D9431B033D019 /* NSString+SQExtension.m */; };
+		B499B583D14156CFA73CB19347DCB87E /* SQYYCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 819EDC1643DE280BB2B3FDD7AA7D668E /* SQYYCache.m */; };
+		B5AF59E900C4CBE625A86C8512162089 /* SQBaseTableViewCell.h in Headers */ = {isa = PBXBuildFile; fileRef = 86B7262C03C2B0F1599C956EA148C6C0 /* SQBaseTableViewCell.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B64DF4A559943F84DD71633C6F4CFECB /* SQBaseModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 9768E81E5770624BE4ACA4DD9EBD3D5A /* SQBaseModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BD1A04F6E5DE6A1FDCAC6C6C3DF17E14 /* Pods-SQBluetoothTool_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 4A8C614F6093F1B1A869225F89861387 /* Pods-SQBluetoothTool_Example-dummy.m */; };
+		C28EC4A53CFC1D722F85870A67264500 /* NSDictionary+SQExtension.h in Headers */ = {isa = PBXBuildFile; fileRef = C4440FEB8E8C85428EA3960BCFEE5C62 /* NSDictionary+SQExtension.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C5A423D7D4A99C4C6714DEED501F359F /* SQBaseImageView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DCC4230AD26B8933ECC50808CA8CA54 /* SQBaseImageView.m */; };
+		C5C55947A8F7E9014C32AC1AFDB93612 /* SQGCD.m in Sources */ = {isa = PBXBuildFile; fileRef = D522CA8FBCBF16493F0008FA145129A3 /* SQGCD.m */; };
+		C8ABC472D63EF08D3997A550078CA64A /* UILabel+SQExtension.m in Sources */ = {isa = PBXBuildFile; fileRef = 9E1613D950475E524BA3A078FED70CF0 /* UILabel+SQExtension.m */; };
+		C9B113F90B483EAE83E8F52AB3939B5F /* UIImage+YYWebImage.m in Sources */ = {isa = PBXBuildFile; fileRef = 88C61F1F045E0549AFCF77D45EC90CE6 /* UIImage+YYWebImage.m */; };
+		CA23E983A6CB3EC8A627365288C13035 /* _YYWebImageSetter.m in Sources */ = {isa = PBXBuildFile; fileRef = ED340C317A016DFB2AFA0ECE9A31997F /* _YYWebImageSetter.m */; };
+		CAA1B8342D36ED6C1A4B33F4E3420FE7 /* SQBaseCollectionView.h in Headers */ = {isa = PBXBuildFile; fileRef = 15C35AC7FBB103CE154F39C8244F42C2 /* SQBaseCollectionView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		CBDBD2BB8027111EC460B373D564D4C2 /* SQBluetoothTool.h in Headers */ = {isa = PBXBuildFile; fileRef = 97A9543A0D952533ED74F7A4577749AF /* SQBluetoothTool.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		CF7F4B95CA18AC4805F7702D9D132570 /* SQAsyncDraw.m in Sources */ = {isa = PBXBuildFile; fileRef = 482779B25C3C5279313A5C1B0CB56AA9 /* SQAsyncDraw.m */; };
+		D0E9482AE0D5830749CAF8EB366A321C /* YYImageCache.h in Headers */ = {isa = PBXBuildFile; fileRef = 7F75E6F1DE8AB76D5CD1F7A012B2C893 /* YYImageCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D491689FA0A6EB317A9C4A2C6F494B78 /* YYKVStorage.h in Headers */ = {isa = PBXBuildFile; fileRef = F0BDB29402FAE394634B74853082FFDA /* YYKVStorage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D581AC64D49834E2CC6BFBC31A24EA2E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		D75B2CBDC4AE7FEAA1610EBD60FED2D8 /* UIButton+YYWebImage.h in Headers */ = {isa = PBXBuildFile; fileRef = 79B0A55608D68D325153143663D4A673 /* UIButton+YYWebImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DAFDD7532D1E144FC00E9D52C73FA8BA /* SQDatePickerView.h in Headers */ = {isa = PBXBuildFile; fileRef = E399D187E68BD6DFC06D09EB2E3B73C6 /* SQDatePickerView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DB51C2B703E76119F142F030DD3D7273 /* SQDocumentManager.m in Sources */ = {isa = PBXBuildFile; fileRef = BCC0FB0AA0A994F0AAE62E80BC49704D /* SQDocumentManager.m */; };
+		DC170EA9164E25306B8483F67B0C3F2B /* YYMemoryCache.h in Headers */ = {isa = PBXBuildFile; fileRef = 640F10C35C658FC98B4A91A7EE477A28 /* YYMemoryCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DD1BC6AF23B3027CC19AAADE7D0D350E /* UIButton+YYWebImage.m in Sources */ = {isa = PBXBuildFile; fileRef = DE85ECBFBB347F69372D7BAD74E0D426 /* UIButton+YYWebImage.m */; };
+		DFF7900AC66081FD8AEEC68E56039DA3 /* MKAnnotationView+YYWebImage.m in Sources */ = {isa = PBXBuildFile; fileRef = E70F8B9DDA9CDA7F2D8C548750540B3C /* MKAnnotationView+YYWebImage.m */; };
+		E37C42100148D7D2066CBA85D0CB52DD /* Pods-SQBluetoothTool_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = E725BA3C24D72A0D7FEF725698DA085D /* Pods-SQBluetoothTool_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E47F1B53ED1E0D878709274D51D9BFED /* SQYYCache.h in Headers */ = {isa = PBXBuildFile; fileRef = F52E33E1EFBEF519947B2C7A3A4C2140 /* SQYYCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E59D4188B6A16A772F52D38AC899E89B /* UIImageView+YYWebImage.m in Sources */ = {isa = PBXBuildFile; fileRef = CD7147442EE7DB1DE479D8773F0D648D /* UIImageView+YYWebImage.m */; };
+		E7C948C56502791358D1282245CC5BE3 /* UIColor+Extension.m in Sources */ = {isa = PBXBuildFile; fileRef = 0EDE1BAB695DC4FDA5C2F43F8B2737BD /* UIColor+Extension.m */; };
+		E85C21A06C2B5DE3E34B2E6FFAF79A96 /* SQBluetoothCmd.h in Headers */ = {isa = PBXBuildFile; fileRef = C1352C5C50F4617470D3A101ECDA1783 /* SQBluetoothCmd.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E9712897236298D2F9A4F6B500082159 /* UIView+SQExtension.h in Headers */ = {isa = PBXBuildFile; fileRef = C07D41FED5769DB5C23C85ACFB5A5866 /* UIView+SQExtension.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		ED408EA3AD5C374E7F95EED2A0C925F6 /* SQBaseCollectionViewCell.h in Headers */ = {isa = PBXBuildFile; fileRef = BC7F67A15FEB1DF2A019ABCFD5579EAD /* SQBaseCollectionViewCell.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EE101F5FC253AD0BC6C331CDB5D759B0 /* SQPlayerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 50A2694ECAB7C65C737681E62CC90EF6 /* SQPlayerViewController.m */; };
+		EF1D83C09A8F6C3E68B9C058DCA2745B /* SQShowAlertAndSheet.m in Sources */ = {isa = PBXBuildFile; fileRef = AC42D8222ADFAC6FB26875B51CC8AD11 /* SQShowAlertAndSheet.m */; };
+		F1671AD8B362BABB062A0DED45F07D8A /* SQGCD.h in Headers */ = {isa = PBXBuildFile; fileRef = E152E47FD1AB6063F5E61BCD631ED96E /* SQGCD.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F3E1264DCF7EA7D5B1B1D6534896C315 /* SQMacroFile.h in Headers */ = {isa = PBXBuildFile; fileRef = 2D1FA025D86E6E3104659D9358466F26 /* SQMacroFile.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F6F421ED71274D7C86DEFAB163236E9B /* SQBaseViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 5E1DFBDC1F63BFCB5380A9113E46A687 /* SQBaseViewController.m */; };
+		F93963E4456900E5076BAE0CC4F502CD /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		FDBC49D09C5F24D15C54AD59E6B39EA9 /* SQBaseImageView.h in Headers */ = {isa = PBXBuildFile; fileRef = 64CF44D354E684F1AC50D51FD386A6DF /* SQBaseImageView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FFD4A88442DBAE7BD3F882CD2C3FF5FB /* YYImage.h in Headers */ = {isa = PBXBuildFile; fileRef = 63FD8080BBD990647E2CBC947159BF3F /* YYImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C69B461776B11BF4448687382BFCB8D9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 222AB37FFDC319C48092861ED3314AE6;
+			remoteInfo = SQUtils;
+		};
+		CF7834361D1BBCD6DBE9FD379555761B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9D56406886827A06DECA4FA91F8AEB19;
+			remoteInfo = "Pods-SQBluetoothTool_Example";
+		};
+		ED87BA244A732136E3AFCDD1ED2F63D8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 53196CE48CA5EA54AAB12C37F45EB0FC;
+			remoteInfo = SQBluetoothTool;
+		};
+		FAF0D1B903B3CB04334F6902F67E5370 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 222AB37FFDC319C48092861ED3314AE6;
+			remoteInfo = SQUtils;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00C0537826D63D2A66ABF52A4B672692 /* Pods-SQBluetoothTool_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQBluetoothTool_Example.release.xcconfig"; sourceTree = "<group>"; };
+		08FE7EE5C722F0494B01B252C4E07250 /* YYWebImageOperation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYWebImageOperation.h; path = SQUtils/Classes/Views/YYWebImage/YYWebImageOperation.h; sourceTree = "<group>"; };
+		0A4BDBFA2FEF0F73CFA13ACE5570FE62 /* UIView+SQPlaceholdView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+SQPlaceholdView.h"; path = "SQUtils/Classes/Categories/UIView+SQPlaceholdView.h"; sourceTree = "<group>"; };
+		0B5A0C09A384A847B74CE8F2B137DB5A /* SQUtils-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SQUtils-Info.plist"; sourceTree = "<group>"; };
+		0E95D82AC51E87F45017A5BA754BDC79 /* SQHook.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQHook.h; path = SQUtils/Classes/Tools/SQHook.h; sourceTree = "<group>"; };
+		0EDE1BAB695DC4FDA5C2F43F8B2737BD /* UIColor+Extension.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIColor+Extension.m"; path = "SQUtils/Classes/Categories/UIColor+Extension.m"; sourceTree = "<group>"; };
+		1029C10F52B46D4945AE5086D3ED3F1F /* YYWebImageManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYWebImageManager.h; path = SQUtils/Classes/Views/YYWebImage/YYWebImageManager.h; sourceTree = "<group>"; };
+		10726F4CF85644C5FDB8D62DAAFE4A65 /* Pods-SQBluetoothTool_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQBluetoothTool_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		135B6DA9199DA6909AA3D4AD50A4FE86 /* Pods-SQBluetoothTool_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SQBluetoothTool_Example"; path = Pods_SQBluetoothTool_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		151842D163F2522244FB18CD079CDAD9 /* UIView+SQAnimations.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+SQAnimations.h"; path = "SQUtils/Classes/Categories/UIView+SQAnimations.h"; sourceTree = "<group>"; };
+		15C35AC7FBB103CE154F39C8244F42C2 /* SQBaseCollectionView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQBaseCollectionView.h; path = SQUtils/Classes/Bases/BaseView/SQBaseCollectionView.h; sourceTree = "<group>"; };
+		16E413DBF407B0A4A5F4C68855D84CEE /* CALayer+YYWebImage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "CALayer+YYWebImage.m"; path = "SQUtils/Classes/Views/YYWebImage/Categories/CALayer+YYWebImage.m"; sourceTree = "<group>"; };
+		17823BD2E4718023BBE5F296C627D4E4 /* YYWebImageManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYWebImageManager.m; path = SQUtils/Classes/Views/YYWebImage/YYWebImageManager.m; sourceTree = "<group>"; };
+		18FF51E46307C8D2E7B455CEA68F87A4 /* UIView+SQAnimations.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+SQAnimations.m"; path = "SQUtils/Classes/Categories/UIView+SQAnimations.m"; sourceTree = "<group>"; };
+		1C41C7C8EE2C5190DA8D3A1740F6ED26 /* SQDeviceOrientation.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQDeviceOrientation.m; path = SQUtils/Classes/Tools/SQDeviceOrientation.m; sourceTree = "<group>"; };
+		1C4E4AA0B91C0AD9D3EB0F3792F1CBA9 /* SQAnimationAlertConf.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQAnimationAlertConf.h; path = SQUtils/Classes/Views/SQAlertAndSheet/SQAnimationAlertConf.h; sourceTree = "<group>"; };
+		203A83B73971E8147A9C4503B0790E30 /* Pods-SQBluetoothTool_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQBluetoothTool_Tests-umbrella.h"; sourceTree = "<group>"; };
+		22E20D4F5A375601172EE52A37D74013 /* SQIphonePx.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQIphonePx.m; path = SQUtils/Classes/Tools/SQIphonePx.m; sourceTree = "<group>"; };
+		233C9FE48C88F027FADE8E0D4F60B02E /* Pods-SQBluetoothTool_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQBluetoothTool_Tests-dummy.m"; sourceTree = "<group>"; };
+		262A6BDC10CCF426E97E603961FCE91B /* NSString+SQExtension.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSString+SQExtension.h"; path = "SQUtils/Classes/Categories/NSString+SQExtension.h"; sourceTree = "<group>"; };
+		2784C7265942DC3F16080DCD5C06A7C3 /* YYImageCoder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYImageCoder.h; path = SQUtils/Classes/Views/YYWebImage/YYImage/YYImageCoder.h; sourceTree = "<group>"; };
+		2B1B6EB33CD1B174BC798B98DE30B0BF /* SQBaseHeaderFooterView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQBaseHeaderFooterView.h; path = SQUtils/Classes/Bases/BaseView/SQBaseHeaderFooterView.h; sourceTree = "<group>"; };
+		2D0B68B1D39FDAEBF0B703E450356E36 /* YYSpriteSheetImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYSpriteSheetImage.h; path = SQUtils/Classes/Views/YYWebImage/YYImage/YYSpriteSheetImage.h; sourceTree = "<group>"; };
+		2D1FA025D86E6E3104659D9358466F26 /* SQMacroFile.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQMacroFile.h; path = SQUtils/Classes/SQMacroFile.h; sourceTree = "<group>"; };
+		2F9A5CA15B9D012A0FBCC78C841C1546 /* Pods-SQBluetoothTool_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SQBluetoothTool_Example-frameworks.sh"; sourceTree = "<group>"; };
+		3002BFD9BEF19630E23CAA847E59F4B1 /* SQBluetoothTool.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = SQBluetoothTool.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		312A739CCF83F60D30F4CC7462B67D86 /* SQHook.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQHook.m; path = SQUtils/Classes/Tools/SQHook.m; sourceTree = "<group>"; };
+		32357D3B1F0A853028DCE2E0CC0F675A /* SQUtils.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQUtils.debug.xcconfig; sourceTree = "<group>"; };
+		323AFBAD84CAAD4E5361631E1C18C0EA /* YYSpriteSheetImage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYSpriteSheetImage.m; path = SQUtils/Classes/Views/YYWebImage/YYImage/YYSpriteSheetImage.m; sourceTree = "<group>"; };
+		32CFC61DD96AD9F280E937C9E47113AE /* SQDeviceOrientation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQDeviceOrientation.h; path = SQUtils/Classes/Tools/SQDeviceOrientation.h; sourceTree = "<group>"; };
+		373458FB8C44A5E04DDDD0C4D2394508 /* Pods-SQBluetoothTool_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQBluetoothTool_Tests.modulemap"; sourceTree = "<group>"; };
+		39663493E14D1F199157D6DD8C638295 /* Pods-SQBluetoothTool_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQBluetoothTool_Tests-Info.plist"; sourceTree = "<group>"; };
+		3E5A898CFB0B5A20C705086CEE65E55D /* SQUtils */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SQUtils; path = SQUtils.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F4EC722DBBEC84083C7C90A1BEA2BB0 /* SQBluetoothTool.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SQBluetoothTool.modulemap; sourceTree = "<group>"; };
+		3FF36EAC13B0A2FFAA6204FF5616084B /* SQUtils.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SQUtils.modulemap; sourceTree = "<group>"; };
+		41142B81FF7AC3BEA51C8F8B909ADB2D /* YYImageCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYImageCache.m; path = SQUtils/Classes/Views/YYWebImage/YYImageCache.m; sourceTree = "<group>"; };
+		42118BDFC015D81FD21BE7FCF81927DC /* SQDocumentManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQDocumentManager.h; path = SQUtils/Classes/Tools/SQDocumentManager.h; sourceTree = "<group>"; };
+		42D6D76E1B5E40D42A028E16ACD30DAD /* NSDictionary+SQExtension.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSDictionary+SQExtension.m"; path = "SQUtils/Classes/Categories/NSDictionary+SQExtension.m"; sourceTree = "<group>"; };
+		482779B25C3C5279313A5C1B0CB56AA9 /* SQAsyncDraw.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQAsyncDraw.m; path = SQUtils/Classes/Tools/SQAsyncDraw.m; sourceTree = "<group>"; };
+		4A8C614F6093F1B1A869225F89861387 /* Pods-SQBluetoothTool_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQBluetoothTool_Example-dummy.m"; sourceTree = "<group>"; };
+		4AEB7806A48450EC3631DB297EA0503B /* UIImage+YYWebImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+YYWebImage.h"; path = "SQUtils/Classes/Views/YYWebImage/Categories/UIImage+YYWebImage.h"; sourceTree = "<group>"; };
+		4B6FA366B10B978B38CD609D9B744B51 /* SQPlayerViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPlayerViewController.h; path = SQUtils/Classes/Tools/SQPlayerViewController.h; sourceTree = "<group>"; };
+		4FA15867FD9A3F65F74C3078B3883480 /* SQAnimationAlertConf.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQAnimationAlertConf.m; path = SQUtils/Classes/Views/SQAlertAndSheet/SQAnimationAlertConf.m; sourceTree = "<group>"; };
+		50A2694ECAB7C65C737681E62CC90EF6 /* SQPlayerViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPlayerViewController.m; path = SQUtils/Classes/Tools/SQPlayerViewController.m; sourceTree = "<group>"; };
+		542E447CD0EDC7B832B5471394898287 /* SQBaseModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQBaseModel.m; path = SQUtils/Classes/Bases/BaseModel/SQBaseModel.m; sourceTree = "<group>"; };
+		555C92C1A9988FB456B0761004F14592 /* SQAsyncDraw.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQAsyncDraw.h; path = SQUtils/Classes/Tools/SQAsyncDraw.h; sourceTree = "<group>"; };
+		591178955CEA37B41A55D9A1E6014FB7 /* SQIphonePx.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQIphonePx.h; path = SQUtils/Classes/Tools/SQIphonePx.h; sourceTree = "<group>"; };
+		5B521C3FDA259037A3E2E7E878B0A11E /* SQBluetoothTool */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SQBluetoothTool; path = SQBluetoothTool.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5BAC9B22E3DB6264C4B19AB7CBF059AA /* _YYWebImageSetter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = _YYWebImageSetter.h; path = SQUtils/Classes/Views/YYWebImage/Categories/_YYWebImageSetter.h; sourceTree = "<group>"; };
+		5E1DFBDC1F63BFCB5380A9113E46A687 /* SQBaseViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQBaseViewController.m; path = SQUtils/Classes/Bases/BaseController/SQBaseViewController.m; sourceTree = "<group>"; };
+		5F601376550E80270A79277B9286D7EA /* SQBaseWebViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQBaseWebViewController.h; path = SQUtils/Classes/Bases/BaseController/SQBaseWebViewController.h; sourceTree = "<group>"; };
+		62E67F62387D3F446DF248AE83036786 /* YYCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYCache.m; path = SQUtils/Classes/Views/YYWebImage/YYCache/YYCache.m; sourceTree = "<group>"; };
+		63FD8080BBD990647E2CBC947159BF3F /* YYImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYImage.h; path = SQUtils/Classes/Views/YYWebImage/YYImage/YYImage.h; sourceTree = "<group>"; };
+		640F10C35C658FC98B4A91A7EE477A28 /* YYMemoryCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYMemoryCache.h; path = SQUtils/Classes/Views/YYWebImage/YYCache/YYMemoryCache.h; sourceTree = "<group>"; };
+		64CF44D354E684F1AC50D51FD386A6DF /* SQBaseImageView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQBaseImageView.h; path = SQUtils/Classes/Bases/BaseView/SQBaseImageView.h; sourceTree = "<group>"; };
+		65DB0DF527BF2B24453A839B7779A481 /* SQBluetoothTool-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SQBluetoothTool-dummy.m"; sourceTree = "<group>"; };
+		664C8E8D388C65B04F68C74A3B803C66 /* Pods-SQBluetoothTool_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQBluetoothTool_Example-Info.plist"; sourceTree = "<group>"; };
+		692A285A9C4A3A19E0AF15E7BE5C5412 /* SQBluetoothTool-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SQBluetoothTool-Info.plist"; sourceTree = "<group>"; };
+		69AA24F4ABDD5B99422C2761A43067D6 /* YYImage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYImage.m; path = SQUtils/Classes/Views/YYWebImage/YYImage/YYImage.m; sourceTree = "<group>"; };
+		72DEDCB1311479CF21E4A2B2824F87C3 /* SQCategoriesHeader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQCategoriesHeader.h; path = SQUtils/Classes/Categories/SQCategoriesHeader.h; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		735E97369022B50FA8AE78EF134F1C11 /* YYAnimatedImageView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYAnimatedImageView.m; path = SQUtils/Classes/Views/YYWebImage/YYImage/YYAnimatedImageView.m; sourceTree = "<group>"; };
+		739253E08A26B5752697FA00C49B14CE /* UIImage+SQExtension.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+SQExtension.h"; path = "SQUtils/Classes/Categories/UIImage+SQExtension.h"; sourceTree = "<group>"; };
+		7524DA34FE28B41119FABAAB0CCE9438 /* YYDiskCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYDiskCache.m; path = SQUtils/Classes/Views/YYWebImage/YYCache/YYDiskCache.m; sourceTree = "<group>"; };
+		75B0B1F448904CBD5DC44D72EF5C6788 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		782032E2A361179FA0BB46F1D22D24FA /* Pods-SQBluetoothTool_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQBluetoothTool_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		79B0A55608D68D325153143663D4A673 /* UIButton+YYWebImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIButton+YYWebImage.h"; path = "SQUtils/Classes/Views/YYWebImage/Categories/UIButton+YYWebImage.h"; sourceTree = "<group>"; };
+		7A2B00E692F7E113B0597F1F321E2AB9 /* Pods-SQBluetoothTool_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQBluetoothTool_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		7A74010F62511D2A5409DCB8CC183457 /* SQUtils.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQUtils.release.xcconfig; sourceTree = "<group>"; };
+		7A85CFC19C1A6E3091D4D56BD8F1A9AC /* SQBaseWebViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQBaseWebViewController.m; path = SQUtils/Classes/Bases/BaseController/SQBaseWebViewController.m; sourceTree = "<group>"; };
+		7DCC4230AD26B8933ECC50808CA8CA54 /* SQBaseImageView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQBaseImageView.m; path = SQUtils/Classes/Bases/BaseView/SQBaseImageView.m; sourceTree = "<group>"; };
+		7DD2C85B1E27BC2254C8D62A6CC38136 /* SQBluetoothTool.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQBluetoothTool.m; path = SQBluetoothTool/Classes/SQBluetoothTool.m; sourceTree = "<group>"; };
+		7EC679429CBEF53477EAD7623C550CD6 /* Pods-SQBluetoothTool_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQBluetoothTool_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		7F75E6F1DE8AB76D5CD1F7A012B2C893 /* YYImageCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYImageCache.h; path = SQUtils/Classes/Views/YYWebImage/YYImageCache.h; sourceTree = "<group>"; };
+		819EDC1643DE280BB2B3FDD7AA7D668E /* SQYYCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQYYCache.m; path = SQUtils/Classes/Tools/SQYYCache.m; sourceTree = "<group>"; };
+		84371F1C0767A481C47F6E59EEB9984D /* SQBluetoothTool-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQBluetoothTool-prefix.pch"; sourceTree = "<group>"; };
+		86B7262C03C2B0F1599C956EA148C6C0 /* SQBaseTableViewCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQBaseTableViewCell.h; path = SQUtils/Classes/Bases/BaseView/SQBaseTableViewCell.h; sourceTree = "<group>"; };
+		86DA94AFBE51D663946D2CA1DFA82D40 /* SQUtils-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQUtils-umbrella.h"; sourceTree = "<group>"; };
+		87E91FCADD075CB0DEC810209B7CE045 /* SQBaseTableView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQBaseTableView.m; path = SQUtils/Classes/Bases/BaseView/SQBaseTableView.m; sourceTree = "<group>"; };
+		88C61F1F045E0549AFCF77D45EC90CE6 /* UIImage+YYWebImage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+YYWebImage.m"; path = "SQUtils/Classes/Views/YYWebImage/Categories/UIImage+YYWebImage.m"; sourceTree = "<group>"; };
+		8A212EB829332462A3E88A817CC7D135 /* SQUtils-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQUtils-prefix.pch"; sourceTree = "<group>"; };
+		8CB32DCC852A0E6BD8D1E80F2FA76375 /* SQBluetoothDeviceModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQBluetoothDeviceModel.m; path = SQBluetoothTool/Classes/SQBluetoothDeviceModel.m; sourceTree = "<group>"; };
+		8FBACEF06BFBE28F34052FB9CE5C7DB5 /* SQBluetoothTool.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQBluetoothTool.release.xcconfig; sourceTree = "<group>"; };
+		9455111B1E049BB701698E977DE01F26 /* YYWebImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYWebImage.h; path = SQUtils/Classes/Views/YYWebImage/YYWebImage.h; sourceTree = "<group>"; };
+		949BF403120CCDB7E50CF09E4544F497 /* UIView+SQPlaceholdView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+SQPlaceholdView.m"; path = "SQUtils/Classes/Categories/UIView+SQPlaceholdView.m"; sourceTree = "<group>"; };
+		94F924AE8B47787DFEE34E7149C00DDD /* Pods-SQBluetoothTool_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SQBluetoothTool_Tests"; path = Pods_SQBluetoothTool_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9768E81E5770624BE4ACA4DD9EBD3D5A /* SQBaseModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQBaseModel.h; path = SQUtils/Classes/Bases/BaseModel/SQBaseModel.h; sourceTree = "<group>"; };
+		97A9543A0D952533ED74F7A4577749AF /* SQBluetoothTool.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQBluetoothTool.h; path = SQBluetoothTool/Classes/SQBluetoothTool.h; sourceTree = "<group>"; };
+		9A46B2F2A2E0DB46A935623D90CB2B2E /* MKAnnotationView+YYWebImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MKAnnotationView+YYWebImage.h"; path = "SQUtils/Classes/Views/YYWebImage/Categories/MKAnnotationView+YYWebImage.h"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9E1613D950475E524BA3A078FED70CF0 /* UILabel+SQExtension.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UILabel+SQExtension.m"; path = "SQUtils/Classes/Categories/UILabel+SQExtension.m"; sourceTree = "<group>"; };
+		9F7A94AD59700A2B9DC32CAE5AE0DB56 /* UIImageView+YYWebImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImageView+YYWebImage.h"; path = "SQUtils/Classes/Views/YYWebImage/Categories/UIImageView+YYWebImage.h"; sourceTree = "<group>"; };
+		A33E5C1029B0D161086EF69AEB0143F0 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		A61085163D16DBA41AC6A5150EF85FDC /* NSDate+SQExtension.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSDate+SQExtension.h"; path = "SQUtils/Classes/Categories/NSDate+SQExtension.h"; sourceTree = "<group>"; };
+		A689CEA1DED6DC8ADC0531FC8648FE64 /* Pods-SQBluetoothTool_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQBluetoothTool_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		AB7754844D2FD84EA03729A88AFC3858 /* UIButton+SQExtension.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIButton+SQExtension.m"; path = "SQUtils/Classes/Categories/UIButton+SQExtension.m"; sourceTree = "<group>"; };
+		AC42D8222ADFAC6FB26875B51CC8AD11 /* SQShowAlertAndSheet.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQShowAlertAndSheet.m; path = SQUtils/Classes/Views/SQAlertAndSheet/SQShowAlertAndSheet.m; sourceTree = "<group>"; };
+		AC9042A8FB87EDE7E5DE3E306325783F /* YYMemoryCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYMemoryCache.m; path = SQUtils/Classes/Views/YYWebImage/YYCache/YYMemoryCache.m; sourceTree = "<group>"; };
+		AE34FE80C21DF1E5B6228D5B06A59000 /* YYWebImageOperation.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYWebImageOperation.m; path = SQUtils/Classes/Views/YYWebImage/YYWebImageOperation.m; sourceTree = "<group>"; };
+		B32670C3386D5FFCFDFCDD7A27911E3C /* UIImage+SQExtension.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+SQExtension.m"; path = "SQUtils/Classes/Categories/UIImage+SQExtension.m"; sourceTree = "<group>"; };
+		B8784B89E7546BBF86B3E48A65803A9A /* YYFrameImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYFrameImage.h; path = SQUtils/Classes/Views/YYWebImage/YYImage/YYFrameImage.h; sourceTree = "<group>"; };
+		BC7F67A15FEB1DF2A019ABCFD5579EAD /* SQBaseCollectionViewCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQBaseCollectionViewCell.h; path = SQUtils/Classes/Bases/BaseView/SQBaseCollectionViewCell.h; sourceTree = "<group>"; };
+		BCC0FB0AA0A994F0AAE62E80BC49704D /* SQDocumentManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQDocumentManager.m; path = SQUtils/Classes/Tools/SQDocumentManager.m; sourceTree = "<group>"; };
+		BDC2EB6756764EF17EAB251FF9582AD9 /* UIButton+SQExtension.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIButton+SQExtension.h"; path = "SQUtils/Classes/Categories/UIButton+SQExtension.h"; sourceTree = "<group>"; };
+		C07D41FED5769DB5C23C85ACFB5A5866 /* UIView+SQExtension.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+SQExtension.h"; path = "SQUtils/Classes/Categories/UIView+SQExtension.h"; sourceTree = "<group>"; };
+		C1352C5C50F4617470D3A101ECDA1783 /* SQBluetoothCmd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQBluetoothCmd.h; path = SQBluetoothTool/Classes/SQBluetoothCmd.h; sourceTree = "<group>"; };
+		C14A75B2BBFA370FCFBC62E78703F8B6 /* SQPermenantThread.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQPermenantThread.h; path = SQUtils/Classes/Tools/SQPermenantThread.h; sourceTree = "<group>"; };
+		C20374C42BE3D7B534D490187A78AD6C /* SQBaseTableView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQBaseTableView.h; path = SQUtils/Classes/Bases/BaseView/SQBaseTableView.h; sourceTree = "<group>"; };
+		C3CE53BF8D18EE7354A74E0220A917C4 /* YYKVStorage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYKVStorage.m; path = SQUtils/Classes/Views/YYWebImage/YYCache/YYKVStorage.m; sourceTree = "<group>"; };
+		C4440FEB8E8C85428EA3960BCFEE5C62 /* NSDictionary+SQExtension.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSDictionary+SQExtension.h"; path = "SQUtils/Classes/Categories/NSDictionary+SQExtension.h"; sourceTree = "<group>"; };
+		C47260EAA9802F6E34545407B23CFCEC /* SQBaseHeaderFooterView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQBaseHeaderFooterView.m; path = SQUtils/Classes/Bases/BaseView/SQBaseHeaderFooterView.m; sourceTree = "<group>"; };
+		C6D8695D1D943472B9FF2F42BD515F41 /* SQUtils-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SQUtils-dummy.m"; sourceTree = "<group>"; };
+		C7A5AA57AE0B5BF233AFD0A754F6F564 /* CALayer+YYWebImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "CALayer+YYWebImage.h"; path = "SQUtils/Classes/Views/YYWebImage/Categories/CALayer+YYWebImage.h"; sourceTree = "<group>"; };
+		CCE2CE89C1DF0865E6CACA1F4362FBC6 /* SQBluetoothCmd.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQBluetoothCmd.m; path = SQBluetoothTool/Classes/SQBluetoothCmd.m; sourceTree = "<group>"; };
+		CD7147442EE7DB1DE479D8773F0D648D /* UIImageView+YYWebImage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImageView+YYWebImage.m"; path = "SQUtils/Classes/Views/YYWebImage/Categories/UIImageView+YYWebImage.m"; sourceTree = "<group>"; };
+		D01FFC83D1EA46F19A9554012E4AD9FE /* SQBaseCollectionViewCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQBaseCollectionViewCell.m; path = SQUtils/Classes/Bases/BaseView/SQBaseCollectionViewCell.m; sourceTree = "<group>"; };
+		D19F20239D420FB07C7D9431B033D019 /* NSString+SQExtension.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSString+SQExtension.m"; path = "SQUtils/Classes/Categories/NSString+SQExtension.m"; sourceTree = "<group>"; };
+		D522CA8FBCBF16493F0008FA145129A3 /* SQGCD.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQGCD.m; path = SQUtils/Classes/Tools/SQGCD.m; sourceTree = "<group>"; };
+		D54B84C0384E00C76B83CC28571753F1 /* Pods-SQBluetoothTool_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQBluetoothTool_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		D78B0A20BD7750692331F371324E70AC /* YYFrameImage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYFrameImage.m; path = SQUtils/Classes/Views/YYWebImage/YYImage/YYFrameImage.m; sourceTree = "<group>"; };
+		D7B0E4AA2BBBA0022B6354519874EA2C /* YYDiskCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYDiskCache.h; path = SQUtils/Classes/Views/YYWebImage/YYCache/YYDiskCache.h; sourceTree = "<group>"; };
+		D8B01CF4D65FDFB8CE67FBF18544E3C6 /* SQDatePickerView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQDatePickerView.m; path = SQUtils/Classes/Views/SQDatePickerView/SQDatePickerView.m; sourceTree = "<group>"; };
+		DAA92E21F4B6E1A519508C5EBF38BBF9 /* SQBluetoothDeviceModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQBluetoothDeviceModel.h; path = SQBluetoothTool/Classes/SQBluetoothDeviceModel.h; sourceTree = "<group>"; };
+		DD89B2F3A3A83261DF87DE2057EF5ADA /* UILabel+SQExtension.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UILabel+SQExtension.h"; path = "SQUtils/Classes/Categories/UILabel+SQExtension.h"; sourceTree = "<group>"; };
+		DE827CE39B427D3ABBB575894224B5D3 /* SQBluetoothTool-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQBluetoothTool-umbrella.h"; sourceTree = "<group>"; };
+		DE85ECBFBB347F69372D7BAD74E0D426 /* UIButton+YYWebImage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIButton+YYWebImage.m"; path = "SQUtils/Classes/Views/YYWebImage/Categories/UIButton+YYWebImage.m"; sourceTree = "<group>"; };
+		E152E47FD1AB6063F5E61BCD631ED96E /* SQGCD.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQGCD.h; path = SQUtils/Classes/Tools/SQGCD.h; sourceTree = "<group>"; };
+		E229DEF2FB3347A93E0F5E2D8697B11E /* SQBaseCollectionView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQBaseCollectionView.m; path = SQUtils/Classes/Bases/BaseView/SQBaseCollectionView.m; sourceTree = "<group>"; };
+		E2D70BB2669E9B53E5A600E8CC3CD6D3 /* SQPermenantThread.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQPermenantThread.m; path = SQUtils/Classes/Tools/SQPermenantThread.m; sourceTree = "<group>"; };
+		E399D187E68BD6DFC06D09EB2E3B73C6 /* SQDatePickerView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQDatePickerView.h; path = SQUtils/Classes/Views/SQDatePickerView/SQDatePickerView.h; sourceTree = "<group>"; };
+		E44EC737552D8E92EE467528190D730F /* SQBaseTableViewCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SQBaseTableViewCell.m; path = SQUtils/Classes/Bases/BaseView/SQBaseTableViewCell.m; sourceTree = "<group>"; };
+		E560EEE77C3DE19B0F8BB70C80545739 /* UIView+SQExtension.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+SQExtension.m"; path = "SQUtils/Classes/Categories/UIView+SQExtension.m"; sourceTree = "<group>"; };
+		E621027E10C88044618AF08F757C1DD9 /* YYImageCoder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYImageCoder.m; path = SQUtils/Classes/Views/YYWebImage/YYImage/YYImageCoder.m; sourceTree = "<group>"; };
+		E70F8B9DDA9CDA7F2D8C548750540B3C /* MKAnnotationView+YYWebImage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "MKAnnotationView+YYWebImage.m"; path = "SQUtils/Classes/Views/YYWebImage/Categories/MKAnnotationView+YYWebImage.m"; sourceTree = "<group>"; };
+		E725BA3C24D72A0D7FEF725698DA085D /* Pods-SQBluetoothTool_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQBluetoothTool_Example-umbrella.h"; sourceTree = "<group>"; };
+		E7C5203CF812340654EFA3D46147ED0E /* UIColor+Extension.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIColor+Extension.h"; path = "SQUtils/Classes/Categories/UIColor+Extension.h"; sourceTree = "<group>"; };
+		ECB40B7433031E1D99E428431A02E3F4 /* YYCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYCache.h; path = SQUtils/Classes/Views/YYWebImage/YYCache/YYCache.h; sourceTree = "<group>"; };
+		ED340C317A016DFB2AFA0ECE9A31997F /* _YYWebImageSetter.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = _YYWebImageSetter.m; path = SQUtils/Classes/Views/YYWebImage/Categories/_YYWebImageSetter.m; sourceTree = "<group>"; };
+		EFEFF42CBAB09611A71C45F63B26D5D0 /* SQBaseViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQBaseViewController.h; path = SQUtils/Classes/Bases/BaseController/SQBaseViewController.h; sourceTree = "<group>"; };
+		F0BDB29402FAE394634B74853082FFDA /* YYKVStorage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYKVStorage.h; path = SQUtils/Classes/Views/YYWebImage/YYCache/YYKVStorage.h; sourceTree = "<group>"; };
+		F4B79AD017730AD68BF05D31F66F4135 /* SQShowAlertAndSheet.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQShowAlertAndSheet.h; path = SQUtils/Classes/Views/SQAlertAndSheet/SQShowAlertAndSheet.h; sourceTree = "<group>"; };
+		F52E33E1EFBEF519947B2C7A3A4C2140 /* SQYYCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SQYYCache.h; path = SQUtils/Classes/Tools/SQYYCache.h; sourceTree = "<group>"; };
+		F7A12286072684CCB60CD2886E9EBCE4 /* Pods-SQBluetoothTool_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQBluetoothTool_Example.modulemap"; sourceTree = "<group>"; };
+		F837B8912F5F1E0B43ED52DB414B0792 /* SQBluetoothTool.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQBluetoothTool.debug.xcconfig; sourceTree = "<group>"; };
+		FB107EFC9CF5688BDFD64A8C28AB56C3 /* YYAnimatedImageView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYAnimatedImageView.h; path = SQUtils/Classes/Views/YYWebImage/YYImage/YYAnimatedImageView.h; sourceTree = "<group>"; };
+		FBC82811829AF23EBA053375664236CD /* NSDate+SQExtension.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSDate+SQExtension.m"; path = "SQUtils/Classes/Categories/NSDate+SQExtension.m"; sourceTree = "<group>"; };
+		FE326E1CB0B40AB1556408D246B0F6CE /* Pods-SQBluetoothTool_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQBluetoothTool_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		962BDFBCB52CA5415990DCFF81C9A8DF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F93963E4456900E5076BAE0CC4F502CD /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A88C357AA9C831E1E9B9D5542077ABCC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39D088DE81C4132C5442514BA59B89B2 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9F592200C5C4CE5AE37E5578BEEB854 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				91A18461728F44F12AB88B817A62723E /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4CFF704691AA2B05D703A405BB5BD15 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D581AC64D49834E2CC6BFBC31A24EA2E /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		138014F0AA1B5E9F45ED3A470C6D72EA /* BaseView */ = {
+			isa = PBXGroup;
+			children = (
+				15C35AC7FBB103CE154F39C8244F42C2 /* SQBaseCollectionView.h */,
+				E229DEF2FB3347A93E0F5E2D8697B11E /* SQBaseCollectionView.m */,
+				BC7F67A15FEB1DF2A019ABCFD5579EAD /* SQBaseCollectionViewCell.h */,
+				D01FFC83D1EA46F19A9554012E4AD9FE /* SQBaseCollectionViewCell.m */,
+				2B1B6EB33CD1B174BC798B98DE30B0BF /* SQBaseHeaderFooterView.h */,
+				C47260EAA9802F6E34545407B23CFCEC /* SQBaseHeaderFooterView.m */,
+				64CF44D354E684F1AC50D51FD386A6DF /* SQBaseImageView.h */,
+				7DCC4230AD26B8933ECC50808CA8CA54 /* SQBaseImageView.m */,
+				C20374C42BE3D7B534D490187A78AD6C /* SQBaseTableView.h */,
+				87E91FCADD075CB0DEC810209B7CE045 /* SQBaseTableView.m */,
+				86B7262C03C2B0F1599C956EA148C6C0 /* SQBaseTableViewCell.h */,
+				E44EC737552D8E92EE467528190D730F /* SQBaseTableViewCell.m */,
+			);
+			name = BaseView;
+			sourceTree = "<group>";
+		};
+		19EDA3941948D6CFEC94C876B4D535B0 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				3FF36EAC13B0A2FFAA6204FF5616084B /* SQUtils.modulemap */,
+				C6D8695D1D943472B9FF2F42BD515F41 /* SQUtils-dummy.m */,
+				0B5A0C09A384A847B74CE8F2B137DB5A /* SQUtils-Info.plist */,
+				8A212EB829332462A3E88A817CC7D135 /* SQUtils-prefix.pch */,
+				86DA94AFBE51D663946D2CA1DFA82D40 /* SQUtils-umbrella.h */,
+				32357D3B1F0A853028DCE2E0CC0F675A /* SQUtils.debug.xcconfig */,
+				7A74010F62511D2A5409DCB8CC183457 /* SQUtils.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/SQUtils";
+			sourceTree = "<group>";
+		};
+		1D31E127337C5DBC397893466C1AF60E /* BaseController */ = {
+			isa = PBXGroup;
+			children = (
+				EFEFF42CBAB09611A71C45F63B26D5D0 /* SQBaseViewController.h */,
+				5E1DFBDC1F63BFCB5380A9113E46A687 /* SQBaseViewController.m */,
+				5F601376550E80270A79277B9286D7EA /* SQBaseWebViewController.h */,
+				7A85CFC19C1A6E3091D4D56BD8F1A9AC /* SQBaseWebViewController.m */,
+			);
+			name = BaseController;
+			sourceTree = "<group>";
+		};
+		342EDEEFE197F3E3A8441A89430C1380 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				86BE4CFACAB768A37C834EE048728F03 /* SQUtils */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		3E16BB6575A732564358CCD4AC92D361 /* Bases */ = {
+			isa = PBXGroup;
+			children = (
+				1D31E127337C5DBC397893466C1AF60E /* BaseController */,
+				BF68387E87D7BBAEF81D8739A8DBB48C /* BaseModel */,
+				138014F0AA1B5E9F45ED3A470C6D72EA /* BaseView */,
+			);
+			name = Bases;
+			sourceTree = "<group>";
+		};
+		45F1EE7F4984176E6F990A3A177593D5 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				3F4EC722DBBEC84083C7C90A1BEA2BB0 /* SQBluetoothTool.modulemap */,
+				65DB0DF527BF2B24453A839B7779A481 /* SQBluetoothTool-dummy.m */,
+				692A285A9C4A3A19E0AF15E7BE5C5412 /* SQBluetoothTool-Info.plist */,
+				84371F1C0767A481C47F6E59EEB9984D /* SQBluetoothTool-prefix.pch */,
+				DE827CE39B427D3ABBB575894224B5D3 /* SQBluetoothTool-umbrella.h */,
+				F837B8912F5F1E0B43ED52DB414B0792 /* SQBluetoothTool.debug.xcconfig */,
+				8FBACEF06BFBE28F34052FB9CE5C7DB5 /* SQBluetoothTool.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/SQBluetoothTool";
+			sourceTree = "<group>";
+		};
+		4CF287040532B52A4FCC3BDA375D0425 /* SQDatePickerView */ = {
+			isa = PBXGroup;
+			children = (
+				E399D187E68BD6DFC06D09EB2E3B73C6 /* SQDatePickerView.h */,
+				D8B01CF4D65FDFB8CE67FBF18544E3C6 /* SQDatePickerView.m */,
+			);
+			name = SQDatePickerView;
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		642CDD80E5614B808B7EEC596FE7998E /* Pods-SQBluetoothTool_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				373458FB8C44A5E04DDDD0C4D2394508 /* Pods-SQBluetoothTool_Tests.modulemap */,
+				10726F4CF85644C5FDB8D62DAAFE4A65 /* Pods-SQBluetoothTool_Tests-acknowledgements.markdown */,
+				7A2B00E692F7E113B0597F1F321E2AB9 /* Pods-SQBluetoothTool_Tests-acknowledgements.plist */,
+				233C9FE48C88F027FADE8E0D4F60B02E /* Pods-SQBluetoothTool_Tests-dummy.m */,
+				39663493E14D1F199157D6DD8C638295 /* Pods-SQBluetoothTool_Tests-Info.plist */,
+				203A83B73971E8147A9C4503B0790E30 /* Pods-SQBluetoothTool_Tests-umbrella.h */,
+				7EC679429CBEF53477EAD7623C550CD6 /* Pods-SQBluetoothTool_Tests.debug.xcconfig */,
+				A689CEA1DED6DC8ADC0531FC8648FE64 /* Pods-SQBluetoothTool_Tests.release.xcconfig */,
+			);
+			name = "Pods-SQBluetoothTool_Tests";
+			path = "Target Support Files/Pods-SQBluetoothTool_Tests";
+			sourceTree = "<group>";
+		};
+		69E3E9670CD80DD94346FE71FCCA11AA /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				B391B7F0BABD5B5F1088B8D5276CC982 /* Pods-SQBluetoothTool_Example */,
+				642CDD80E5614B808B7EEC596FE7998E /* Pods-SQBluetoothTool_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		76ADDCEF1252D71E7F476F7D74C9457E /* Categories */ = {
+			isa = PBXGroup;
+			children = (
+				A61085163D16DBA41AC6A5150EF85FDC /* NSDate+SQExtension.h */,
+				FBC82811829AF23EBA053375664236CD /* NSDate+SQExtension.m */,
+				C4440FEB8E8C85428EA3960BCFEE5C62 /* NSDictionary+SQExtension.h */,
+				42D6D76E1B5E40D42A028E16ACD30DAD /* NSDictionary+SQExtension.m */,
+				262A6BDC10CCF426E97E603961FCE91B /* NSString+SQExtension.h */,
+				D19F20239D420FB07C7D9431B033D019 /* NSString+SQExtension.m */,
+				72DEDCB1311479CF21E4A2B2824F87C3 /* SQCategoriesHeader.h */,
+				BDC2EB6756764EF17EAB251FF9582AD9 /* UIButton+SQExtension.h */,
+				AB7754844D2FD84EA03729A88AFC3858 /* UIButton+SQExtension.m */,
+				E7C5203CF812340654EFA3D46147ED0E /* UIColor+Extension.h */,
+				0EDE1BAB695DC4FDA5C2F43F8B2737BD /* UIColor+Extension.m */,
+				739253E08A26B5752697FA00C49B14CE /* UIImage+SQExtension.h */,
+				B32670C3386D5FFCFDFCDD7A27911E3C /* UIImage+SQExtension.m */,
+				DD89B2F3A3A83261DF87DE2057EF5ADA /* UILabel+SQExtension.h */,
+				9E1613D950475E524BA3A078FED70CF0 /* UILabel+SQExtension.m */,
+				151842D163F2522244FB18CD079CDAD9 /* UIView+SQAnimations.h */,
+				18FF51E46307C8D2E7B455CEA68F87A4 /* UIView+SQAnimations.m */,
+				C07D41FED5769DB5C23C85ACFB5A5866 /* UIView+SQExtension.h */,
+				E560EEE77C3DE19B0F8BB70C80545739 /* UIView+SQExtension.m */,
+				0A4BDBFA2FEF0F73CFA13ACE5570FE62 /* UIView+SQPlaceholdView.h */,
+				949BF403120CCDB7E50CF09E4544F497 /* UIView+SQPlaceholdView.m */,
+			);
+			name = Categories;
+			sourceTree = "<group>";
+		};
+		86BE4CFACAB768A37C834EE048728F03 /* SQUtils */ = {
+			isa = PBXGroup;
+			children = (
+				2D1FA025D86E6E3104659D9358466F26 /* SQMacroFile.h */,
+				3E16BB6575A732564358CCD4AC92D361 /* Bases */,
+				76ADDCEF1252D71E7F476F7D74C9457E /* Categories */,
+				19EDA3941948D6CFEC94C876B4D535B0 /* Support Files */,
+				E20397A1950ADBEE91BB30E7A0FF6A89 /* Tools */,
+				9EBCD18D500F01AA9408510E1A81D550 /* Views */,
+			);
+			name = SQUtils;
+			path = SQUtils;
+			sourceTree = "<group>";
+		};
+		86D72805B9314C23413159E2C7E7C17B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				135B6DA9199DA6909AA3D4AD50A4FE86 /* Pods-SQBluetoothTool_Example */,
+				94F924AE8B47787DFEE34E7149C00DDD /* Pods-SQBluetoothTool_Tests */,
+				5B521C3FDA259037A3E2E7E878B0A11E /* SQBluetoothTool */,
+				3E5A898CFB0B5A20C705086CEE65E55D /* SQUtils */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9EBCD18D500F01AA9408510E1A81D550 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AD576620FADD56B9C139C871A68935B6 /* SQAlertAndSheet */,
+				4CF287040532B52A4FCC3BDA375D0425 /* SQDatePickerView */,
+				B32DCB715D8287E0D9182FE9B3B39EB4 /* YYWebImage */,
+			);
+			name = Views;
+			sourceTree = "<group>";
+		};
+		AD576620FADD56B9C139C871A68935B6 /* SQAlertAndSheet */ = {
+			isa = PBXGroup;
+			children = (
+				1C4E4AA0B91C0AD9D3EB0F3792F1CBA9 /* SQAnimationAlertConf.h */,
+				4FA15867FD9A3F65F74C3078B3883480 /* SQAnimationAlertConf.m */,
+				F4B79AD017730AD68BF05D31F66F4135 /* SQShowAlertAndSheet.h */,
+				AC42D8222ADFAC6FB26875B51CC8AD11 /* SQShowAlertAndSheet.m */,
+			);
+			name = SQAlertAndSheet;
+			sourceTree = "<group>";
+		};
+		B32DCB715D8287E0D9182FE9B3B39EB4 /* YYWebImage */ = {
+			isa = PBXGroup;
+			children = (
+				5BAC9B22E3DB6264C4B19AB7CBF059AA /* _YYWebImageSetter.h */,
+				ED340C317A016DFB2AFA0ECE9A31997F /* _YYWebImageSetter.m */,
+				C7A5AA57AE0B5BF233AFD0A754F6F564 /* CALayer+YYWebImage.h */,
+				16E413DBF407B0A4A5F4C68855D84CEE /* CALayer+YYWebImage.m */,
+				9A46B2F2A2E0DB46A935623D90CB2B2E /* MKAnnotationView+YYWebImage.h */,
+				E70F8B9DDA9CDA7F2D8C548750540B3C /* MKAnnotationView+YYWebImage.m */,
+				79B0A55608D68D325153143663D4A673 /* UIButton+YYWebImage.h */,
+				DE85ECBFBB347F69372D7BAD74E0D426 /* UIButton+YYWebImage.m */,
+				4AEB7806A48450EC3631DB297EA0503B /* UIImage+YYWebImage.h */,
+				88C61F1F045E0549AFCF77D45EC90CE6 /* UIImage+YYWebImage.m */,
+				9F7A94AD59700A2B9DC32CAE5AE0DB56 /* UIImageView+YYWebImage.h */,
+				CD7147442EE7DB1DE479D8773F0D648D /* UIImageView+YYWebImage.m */,
+				FB107EFC9CF5688BDFD64A8C28AB56C3 /* YYAnimatedImageView.h */,
+				735E97369022B50FA8AE78EF134F1C11 /* YYAnimatedImageView.m */,
+				ECB40B7433031E1D99E428431A02E3F4 /* YYCache.h */,
+				62E67F62387D3F446DF248AE83036786 /* YYCache.m */,
+				D7B0E4AA2BBBA0022B6354519874EA2C /* YYDiskCache.h */,
+				7524DA34FE28B41119FABAAB0CCE9438 /* YYDiskCache.m */,
+				B8784B89E7546BBF86B3E48A65803A9A /* YYFrameImage.h */,
+				D78B0A20BD7750692331F371324E70AC /* YYFrameImage.m */,
+				63FD8080BBD990647E2CBC947159BF3F /* YYImage.h */,
+				69AA24F4ABDD5B99422C2761A43067D6 /* YYImage.m */,
+				7F75E6F1DE8AB76D5CD1F7A012B2C893 /* YYImageCache.h */,
+				41142B81FF7AC3BEA51C8F8B909ADB2D /* YYImageCache.m */,
+				2784C7265942DC3F16080DCD5C06A7C3 /* YYImageCoder.h */,
+				E621027E10C88044618AF08F757C1DD9 /* YYImageCoder.m */,
+				F0BDB29402FAE394634B74853082FFDA /* YYKVStorage.h */,
+				C3CE53BF8D18EE7354A74E0220A917C4 /* YYKVStorage.m */,
+				640F10C35C658FC98B4A91A7EE477A28 /* YYMemoryCache.h */,
+				AC9042A8FB87EDE7E5DE3E306325783F /* YYMemoryCache.m */,
+				2D0B68B1D39FDAEBF0B703E450356E36 /* YYSpriteSheetImage.h */,
+				323AFBAD84CAAD4E5361631E1C18C0EA /* YYSpriteSheetImage.m */,
+				9455111B1E049BB701698E977DE01F26 /* YYWebImage.h */,
+				1029C10F52B46D4945AE5086D3ED3F1F /* YYWebImageManager.h */,
+				17823BD2E4718023BBE5F296C627D4E4 /* YYWebImageManager.m */,
+				08FE7EE5C722F0494B01B252C4E07250 /* YYWebImageOperation.h */,
+				AE34FE80C21DF1E5B6228D5B06A59000 /* YYWebImageOperation.m */,
+			);
+			name = YYWebImage;
+			sourceTree = "<group>";
+		};
+		B391B7F0BABD5B5F1088B8D5276CC982 /* Pods-SQBluetoothTool_Example */ = {
+			isa = PBXGroup;
+			children = (
+				F7A12286072684CCB60CD2886E9EBCE4 /* Pods-SQBluetoothTool_Example.modulemap */,
+				782032E2A361179FA0BB46F1D22D24FA /* Pods-SQBluetoothTool_Example-acknowledgements.markdown */,
+				FE326E1CB0B40AB1556408D246B0F6CE /* Pods-SQBluetoothTool_Example-acknowledgements.plist */,
+				4A8C614F6093F1B1A869225F89861387 /* Pods-SQBluetoothTool_Example-dummy.m */,
+				2F9A5CA15B9D012A0FBCC78C841C1546 /* Pods-SQBluetoothTool_Example-frameworks.sh */,
+				664C8E8D388C65B04F68C74A3B803C66 /* Pods-SQBluetoothTool_Example-Info.plist */,
+				E725BA3C24D72A0D7FEF725698DA085D /* Pods-SQBluetoothTool_Example-umbrella.h */,
+				D54B84C0384E00C76B83CC28571753F1 /* Pods-SQBluetoothTool_Example.debug.xcconfig */,
+				00C0537826D63D2A66ABF52A4B672692 /* Pods-SQBluetoothTool_Example.release.xcconfig */,
+			);
+			name = "Pods-SQBluetoothTool_Example";
+			path = "Target Support Files/Pods-SQBluetoothTool_Example";
+			sourceTree = "<group>";
+		};
+		B53984C5D07C808B4426C19B11358E53 /* SQBluetoothTool */ = {
+			isa = PBXGroup;
+			children = (
+				C1352C5C50F4617470D3A101ECDA1783 /* SQBluetoothCmd.h */,
+				CCE2CE89C1DF0865E6CACA1F4362FBC6 /* SQBluetoothCmd.m */,
+				DAA92E21F4B6E1A519508C5EBF38BBF9 /* SQBluetoothDeviceModel.h */,
+				8CB32DCC852A0E6BD8D1E80F2FA76375 /* SQBluetoothDeviceModel.m */,
+				97A9543A0D952533ED74F7A4577749AF /* SQBluetoothTool.h */,
+				7DD2C85B1E27BC2254C8D62A6CC38136 /* SQBluetoothTool.m */,
+				DAA85234824349385F2D130831418F4B /* Pod */,
+				45F1EE7F4984176E6F990A3A177593D5 /* Support Files */,
+			);
+			name = SQBluetoothTool;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		BF68387E87D7BBAEF81D8739A8DBB48C /* BaseModel */ = {
+			isa = PBXGroup;
+			children = (
+				9768E81E5770624BE4ACA4DD9EBD3D5A /* SQBaseModel.h */,
+				542E447CD0EDC7B832B5471394898287 /* SQBaseModel.m */,
+			);
+			name = BaseModel;
+			sourceTree = "<group>";
+		};
+		C1EF0FFA94F4FEDF4A01AF2175D82B5E /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				B53984C5D07C808B4426C19B11358E53 /* SQBluetoothTool */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				C1EF0FFA94F4FEDF4A01AF2175D82B5E /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				342EDEEFE197F3E3A8441A89430C1380 /* Pods */,
+				86D72805B9314C23413159E2C7E7C17B /* Products */,
+				69E3E9670CD80DD94346FE71FCCA11AA /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DAA85234824349385F2D130831418F4B /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				A33E5C1029B0D161086EF69AEB0143F0 /* LICENSE */,
+				75B0B1F448904CBD5DC44D72EF5C6788 /* README.md */,
+				3002BFD9BEF19630E23CAA847E59F4B1 /* SQBluetoothTool.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		E20397A1950ADBEE91BB30E7A0FF6A89 /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				555C92C1A9988FB456B0761004F14592 /* SQAsyncDraw.h */,
+				482779B25C3C5279313A5C1B0CB56AA9 /* SQAsyncDraw.m */,
+				32CFC61DD96AD9F280E937C9E47113AE /* SQDeviceOrientation.h */,
+				1C41C7C8EE2C5190DA8D3A1740F6ED26 /* SQDeviceOrientation.m */,
+				42118BDFC015D81FD21BE7FCF81927DC /* SQDocumentManager.h */,
+				BCC0FB0AA0A994F0AAE62E80BC49704D /* SQDocumentManager.m */,
+				E152E47FD1AB6063F5E61BCD631ED96E /* SQGCD.h */,
+				D522CA8FBCBF16493F0008FA145129A3 /* SQGCD.m */,
+				0E95D82AC51E87F45017A5BA754BDC79 /* SQHook.h */,
+				312A739CCF83F60D30F4CC7462B67D86 /* SQHook.m */,
+				591178955CEA37B41A55D9A1E6014FB7 /* SQIphonePx.h */,
+				22E20D4F5A375601172EE52A37D74013 /* SQIphonePx.m */,
+				C14A75B2BBFA370FCFBC62E78703F8B6 /* SQPermenantThread.h */,
+				E2D70BB2669E9B53E5A600E8CC3CD6D3 /* SQPermenantThread.m */,
+				4B6FA366B10B978B38CD609D9B744B51 /* SQPlayerViewController.h */,
+				50A2694ECAB7C65C737681E62CC90EF6 /* SQPlayerViewController.m */,
+				F52E33E1EFBEF519947B2C7A3A4C2140 /* SQYYCache.h */,
+				819EDC1643DE280BB2B3FDD7AA7D668E /* SQYYCache.m */,
+			);
+			name = Tools;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		7A7C5F827A85068B357EF868A37BDBB4 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E85C21A06C2B5DE3E34B2E6FFAF79A96 /* SQBluetoothCmd.h in Headers */,
+				70069657C7D881D5A36499D09F2A7010 /* SQBluetoothDeviceModel.h in Headers */,
+				CBDBD2BB8027111EC460B373D564D4C2 /* SQBluetoothTool.h in Headers */,
+				6E44B118F1AD0EB1B56B47E6CE134129 /* SQBluetoothTool-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A35CE28C46E06B5EDBB6D5C40EBC18F3 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2A64EA360EE2FB126BABFE69CA185CE /* _YYWebImageSetter.h in Headers */,
+				6AD1DF3D6D18A7937F1A0DFB2F10C0B1 /* CALayer+YYWebImage.h in Headers */,
+				34560E41480E1479D6B22293ACF1D9F0 /* MKAnnotationView+YYWebImage.h in Headers */,
+				1F05972921C350DA6B0CED224DB8A571 /* NSDate+SQExtension.h in Headers */,
+				C28EC4A53CFC1D722F85870A67264500 /* NSDictionary+SQExtension.h in Headers */,
+				669008C9F6780DA57166072EE39546E6 /* NSString+SQExtension.h in Headers */,
+				386AD3FDBBFEA272E790F386483E30F8 /* SQAnimationAlertConf.h in Headers */,
+				4CF96FDE27219112C5A806A460C5A75C /* SQAsyncDraw.h in Headers */,
+				CAA1B8342D36ED6C1A4B33F4E3420FE7 /* SQBaseCollectionView.h in Headers */,
+				ED408EA3AD5C374E7F95EED2A0C925F6 /* SQBaseCollectionViewCell.h in Headers */,
+				6C514E3EA6DE3E72ABFEBA366873205D /* SQBaseHeaderFooterView.h in Headers */,
+				FDBC49D09C5F24D15C54AD59E6B39EA9 /* SQBaseImageView.h in Headers */,
+				B64DF4A559943F84DD71633C6F4CFECB /* SQBaseModel.h in Headers */,
+				3A9EABA66002B5357103CF5F0A2FF237 /* SQBaseTableView.h in Headers */,
+				B5AF59E900C4CBE625A86C8512162089 /* SQBaseTableViewCell.h in Headers */,
+				00C4B09262E9BC574066EE70B5DA09F2 /* SQBaseViewController.h in Headers */,
+				072A95FB520486286014B48FF9F215A2 /* SQBaseWebViewController.h in Headers */,
+				8E89100DDBA81262D26E947A1397CF60 /* SQCategoriesHeader.h in Headers */,
+				DAFDD7532D1E144FC00E9D52C73FA8BA /* SQDatePickerView.h in Headers */,
+				A67756881BBAFF12F5D0E9936B18D328 /* SQDeviceOrientation.h in Headers */,
+				490D0FB3B90B00D2108CF17C0AA46C63 /* SQDocumentManager.h in Headers */,
+				F1671AD8B362BABB062A0DED45F07D8A /* SQGCD.h in Headers */,
+				4E0259718CEFA38F882AB7B52F749F5B /* SQHook.h in Headers */,
+				B1E68CC55C325C72C0A524526596951B /* SQIphonePx.h in Headers */,
+				F3E1264DCF7EA7D5B1B1D6534896C315 /* SQMacroFile.h in Headers */,
+				2CD2E4721A096C602128B0CAAEA92830 /* SQPermenantThread.h in Headers */,
+				9982685497FC17998C1B9550B85E630E /* SQPlayerViewController.h in Headers */,
+				34CE7AF88749FBA0F5F6EED2AA4CF231 /* SQShowAlertAndSheet.h in Headers */,
+				5ED180CA05F7EAE30D878FACA1076E03 /* SQUtils-umbrella.h in Headers */,
+				E47F1B53ED1E0D878709274D51D9BFED /* SQYYCache.h in Headers */,
+				02FF04E5A519298000554807876AF83D /* UIButton+SQExtension.h in Headers */,
+				D75B2CBDC4AE7FEAA1610EBD60FED2D8 /* UIButton+YYWebImage.h in Headers */,
+				49354F29196843F322D26C864FE8032D /* UIColor+Extension.h in Headers */,
+				0D8E28BF0CD3AC91640646343E1B401D /* UIImage+SQExtension.h in Headers */,
+				57DD06E38625631C07F506D4769A545F /* UIImage+YYWebImage.h in Headers */,
+				783DD566930E53C292235C279D331001 /* UIImageView+YYWebImage.h in Headers */,
+				45DCDE2D859CD80B9436DE71625E6593 /* UILabel+SQExtension.h in Headers */,
+				7EA42A40184BF03DCBCD9E6D0C72F5EE /* UIView+SQAnimations.h in Headers */,
+				E9712897236298D2F9A4F6B500082159 /* UIView+SQExtension.h in Headers */,
+				0D594890E27AD30A0905462285D9145E /* UIView+SQPlaceholdView.h in Headers */,
+				2E1F86CC48A25BFB05D64DE72368BE95 /* YYAnimatedImageView.h in Headers */,
+				2F9ADCB24E9C5919554FCF6C7CAD52D0 /* YYCache.h in Headers */,
+				42A6BAB31DD18C284066A90F3183B2A0 /* YYDiskCache.h in Headers */,
+				88C15CEB5FAE20C672A38AC4DFE3E7FA /* YYFrameImage.h in Headers */,
+				FFD4A88442DBAE7BD3F882CD2C3FF5FB /* YYImage.h in Headers */,
+				D0E9482AE0D5830749CAF8EB366A321C /* YYImageCache.h in Headers */,
+				1B98DE35CC60F03EB853927501EBD439 /* YYImageCoder.h in Headers */,
+				D491689FA0A6EB317A9C4A2C6F494B78 /* YYKVStorage.h in Headers */,
+				DC170EA9164E25306B8483F67B0C3F2B /* YYMemoryCache.h in Headers */,
+				8888896823C68AA286F4E7E078826148 /* YYSpriteSheetImage.h in Headers */,
+				7417B69199037DBE313DBFC77F7BA34B /* YYWebImage.h in Headers */,
+				45B855C5B8B70E142D830446C659F494 /* YYWebImageManager.h in Headers */,
+				1443EA89A7832EFB2805EBABB12E9B04 /* YYWebImageOperation.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B533E1F704935C66AD2FC357B7440EA8 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E37C42100148D7D2066CBA85D0CB52DD /* Pods-SQBluetoothTool_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FCB98D8608719AAD58599DC48F81D603 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81709508EAEA3878D3543DC930C883A0 /* Pods-SQBluetoothTool_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		222AB37FFDC319C48092861ED3314AE6 /* SQUtils */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51771DC49783B445F0E82D2ACBF0AE5A /* Build configuration list for PBXNativeTarget "SQUtils" */;
+			buildPhases = (
+				A35CE28C46E06B5EDBB6D5C40EBC18F3 /* Headers */,
+				612F52421BC4481FC9E7CA79A9C2BE33 /* Sources */,
+				D4CFF704691AA2B05D703A405BB5BD15 /* Frameworks */,
+				D83D7904345BE54502F898EBB4E44D62 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SQUtils;
+			productName = SQUtils;
+			productReference = 3E5A898CFB0B5A20C705086CEE65E55D /* SQUtils */;
+			productType = "com.apple.product-type.framework";
+		};
+		53196CE48CA5EA54AAB12C37F45EB0FC /* SQBluetoothTool */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2369BC7E71387F9BE2214300344DD775 /* Build configuration list for PBXNativeTarget "SQBluetoothTool" */;
+			buildPhases = (
+				7A7C5F827A85068B357EF868A37BDBB4 /* Headers */,
+				F4029D2A03635D34C217C5B646EB2BB3 /* Sources */,
+				A88C357AA9C831E1E9B9D5542077ABCC /* Frameworks */,
+				0E5B16DBE5CAFC544375D0342D85FF10 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1591E10C21D9CF9183C684FC9B85B716 /* PBXTargetDependency */,
+			);
+			name = SQBluetoothTool;
+			productName = SQBluetoothTool;
+			productReference = 5B521C3FDA259037A3E2E7E878B0A11E /* SQBluetoothTool */;
+			productType = "com.apple.product-type.framework";
+		};
+		6787C3DC52E36E3F4033321299E0BD46 /* Pods-SQBluetoothTool_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5EEB59F5A4FF5A8109504AC4696BC797 /* Build configuration list for PBXNativeTarget "Pods-SQBluetoothTool_Tests" */;
+			buildPhases = (
+				FCB98D8608719AAD58599DC48F81D603 /* Headers */,
+				CA3664435BBAD9601D9D633555AFCA1E /* Sources */,
+				C9F592200C5C4CE5AE37E5578BEEB854 /* Frameworks */,
+				6BC92FCBCCE1A9F57734DE4B17985510 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B05E503D7CCBC4DC211B55402D0DA06D /* PBXTargetDependency */,
+			);
+			name = "Pods-SQBluetoothTool_Tests";
+			productName = Pods_SQBluetoothTool_Tests;
+			productReference = 94F924AE8B47787DFEE34E7149C00DDD /* Pods-SQBluetoothTool_Tests */;
+			productType = "com.apple.product-type.framework";
+		};
+		9D56406886827A06DECA4FA91F8AEB19 /* Pods-SQBluetoothTool_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F52E518628DDBB7BC206142C3EAFA242 /* Build configuration list for PBXNativeTarget "Pods-SQBluetoothTool_Example" */;
+			buildPhases = (
+				B533E1F704935C66AD2FC357B7440EA8 /* Headers */,
+				41E6267359E51A98DCE97ABD8968C40B /* Sources */,
+				962BDFBCB52CA5415990DCFF81C9A8DF /* Frameworks */,
+				8A34FB821C18C97D66E31C24219C365E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5C7AD0B70CD7479EF6806C3B3CA3AACD /* PBXTargetDependency */,
+				2708ABB10221E9321F8F3E4B4E090747 /* PBXTargetDependency */,
+			);
+			name = "Pods-SQBluetoothTool_Example";
+			productName = Pods_SQBluetoothTool_Example;
+			productReference = 135B6DA9199DA6909AA3D4AD50A4FE86 /* Pods-SQBluetoothTool_Example */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1240;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 86D72805B9314C23413159E2C7E7C17B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9D56406886827A06DECA4FA91F8AEB19 /* Pods-SQBluetoothTool_Example */,
+				6787C3DC52E36E3F4033321299E0BD46 /* Pods-SQBluetoothTool_Tests */,
+				53196CE48CA5EA54AAB12C37F45EB0FC /* SQBluetoothTool */,
+				222AB37FFDC319C48092861ED3314AE6 /* SQUtils */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0E5B16DBE5CAFC544375D0342D85FF10 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6BC92FCBCCE1A9F57734DE4B17985510 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A34FB821C18C97D66E31C24219C365E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D83D7904345BE54502F898EBB4E44D62 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		41E6267359E51A98DCE97ABD8968C40B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD1A04F6E5DE6A1FDCAC6C6C3DF17E14 /* Pods-SQBluetoothTool_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		612F52421BC4481FC9E7CA79A9C2BE33 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA23E983A6CB3EC8A627365288C13035 /* _YYWebImageSetter.m in Sources */,
+				7C4D8E382D07060A7F5D9003BBB0A4A2 /* CALayer+YYWebImage.m in Sources */,
+				DFF7900AC66081FD8AEEC68E56039DA3 /* MKAnnotationView+YYWebImage.m in Sources */,
+				504F7C4C2A8D525FCE5FF85A729BB094 /* NSDate+SQExtension.m in Sources */,
+				AD028058CEE8FD31F7AA09BE2CAB67B8 /* NSDictionary+SQExtension.m in Sources */,
+				B4310BFD1EC7D742C00A27A0DB97B8A8 /* NSString+SQExtension.m in Sources */,
+				385616DDE554A188A23B4CDEBF4DC98F /* SQAnimationAlertConf.m in Sources */,
+				CF7F4B95CA18AC4805F7702D9D132570 /* SQAsyncDraw.m in Sources */,
+				5E095A6C0087453D1A3C31BFBD83030F /* SQBaseCollectionView.m in Sources */,
+				100462004E843385255453D47779971B /* SQBaseCollectionViewCell.m in Sources */,
+				82FA57AC7750D01EED47A81A68F69A9C /* SQBaseHeaderFooterView.m in Sources */,
+				C5A423D7D4A99C4C6714DEED501F359F /* SQBaseImageView.m in Sources */,
+				282DBD029252E116578C7783724C6FD0 /* SQBaseModel.m in Sources */,
+				7B0A085B8F417C4AF1D936730D529E42 /* SQBaseTableView.m in Sources */,
+				0846DED2C249EBEA228AFBF3A26BE8FF /* SQBaseTableViewCell.m in Sources */,
+				F6F421ED71274D7C86DEFAB163236E9B /* SQBaseViewController.m in Sources */,
+				9085DCAAB7AB1184C62D7891629AD279 /* SQBaseWebViewController.m in Sources */,
+				0F06E480839A50A81C3EF0753BA448DD /* SQDatePickerView.m in Sources */,
+				9BCD16672740A75976984D7E57BFA18D /* SQDeviceOrientation.m in Sources */,
+				DB51C2B703E76119F142F030DD3D7273 /* SQDocumentManager.m in Sources */,
+				C5C55947A8F7E9014C32AC1AFDB93612 /* SQGCD.m in Sources */,
+				27F0CABB97F67872496F2AF2C8816AB0 /* SQHook.m in Sources */,
+				216A25E7F22644DF0B763107664479D6 /* SQIphonePx.m in Sources */,
+				2D95BEAD73ABE818DB905A3E51E70440 /* SQPermenantThread.m in Sources */,
+				EE101F5FC253AD0BC6C331CDB5D759B0 /* SQPlayerViewController.m in Sources */,
+				EF1D83C09A8F6C3E68B9C058DCA2745B /* SQShowAlertAndSheet.m in Sources */,
+				189792F6F900E6B1176B4B31879E19DA /* SQUtils-dummy.m in Sources */,
+				B499B583D14156CFA73CB19347DCB87E /* SQYYCache.m in Sources */,
+				4F73BD7B176A559A581F2AE33A80F8CD /* UIButton+SQExtension.m in Sources */,
+				DD1BC6AF23B3027CC19AAADE7D0D350E /* UIButton+YYWebImage.m in Sources */,
+				E7C948C56502791358D1282245CC5BE3 /* UIColor+Extension.m in Sources */,
+				1F542DC28094DFFD8AEA04CB787B1AEB /* UIImage+SQExtension.m in Sources */,
+				C9B113F90B483EAE83E8F52AB3939B5F /* UIImage+YYWebImage.m in Sources */,
+				E59D4188B6A16A772F52D38AC899E89B /* UIImageView+YYWebImage.m in Sources */,
+				C8ABC472D63EF08D3997A550078CA64A /* UILabel+SQExtension.m in Sources */,
+				97CBA57ADD21BFB4BA32B97C8194651E /* UIView+SQAnimations.m in Sources */,
+				433F3E738ECEE7F3FABD8277C0D21E90 /* UIView+SQExtension.m in Sources */,
+				3285CBF5860E965B97EFA2AFA6C4030C /* UIView+SQPlaceholdView.m in Sources */,
+				4ADDB648B22AD87E99417CEBE81E90A9 /* YYAnimatedImageView.m in Sources */,
+				7A32B199D1E12B81B829B1E5774B4F07 /* YYCache.m in Sources */,
+				09514DCBEF32606BF3F447A97C6EA817 /* YYDiskCache.m in Sources */,
+				46DCA25C41B6A8F7FF5209AB6277CAE8 /* YYFrameImage.m in Sources */,
+				496D6B145463719090C2CB808057FEF3 /* YYImage.m in Sources */,
+				66DB792F8DF01EDC0FD4024EDE6BA345 /* YYImageCache.m in Sources */,
+				9B1729E945B40CD634DA4D2A58EF948E /* YYImageCoder.m in Sources */,
+				63964B2AE646839E5B8212E0461B55FA /* YYKVStorage.m in Sources */,
+				3F5A1A29DF7E7C41D38E4844B9BCA414 /* YYMemoryCache.m in Sources */,
+				16A3D4DAEFEECBA4A7BDEDAB0EE5E731 /* YYSpriteSheetImage.m in Sources */,
+				88B96E644FC99F7B6FE924AC27DC42CD /* YYWebImageManager.m in Sources */,
+				1AEE284F64747364D5B57A791D9DF134 /* YYWebImageOperation.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA3664435BBAD9601D9D633555AFCA1E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E9A9833A7ED8153CB8419B240D2266A /* Pods-SQBluetoothTool_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4029D2A03635D34C217C5B646EB2BB3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				730B8235CA75894DF4868BB25405F7ED /* SQBluetoothCmd.m in Sources */,
+				0A64638BC6861B9FAAE69E75B3614D87 /* SQBluetoothDeviceModel.m in Sources */,
+				1D5335BE8675F93E2B2BAC462AC6EFD3 /* SQBluetoothTool.m in Sources */,
+				1F3CFAFFA1CCB4C61AF5E4EA3180C300 /* SQBluetoothTool-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1591E10C21D9CF9183C684FC9B85B716 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SQUtils;
+			target = 222AB37FFDC319C48092861ED3314AE6 /* SQUtils */;
+			targetProxy = C69B461776B11BF4448687382BFCB8D9 /* PBXContainerItemProxy */;
+		};
+		2708ABB10221E9321F8F3E4B4E090747 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SQUtils;
+			target = 222AB37FFDC319C48092861ED3314AE6 /* SQUtils */;
+			targetProxy = FAF0D1B903B3CB04334F6902F67E5370 /* PBXContainerItemProxy */;
+		};
+		5C7AD0B70CD7479EF6806C3B3CA3AACD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SQBluetoothTool;
+			target = 53196CE48CA5EA54AAB12C37F45EB0FC /* SQBluetoothTool */;
+			targetProxy = ED87BA244A732136E3AFCDD1ED2F63D8 /* PBXContainerItemProxy */;
+		};
+		B05E503D7CCBC4DC211B55402D0DA06D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-SQBluetoothTool_Example";
+			target = 9D56406886827A06DECA4FA91F8AEB19 /* Pods-SQBluetoothTool_Example */;
+			targetProxy = CF7834361D1BBCD6DBE9FD379555761B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		07E6FFED77147DCD48F475FEFAFEE3AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7A74010F62511D2A5409DCB8CC183457 /* SQUtils.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQUtils/SQUtils-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQUtils/SQUtils-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQUtils/SQUtils.modulemap";
+				PRODUCT_MODULE_NAME = SQUtils;
+				PRODUCT_NAME = SQUtils;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		22198B11D1BEFF4D0865572249E14DA1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A689CEA1DED6DC8ADC0531FC8648FE64 /* Pods-SQBluetoothTool_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQBluetoothTool_Tests/Pods-SQBluetoothTool_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQBluetoothTool_Tests/Pods-SQBluetoothTool_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		58D442F4C339C16089439873DC38EB0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7EC679429CBEF53477EAD7623C550CD6 /* Pods-SQBluetoothTool_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQBluetoothTool_Tests/Pods-SQBluetoothTool_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQBluetoothTool_Tests/Pods-SQBluetoothTool_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		604CD6A2D24F3887AA9A816F0CEFA6DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 00C0537826D63D2A66ABF52A4B672692 /* Pods-SQBluetoothTool_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQBluetoothTool_Example/Pods-SQBluetoothTool_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQBluetoothTool_Example/Pods-SQBluetoothTool_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		96875932B21EA7C51583FBCB16FB91B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F837B8912F5F1E0B43ED52DB414B0792 /* SQBluetoothTool.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQBluetoothTool/SQBluetoothTool-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQBluetoothTool/SQBluetoothTool-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQBluetoothTool/SQBluetoothTool.modulemap";
+				PRODUCT_MODULE_NAME = SQBluetoothTool;
+				PRODUCT_NAME = SQBluetoothTool;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		9A33BF3F9979B5F3B95AAE4A5BDA2F0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8FBACEF06BFBE28F34052FB9CE5C7DB5 /* SQBluetoothTool.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQBluetoothTool/SQBluetoothTool-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQBluetoothTool/SQBluetoothTool-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQBluetoothTool/SQBluetoothTool.modulemap";
+				PRODUCT_MODULE_NAME = SQBluetoothTool;
+				PRODUCT_NAME = SQBluetoothTool;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		D664E39FF791A0309C554F0707336577 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 32357D3B1F0A853028DCE2E0CC0F675A /* SQUtils.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQUtils/SQUtils-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQUtils/SQUtils-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQUtils/SQUtils.modulemap";
+				PRODUCT_MODULE_NAME = SQUtils;
+				PRODUCT_NAME = SQUtils;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		E9FDFC8E6E8500B5A1C90AA97AD9263F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D54B84C0384E00C76B83CC28571753F1 /* Pods-SQBluetoothTool_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQBluetoothTool_Example/Pods-SQBluetoothTool_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQBluetoothTool_Example/Pods-SQBluetoothTool_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2369BC7E71387F9BE2214300344DD775 /* Build configuration list for PBXNativeTarget "SQBluetoothTool" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96875932B21EA7C51583FBCB16FB91B1 /* Debug */,
+				9A33BF3F9979B5F3B95AAE4A5BDA2F0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		51771DC49783B445F0E82D2ACBF0AE5A /* Build configuration list for PBXNativeTarget "SQUtils" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D664E39FF791A0309C554F0707336577 /* Debug */,
+				07E6FFED77147DCD48F475FEFAFEE3AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5EEB59F5A4FF5A8109504AC4696BC797 /* Build configuration list for PBXNativeTarget "Pods-SQBluetoothTool_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				58D442F4C339C16089439873DC38EB0B /* Debug */,
+				22198B11D1BEFF4D0865572249E14DA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F52E518628DDBB7BC206142C3EAFA242 /* Build configuration list for PBXNativeTarget "Pods-SQBluetoothTool_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9FDFC8E6E8500B5A1C90AA97AD9263F /* Debug */,
+				604CD6A2D24F3887AA9A816F0CEFA6DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

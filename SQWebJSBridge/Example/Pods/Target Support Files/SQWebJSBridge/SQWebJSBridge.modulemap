@@ -1,0 +1,6 @@
+framework module SQWebJSBridge {
+  umbrella header "SQWebJSBridge-umbrella.h"
+
+  export *
+  module * { export * }
+}

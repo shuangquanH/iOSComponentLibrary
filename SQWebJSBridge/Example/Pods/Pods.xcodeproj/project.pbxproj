@@ -1,0 +1,790 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10FF6EE24EF58DB2EA8476F21C998544 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		1F71026090D9A26E0DC2586ABF6028E4 /* Pods-SQWebJSBridge_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = F066B7B8272262B2C3F867438B96FC8B /* Pods-SQWebJSBridge_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2611DDD45C94F1DD1890F047DE9F7356 /* Pods-SQWebJSBridge_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 0DB91A80DF676F37F5E09542B9D0D407 /* Pods-SQWebJSBridge_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		28BBA972E26D64201A2F2C8006BB2C11 /* SQWebJSBridge-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 0A635AF3A284FCF49748CDC938B83D41 /* SQWebJSBridge-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4252D3C2612B9F8F2172AA3A6C853ED8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		49A71F2562B307AD0DEC2917CFB67A14 /* WKWebViewJavascriptBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = 2205A2953434CF1A755CAE2E76B5C9A2 /* WKWebViewJavascriptBridge.m */; };
+		4D223941AAB9695D9144758CEA61137A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		70D54A72816B341B16301429C329C780 /* WebViewJavascriptBridge_JS.m in Sources */ = {isa = PBXBuildFile; fileRef = AC2C5E8AB4A737954A57799F0AE16B7F /* WebViewJavascriptBridge_JS.m */; };
+		76D1DE9179A84D10433774BBC3C924D2 /* WebViewJavascriptBridge_JS.h in Headers */ = {isa = PBXBuildFile; fileRef = 749C32C53C29AB94C04770A2AC4996BF /* WebViewJavascriptBridge_JS.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7A0A5122AEDCD17DEF82ED326A715319 /* WebViewJavascriptBridgeBase.h in Headers */ = {isa = PBXBuildFile; fileRef = 75C47155E6035BC77F1C2B38F869D870 /* WebViewJavascriptBridgeBase.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		825B5A1988F79D5304BBC5425FFE0172 /* Pods-SQWebJSBridge_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 9DB8EBDFBDDF9CA17BA155825E40524A /* Pods-SQWebJSBridge_Example-dummy.m */; };
+		82F32A2666AE876F4393FDDBE73EA036 /* WebViewJavascriptBridgeBase.m in Sources */ = {isa = PBXBuildFile; fileRef = 903A97D4B940A5B77C72ACB42C93C746 /* WebViewJavascriptBridgeBase.m */; };
+		9143B106E802B5A093C7D5D2D2E77F11 /* Pods-SQWebJSBridge_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3E5DAE03E42E70FE04945AB5768B0882 /* Pods-SQWebJSBridge_Tests-dummy.m */; };
+		AB11348FE3241DC09F84B268A13D4ED5 /* SQWebJSBridge-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 34CD757BBDAF88FD7DAEF8D2EBBBCD22 /* SQWebJSBridge-dummy.m */; };
+		CDC5D9F589D1F609A8394F9020571187 /* WKWebViewJavascriptBridge.h in Headers */ = {isa = PBXBuildFile; fileRef = 2261842D5456E3B758D375747DC22EA5 /* WKWebViewJavascriptBridge.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E79883CD8A8D3130E353F749429273C7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 44E294F96AD6BFF9B4738AE3BEDF4410;
+			remoteInfo = "Pods-SQWebJSBridge_Example";
+		};
+		F118F1A4FAD7516803C8529EE0F6B47F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EC737FF6C576F5F01B631EBE4B10CDAE;
+			remoteInfo = SQWebJSBridge;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01CC9B549B4B00F4844EFD1EA337550E /* Pods-SQWebJSBridge_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQWebJSBridge_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		061BD64D70C713DFE6325CD7AE28A12E /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		06DB8AE8DA7707AE59DC2FF1F050733C /* Pods-SQWebJSBridge_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQWebJSBridge_Tests-Info.plist"; sourceTree = "<group>"; };
+		075C18BA9632331B4E501344858B017F /* SQWebJSBridge-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SQWebJSBridge-Info.plist"; sourceTree = "<group>"; };
+		096DDC55BAC0A35BE4EEEA1F6AEED2B5 /* Pods-SQWebJSBridge_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQWebJSBridge_Example.release.xcconfig"; sourceTree = "<group>"; };
+		0A635AF3A284FCF49748CDC938B83D41 /* SQWebJSBridge-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQWebJSBridge-umbrella.h"; sourceTree = "<group>"; };
+		0DB91A80DF676F37F5E09542B9D0D407 /* Pods-SQWebJSBridge_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQWebJSBridge_Tests-umbrella.h"; sourceTree = "<group>"; };
+		120260E1631727AC840002256D4FF2A3 /* Pods-SQWebJSBridge_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SQWebJSBridge_Example-frameworks.sh"; sourceTree = "<group>"; };
+		13A16D13A78ECD39275EA3ADCEFB7874 /* Pods-SQWebJSBridge_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQWebJSBridge_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		2205A2953434CF1A755CAE2E76B5C9A2 /* WKWebViewJavascriptBridge.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = WKWebViewJavascriptBridge.m; path = SQWebJSBridge/Classes/WKWebViewJavascriptBridge.m; sourceTree = "<group>"; };
+		2261842D5456E3B758D375747DC22EA5 /* WKWebViewJavascriptBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = WKWebViewJavascriptBridge.h; path = SQWebJSBridge/Classes/WKWebViewJavascriptBridge.h; sourceTree = "<group>"; };
+		2867D4E9C67AD653AA7008CF833FBA34 /* SQWebJSBridge.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SQWebJSBridge.modulemap; sourceTree = "<group>"; };
+		290BE8F7DCD06C713653C61C728B9916 /* Pods-SQWebJSBridge_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQWebJSBridge_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		2FE09D4F2705393CB3F1AE3D2504BA79 /* SQWebJSBridge.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQWebJSBridge.debug.xcconfig; sourceTree = "<group>"; };
+		34CD757BBDAF88FD7DAEF8D2EBBBCD22 /* SQWebJSBridge-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SQWebJSBridge-dummy.m"; sourceTree = "<group>"; };
+		3E5DAE03E42E70FE04945AB5768B0882 /* Pods-SQWebJSBridge_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQWebJSBridge_Tests-dummy.m"; sourceTree = "<group>"; };
+		447832BE0896059934BC257B40B2CBFB /* SQWebJSBridge.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQWebJSBridge.release.xcconfig; sourceTree = "<group>"; };
+		4CB3F8BFE7C70DFE74F38299ED296B82 /* Pods-SQWebJSBridge_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQWebJSBridge_Example-Info.plist"; sourceTree = "<group>"; };
+		5F37E137B7E1D464FBB31C1C1D26B140 /* Pods-SQWebJSBridge_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQWebJSBridge_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		66201AB11CA6526A10850E31ED6F6F8C /* Pods-SQWebJSBridge_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQWebJSBridge_Tests.modulemap"; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		749C32C53C29AB94C04770A2AC4996BF /* WebViewJavascriptBridge_JS.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = WebViewJavascriptBridge_JS.h; path = SQWebJSBridge/Classes/WebViewJavascriptBridge_JS.h; sourceTree = "<group>"; };
+		751C8691E0340F2F03D60F0EB0D702D2 /* SQWebJSBridge-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQWebJSBridge-prefix.pch"; sourceTree = "<group>"; };
+		75C47155E6035BC77F1C2B38F869D870 /* WebViewJavascriptBridgeBase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = WebViewJavascriptBridgeBase.h; path = SQWebJSBridge/Classes/WebViewJavascriptBridgeBase.h; sourceTree = "<group>"; };
+		7AD675025DA1BB4C5F06CAED807586DA /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		88BE964F1E84A2F697DDAA6F4C25D663 /* Pods-SQWebJSBridge_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SQWebJSBridge_Example.modulemap"; sourceTree = "<group>"; };
+		8E9F34AE1C87684D6C944498A78A4797 /* SQWebJSBridge.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SQWebJSBridge.framework; path = SQWebJSBridge.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		903A97D4B940A5B77C72ACB42C93C746 /* WebViewJavascriptBridgeBase.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = WebViewJavascriptBridgeBase.m; path = SQWebJSBridge/Classes/WebViewJavascriptBridgeBase.m; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9DB8EBDFBDDF9CA17BA155825E40524A /* Pods-SQWebJSBridge_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SQWebJSBridge_Example-dummy.m"; sourceTree = "<group>"; };
+		A17D01909C5BCBE78A4B5C6C8860D9BB /* Pods_SQWebJSBridge_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SQWebJSBridge_Example.framework; path = "Pods-SQWebJSBridge_Example.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC2C5E8AB4A737954A57799F0AE16B7F /* WebViewJavascriptBridge_JS.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = WebViewJavascriptBridge_JS.m; path = SQWebJSBridge/Classes/WebViewJavascriptBridge_JS.m; sourceTree = "<group>"; };
+		BDEBF492F3905FC905A06CBAFCBF4952 /* Pods-SQWebJSBridge_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SQWebJSBridge_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		C92602F3536BFD72D49464C29A702D39 /* Pods-SQWebJSBridge_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SQWebJSBridge_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		CF88F785CEDE8B1F9FAB6BA3004EB652 /* Pods_SQWebJSBridge_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SQWebJSBridge_Tests.framework; path = "Pods-SQWebJSBridge_Tests.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F066B7B8272262B2C3F867438B96FC8B /* Pods-SQWebJSBridge_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SQWebJSBridge_Example-umbrella.h"; sourceTree = "<group>"; };
+		F68846B5C0A82856FA5138F419044EAD /* Pods-SQWebJSBridge_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SQWebJSBridge_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		FCFFDD4CE49F4F713BC59437DF93B767 /* SQWebJSBridge.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = SQWebJSBridge.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3048A2C4C476A39008BA7969D8972531 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D223941AAB9695D9144758CEA61137A /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A676E2A1F697E8DAC7C431DC0DEE8962 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4252D3C2612B9F8F2172AA3A6C853ED8 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECFDD9AC1236E28FF978C352CA5A03C8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10FF6EE24EF58DB2EA8476F21C998544 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1234E0770DCDC835BE5CDCDD973BCB54 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				2867D4E9C67AD653AA7008CF833FBA34 /* SQWebJSBridge.modulemap */,
+				34CD757BBDAF88FD7DAEF8D2EBBBCD22 /* SQWebJSBridge-dummy.m */,
+				075C18BA9632331B4E501344858B017F /* SQWebJSBridge-Info.plist */,
+				751C8691E0340F2F03D60F0EB0D702D2 /* SQWebJSBridge-prefix.pch */,
+				0A635AF3A284FCF49748CDC938B83D41 /* SQWebJSBridge-umbrella.h */,
+				2FE09D4F2705393CB3F1AE3D2504BA79 /* SQWebJSBridge.debug.xcconfig */,
+				447832BE0896059934BC257B40B2CBFB /* SQWebJSBridge.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/SQWebJSBridge";
+			sourceTree = "<group>";
+		};
+		1C2616A27929DF733D3D1A5A5D2E64B3 /* Pods-SQWebJSBridge_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				66201AB11CA6526A10850E31ED6F6F8C /* Pods-SQWebJSBridge_Tests.modulemap */,
+				01CC9B549B4B00F4844EFD1EA337550E /* Pods-SQWebJSBridge_Tests-acknowledgements.markdown */,
+				BDEBF492F3905FC905A06CBAFCBF4952 /* Pods-SQWebJSBridge_Tests-acknowledgements.plist */,
+				3E5DAE03E42E70FE04945AB5768B0882 /* Pods-SQWebJSBridge_Tests-dummy.m */,
+				06DB8AE8DA7707AE59DC2FF1F050733C /* Pods-SQWebJSBridge_Tests-Info.plist */,
+				0DB91A80DF676F37F5E09542B9D0D407 /* Pods-SQWebJSBridge_Tests-umbrella.h */,
+				5F37E137B7E1D464FBB31C1C1D26B140 /* Pods-SQWebJSBridge_Tests.debug.xcconfig */,
+				13A16D13A78ECD39275EA3ADCEFB7874 /* Pods-SQWebJSBridge_Tests.release.xcconfig */,
+			);
+			name = "Pods-SQWebJSBridge_Tests";
+			path = "Target Support Files/Pods-SQWebJSBridge_Tests";
+			sourceTree = "<group>";
+		};
+		4F609651594FA2CC27959ED1021A4F2E /* Pods-SQWebJSBridge_Example */ = {
+			isa = PBXGroup;
+			children = (
+				88BE964F1E84A2F697DDAA6F4C25D663 /* Pods-SQWebJSBridge_Example.modulemap */,
+				F68846B5C0A82856FA5138F419044EAD /* Pods-SQWebJSBridge_Example-acknowledgements.markdown */,
+				290BE8F7DCD06C713653C61C728B9916 /* Pods-SQWebJSBridge_Example-acknowledgements.plist */,
+				9DB8EBDFBDDF9CA17BA155825E40524A /* Pods-SQWebJSBridge_Example-dummy.m */,
+				120260E1631727AC840002256D4FF2A3 /* Pods-SQWebJSBridge_Example-frameworks.sh */,
+				4CB3F8BFE7C70DFE74F38299ED296B82 /* Pods-SQWebJSBridge_Example-Info.plist */,
+				F066B7B8272262B2C3F867438B96FC8B /* Pods-SQWebJSBridge_Example-umbrella.h */,
+				C92602F3536BFD72D49464C29A702D39 /* Pods-SQWebJSBridge_Example.debug.xcconfig */,
+				096DDC55BAC0A35BE4EEEA1F6AEED2B5 /* Pods-SQWebJSBridge_Example.release.xcconfig */,
+			);
+			name = "Pods-SQWebJSBridge_Example";
+			path = "Target Support Files/Pods-SQWebJSBridge_Example";
+			sourceTree = "<group>";
+		};
+		536C5EF90BB68DC7F6C6076B8312D5FC /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				A14D992282E5B84FFD62BFDA227DF49B /* SQWebJSBridge */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		A14D992282E5B84FFD62BFDA227DF49B /* SQWebJSBridge */ = {
+			isa = PBXGroup;
+			children = (
+				749C32C53C29AB94C04770A2AC4996BF /* WebViewJavascriptBridge_JS.h */,
+				AC2C5E8AB4A737954A57799F0AE16B7F /* WebViewJavascriptBridge_JS.m */,
+				75C47155E6035BC77F1C2B38F869D870 /* WebViewJavascriptBridgeBase.h */,
+				903A97D4B940A5B77C72ACB42C93C746 /* WebViewJavascriptBridgeBase.m */,
+				2261842D5456E3B758D375747DC22EA5 /* WKWebViewJavascriptBridge.h */,
+				2205A2953434CF1A755CAE2E76B5C9A2 /* WKWebViewJavascriptBridge.m */,
+				E746C3B32C732225E09B6B718C370156 /* Pod */,
+				1234E0770DCDC835BE5CDCDD973BCB54 /* Support Files */,
+			);
+			name = SQWebJSBridge;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		ACCFCE6B6D5C15DD39A58C4CEF37D2BF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A17D01909C5BCBE78A4B5C6C8860D9BB /* Pods_SQWebJSBridge_Example.framework */,
+				CF88F785CEDE8B1F9FAB6BA3004EB652 /* Pods_SQWebJSBridge_Tests.framework */,
+				8E9F34AE1C87684D6C944498A78A4797 /* SQWebJSBridge.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CB4EEB533583B96CDB1C79C722EEB755 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				4F609651594FA2CC27959ED1021A4F2E /* Pods-SQWebJSBridge_Example */,
+				1C2616A27929DF733D3D1A5A5D2E64B3 /* Pods-SQWebJSBridge_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				536C5EF90BB68DC7F6C6076B8312D5FC /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				ACCFCE6B6D5C15DD39A58C4CEF37D2BF /* Products */,
+				CB4EEB533583B96CDB1C79C722EEB755 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E746C3B32C732225E09B6B718C370156 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				061BD64D70C713DFE6325CD7AE28A12E /* LICENSE */,
+				7AD675025DA1BB4C5F06CAED807586DA /* README.md */,
+				FCFFDD4CE49F4F713BC59437DF93B767 /* SQWebJSBridge.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		9A8A2EFDBEE5C86A1689A54DC290D42F /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2611DDD45C94F1DD1890F047DE9F7356 /* Pods-SQWebJSBridge_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DFC8FFD22951F971DF21559509015D76 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F71026090D9A26E0DC2586ABF6028E4 /* Pods-SQWebJSBridge_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F53EE8AD6FB782E60F52CEEBA2A09D2D /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28BBA972E26D64201A2F2C8006BB2C11 /* SQWebJSBridge-umbrella.h in Headers */,
+				76D1DE9179A84D10433774BBC3C924D2 /* WebViewJavascriptBridge_JS.h in Headers */,
+				7A0A5122AEDCD17DEF82ED326A715319 /* WebViewJavascriptBridgeBase.h in Headers */,
+				CDC5D9F589D1F609A8394F9020571187 /* WKWebViewJavascriptBridge.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		44E294F96AD6BFF9B4738AE3BEDF4410 /* Pods-SQWebJSBridge_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 97AACA9356885D6E817E7AAEFE483474 /* Build configuration list for PBXNativeTarget "Pods-SQWebJSBridge_Example" */;
+			buildPhases = (
+				DFC8FFD22951F971DF21559509015D76 /* Headers */,
+				2736A524136CFC1DE1A0E7716F93DBA8 /* Sources */,
+				ECFDD9AC1236E28FF978C352CA5A03C8 /* Frameworks */,
+				23CCB97C03FCB322AE277C62B56E1AC5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				21536C6F1B7DF89C454368E49BAE66E2 /* PBXTargetDependency */,
+			);
+			name = "Pods-SQWebJSBridge_Example";
+			productName = "Pods-SQWebJSBridge_Example";
+			productReference = A17D01909C5BCBE78A4B5C6C8860D9BB /* Pods_SQWebJSBridge_Example.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		C0B7A52276D541FBAA5FA5F44DAE11CC /* Pods-SQWebJSBridge_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9A51E0BD402D6C2F6BA61FC0C3B22909 /* Build configuration list for PBXNativeTarget "Pods-SQWebJSBridge_Tests" */;
+			buildPhases = (
+				9A8A2EFDBEE5C86A1689A54DC290D42F /* Headers */,
+				87F802881566757F05790F22D4D908D0 /* Sources */,
+				3048A2C4C476A39008BA7969D8972531 /* Frameworks */,
+				6A6B8448D696E1216FC7DA49E54BFF26 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				493D3B07C5ABE803B61A9ADA3782D658 /* PBXTargetDependency */,
+			);
+			name = "Pods-SQWebJSBridge_Tests";
+			productName = "Pods-SQWebJSBridge_Tests";
+			productReference = CF88F785CEDE8B1F9FAB6BA3004EB652 /* Pods_SQWebJSBridge_Tests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		EC737FF6C576F5F01B631EBE4B10CDAE /* SQWebJSBridge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FC9EA28C51E1771F7CA5D3B972F4A854 /* Build configuration list for PBXNativeTarget "SQWebJSBridge" */;
+			buildPhases = (
+				F53EE8AD6FB782E60F52CEEBA2A09D2D /* Headers */,
+				85D7FE395696392EC44C1CB9E1D35009 /* Sources */,
+				A676E2A1F697E8DAC7C431DC0DEE8962 /* Frameworks */,
+				3C297B37AAB434B4169AAC1BE1CC22E8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SQWebJSBridge;
+			productName = SQWebJSBridge;
+			productReference = 8E9F34AE1C87684D6C944498A78A4797 /* SQWebJSBridge.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1100;
+				LastUpgradeCheck = 1100;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = ACCFCE6B6D5C15DD39A58C4CEF37D2BF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				44E294F96AD6BFF9B4738AE3BEDF4410 /* Pods-SQWebJSBridge_Example */,
+				C0B7A52276D541FBAA5FA5F44DAE11CC /* Pods-SQWebJSBridge_Tests */,
+				EC737FF6C576F5F01B631EBE4B10CDAE /* SQWebJSBridge */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		23CCB97C03FCB322AE277C62B56E1AC5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3C297B37AAB434B4169AAC1BE1CC22E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A6B8448D696E1216FC7DA49E54BFF26 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2736A524136CFC1DE1A0E7716F93DBA8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				825B5A1988F79D5304BBC5425FFE0172 /* Pods-SQWebJSBridge_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		85D7FE395696392EC44C1CB9E1D35009 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB11348FE3241DC09F84B268A13D4ED5 /* SQWebJSBridge-dummy.m in Sources */,
+				70D54A72816B341B16301429C329C780 /* WebViewJavascriptBridge_JS.m in Sources */,
+				82F32A2666AE876F4393FDDBE73EA036 /* WebViewJavascriptBridgeBase.m in Sources */,
+				49A71F2562B307AD0DEC2917CFB67A14 /* WKWebViewJavascriptBridge.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		87F802881566757F05790F22D4D908D0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9143B106E802B5A093C7D5D2D2E77F11 /* Pods-SQWebJSBridge_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		21536C6F1B7DF89C454368E49BAE66E2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SQWebJSBridge;
+			target = EC737FF6C576F5F01B631EBE4B10CDAE /* SQWebJSBridge */;
+			targetProxy = F118F1A4FAD7516803C8529EE0F6B47F /* PBXContainerItemProxy */;
+		};
+		493D3B07C5ABE803B61A9ADA3782D658 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-SQWebJSBridge_Example";
+			target = 44E294F96AD6BFF9B4738AE3BEDF4410 /* Pods-SQWebJSBridge_Example */;
+			targetProxy = E79883CD8A8D3130E353F749429273C7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		28ABE6A072401AF2AF26DB4F9DF8421F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2FE09D4F2705393CB3F1AE3D2504BA79 /* SQWebJSBridge.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQWebJSBridge/SQWebJSBridge-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQWebJSBridge/SQWebJSBridge-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQWebJSBridge/SQWebJSBridge.modulemap";
+				PRODUCT_MODULE_NAME = SQWebJSBridge;
+				PRODUCT_NAME = SQWebJSBridge;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		2CB83D41DD61D78D3846C49297F4F1DA /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 096DDC55BAC0A35BE4EEEA1F6AEED2B5 /* Pods-SQWebJSBridge_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQWebJSBridge_Example/Pods-SQWebJSBridge_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQWebJSBridge_Example/Pods-SQWebJSBridge_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		6BF6463AEA44B147B3F125DC6476B623 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 447832BE0896059934BC257B40B2CBFB /* SQWebJSBridge.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SQWebJSBridge/SQWebJSBridge-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SQWebJSBridge/SQWebJSBridge-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SQWebJSBridge/SQWebJSBridge.modulemap";
+				PRODUCT_MODULE_NAME = SQWebJSBridge;
+				PRODUCT_NAME = SQWebJSBridge;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		8C5F692F703065309C90739F06DC2092 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 13A16D13A78ECD39275EA3ADCEFB7874 /* Pods-SQWebJSBridge_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQWebJSBridge_Tests/Pods-SQWebJSBridge_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQWebJSBridge_Tests/Pods-SQWebJSBridge_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		A2219CD0BEB8D8014E79D14F131EDF79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C92602F3536BFD72D49464C29A702D39 /* Pods-SQWebJSBridge_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQWebJSBridge_Example/Pods-SQWebJSBridge_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQWebJSBridge_Example/Pods-SQWebJSBridge_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		DCB8FD3A560421B7B29F5F6D9553B9BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5F37E137B7E1D464FBB31C1C1D26B140 /* Pods-SQWebJSBridge_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SQWebJSBridge_Tests/Pods-SQWebJSBridge_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SQWebJSBridge_Tests/Pods-SQWebJSBridge_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		97AACA9356885D6E817E7AAEFE483474 /* Build configuration list for PBXNativeTarget "Pods-SQWebJSBridge_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2219CD0BEB8D8014E79D14F131EDF79 /* Debug */,
+				2CB83D41DD61D78D3846C49297F4F1DA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9A51E0BD402D6C2F6BA61FC0C3B22909 /* Build configuration list for PBXNativeTarget "Pods-SQWebJSBridge_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCB8FD3A560421B7B29F5F6D9553B9BC /* Debug */,
+				8C5F692F703065309C90739F06DC2092 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FC9EA28C51E1771F7CA5D3B972F4A854 /* Build configuration list for PBXNativeTarget "SQWebJSBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				28ABE6A072401AF2AF26DB4F9DF8421F /* Debug */,
+				6BF6463AEA44B147B3F125DC6476B623 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

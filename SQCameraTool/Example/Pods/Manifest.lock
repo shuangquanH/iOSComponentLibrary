@@ -1,0 +1,22 @@
+PODS:
+  - SQCameraTool (0.1.2):
+    - SQCameraTool/Config (= 0.1.2)
+    - SQCameraTool/LBXZXing (= 0.1.2)
+    - SQCameraTool/View (= 0.1.2)
+  - SQCameraTool/Config (0.1.2)
+  - SQCameraTool/LBXZXing (0.1.2)
+  - SQCameraTool/View (0.1.2)
+
+DEPENDENCIES:
+  - SQCameraTool (from `../`)
+
+EXTERNAL SOURCES:
+  SQCameraTool:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  SQCameraTool: d623687431239d208e41f17d61da5c5987ed3b72
+
+PODFILE CHECKSUM: 5a4ed28ed55fdf2f349580bdeaf3349b84300cf3
+
+COCOAPODS: 1.11.2

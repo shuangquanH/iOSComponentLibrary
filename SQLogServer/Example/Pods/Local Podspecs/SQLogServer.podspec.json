@@ -1,0 +1,22 @@
+{
+  "name": "SQLogServer",
+  "version": "0.1.0",
+  "summary": "A short description of SQLogServer.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/黄双全/SQLogServer",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "黄双全": "jueer.hsq@raycloud.com"
+  },
+  "source": {
+    "git": "https://github.com/黄双全/SQLogServer.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "source_files": "SQLogServer/Classes/**/*"
+}

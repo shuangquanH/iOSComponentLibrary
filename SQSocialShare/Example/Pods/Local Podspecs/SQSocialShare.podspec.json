@@ -1,0 +1,22 @@
+{
+  "name": "SQSocialShare",
+  "version": "0.1.2",
+  "summary": "iOS分享组件",
+  "description": "TODO: Add long description of the pod here.no description",
+  "homepage": "http://git2.superboss.cc/erp-pda-ios-components/sqsocialshare.git",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "黄双全": "jueer.hsq@raycloud.com"
+  },
+  "source": {
+    "git": "http://git2.superboss.cc/erp-pda-ios-components/sqsocialshare.git",
+    "tag": "0.1.2"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "source_files": "SQSocialShare/Classes/**/*"
+}
